@@ -956,6 +956,28 @@
   .geo-flash-ring{position:absolute;inset:-9px;border:4px solid #ff9f00;border-radius:50%;
     animation:flashBlink 0.5s ease-in-out infinite;pointer-events:none;}
   .geo-flash{animation:flashBlink 0.5s ease-in-out infinite;}
+  /* ---------- V2: Redaktion auf der genauen Karte ---------- */
+  body.editing #geoMap{right:380px;}
+  body.editing .topbar{right:380px;}
+  body.editing .fab, body.editing .map-hint, body.editing .route-corner, body.editing .path-info{display:none !important;}
+  #geoMap.geo-crosshair, #geoMap.geo-crosshair .leaflet-grab, #geoMap.geo-crosshair .leaflet-interactive{cursor:crosshair;}
+  .geo-dot.hid{background:var(--paper);border:2px dashed var(--ink-soft);}
+  .geo-dot.sel{border-color:var(--accent);border-width:4px;}
+  .geo-dot.endp{border-color:var(--edit-select);border-width:4px;}
+  .geo-review{position:absolute;inset:-7px;border:2.5px dashed #ff9f00;border-radius:50%;pointer-events:none;}
+  .geo-vertex{position:absolute;inset:0;background:#fff;border:2.5px solid var(--route-highlight);border-radius:50%;box-sizing:border-box;cursor:move;}
+  .geo-mid{position:absolute;inset:0;background:var(--route-highlight);opacity:0.4;border-radius:50%;cursor:copy;}
+  .geo-picked{position:absolute;inset:0;background:var(--accent);border:2px solid #fff;border-radius:50%;box-sizing:border-box;}
+  .review-ring{fill:none;stroke:#ff9f00;stroke-width:2.5;stroke-dasharray:4,3;pointer-events:none;}
+  .editor-header .hdr-btns{display:flex;gap:6px;}
+  .editor-header #editorViewBtn{background:#6a3fb5;}
+  .editor-header #editorBaseBtn{background:var(--ink);}
+  .geom-box{margin-top:10px;padding:10px 12px;border:1px solid var(--hairline);border-radius:8px;background:#fff;}
+  .geom-title{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:15px;margin-bottom:2px;}
+  .geom-stat{font-size:12.5px;margin:4px 0 6px 0;line-height:1.4;}
+  .geom-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+  .geom-btns button{flex:1 1 45%;}
+  .geom-btns .go{background:var(--route-highlight);color:#fff;border-color:var(--route-highlight);}
   .geo-user{position:absolute;inset:0;border-radius:50%;background:#1a73e8;border:3px solid #fff;
     box-shadow:0 0 0 2px rgba(26,115,232,0.35);animation:userBlink 1.2s ease-in-out infinite;box-sizing:border-box;}
 </style>
@@ -1017,7 +1039,11 @@
   <div class="editor-panel-inner">
   <div class="editor-header">
     <h1>Redaktionsmodus<span class="ver-badge">V2</span></h1>
-    <button id="exitEditor">Fertig</button>
+    <div class="hdr-btns">
+      <button id="editorViewBtn" title="Echte Karte anzeigen">Karte</button>
+      <button id="editorBaseBtn" title="Luftbild als Hintergrund" style="display:none;">🛰</button>
+      <button id="exitEditor">Fertig</button>
+    </div>
   </div>
     <h2>Darstellung</h2>
     <label>Zoom / Größe der Darstellung <span id="gridUnitLabel">70 px</span></label>
@@ -1040,9 +1066,10 @@
     <h2>Redaktion — Knoten (Orte)</h2>
     <label>Name</label>
     <input type="text" id="nodeName" placeholder="z. B. Fahrenberg">
-    <label>Koordinaten (aus Google Maps kopiert)</label>
+    <label>Koordinaten</label>
     <input type="text" id="nodeCoords" placeholder="49.8103, 12.1497">
-    <div class="hint">In Google Maps mit Rechtsklick auf den Punkt die Koordinaten kopieren und hier direkt einfügen.</div>
+    <button class="btn-ghost btn-small" id="pickCoordsMap" style="width:100%;margin-top:4px;">📍 Auf der Karte wählen</button>
+    <div class="hint">Am einfachsten: „Auf der Karte wählen“ und dann in die genaue Karte klicken. Oder in Google Maps mit Rechtsklick die Koordinaten kopieren und hier einfügen.</div>
     <label>Knotenart</label>
     <select id="nodeKind">
       <option value="regular">Regulärer Knoten</option>
@@ -1056,7 +1083,10 @@
     <button class="btn-ghost" style="width:100%;margin-top:8px;" id="addNode">+ Knoten anlegen</button>
     <button class="btn-ghost" style="width:100%;margin-top:6px;display:none;" id="repositionNode">📍 Position aus Koordinaten neu schätzen</button>
     <button class="btn-ghost" style="width:100%;margin-top:6px;display:none;" id="cancelNodeEdit">Bearbeitung abbrechen</button>
+    <button class="btn-ghost" style="width:100%;margin-top:6px;display:none;" id="clearReview">✓ Position im Plan passt</button>
     <div class="hint">Neue Knoten werden anhand ihrer Koordinaten im Verhältnis zu den bestehenden Knoten eingesetzt und lassen sich danach per Ziehen feinjustieren.</div>
+    <div class="hint" id="reviewInfo" style="margin-top:10px;"></div>
+    <label class="filter-row"><input type="checkbox" id="onlyReview"> Nur Knoten zeigen, die im Plan zu prüfen sind</label>
     <input type="text" id="nodeFilterInput" placeholder="Alle Knoten durchsuchen…" style="margin-top:10px;">
     <table class="list" id="nodeTable"><thead><tr><th>Name</th><th></th></tr></thead><tbody></tbody></table>
     </div>
@@ -1086,7 +1116,7 @@
       <div><label>Gehzeit (Min.)</label><input type="number" id="edgeTime" min="1" value="10"></div>
       <div><label>Distanz (m, optional)</label><input type="number" id="edgeDist" placeholder="auto"></div>
     </div>
-    <button class="btn-ghost btn-small" id="estimateTime" style="margin-top:4px;">Zeit aus Koordinaten schätzen</button>
+    <button class="btn-ghost btn-small" id="estimateTime" style="margin-top:4px;">Zeit schätzen (aus Wegverlauf bzw. Luftlinie)</button>
     <label>Oberfläche</label>
     <select id="edgeSurface">
       <option>Asphalt</option>
@@ -1105,6 +1135,9 @@
     <div class="hint">Wird beim Antippen des Weges in der normalen Kartenansicht angezeigt. Platz für alles, was du später noch ergänzen möchtest.</div>
     <button class="btn-ghost" style="width:100%;margin-top:8px;" id="addEdge">+ Verbindung anlegen</button>
     <button class="btn-ghost" style="width:100%;margin-top:6px;display:none;" id="cancelEdgeEdit">Bearbeitung abbrechen</button>
+    <div id="geomBox" class="geom-box" style="display:none;"></div>
+    <div class="hint" id="geomInfo" style="margin-top:10px;"></div>
+    <label class="filter-row"><input type="checkbox" id="onlyMissingGeom"> Nur Verbindungen ohne Wegverlauf zeigen</label>
     <input type="text" id="edgeFilterInput" placeholder="Alle Wege/Steige/Straßen durchsuchen…" style="margin-top:10px;">
     <table class="list" id="edgeTable"><thead><tr><th>Verbindung</th><th>Min</th><th></th></tr></thead><tbody></tbody></table>
     </div>
@@ -1412,6 +1445,7 @@ function migrateState(raw){
       gy: Number.isFinite(n.gy) ? n.gy : 0,
       hidden: !!n.hidden,
       kind: NODE_KINDS[n.kind] ? n.kind : 'regular',
+      ...(n.review ? { review:true } : {}),  // V2: Lage im Plan noch prüfen
     }));
   const nodeIds = new Set(nodes.map(n=>n.id));
 
@@ -1826,6 +1860,7 @@ function renderMap(){
     if(mark){
       g.appendChild(el('circle',{cx:p.x, cy:p.y, r:19, class:'route-ring route-ring-'+mark}));
     }
+    if(editing && n.review) g.appendChild(el('circle',{cx:p.x, cy:p.y, r:r+6, class:'review-ring'}));
     const circle = el('circle',{cx:p.x, cy:p.y, r, class:cls, 'data-id':n.id, style:'cursor:pointer;'});
     g.appendChild(circle);
     if(mark){
@@ -1847,7 +1882,7 @@ function renderMap(){
     // Filter "Knotennamen" gilt nur für reguläre Knoten – Zoigl, Wirtshaus usw. behalten ihren Namen
     if(editing || viewFilter.nodeNames || icon){
       const label = el('text',{x:p.x+(mark ? 23 : (icon ? 16 : 13)), y:p.y+4, class:'node-label map-label'+(n.hidden?' node-label-hidden':'')+(mark?' route-mark-label':'')});
-      label.textContent = editing ? editorNodeLabels[n.id] + (n.hidden ? ' (unsichtbar)' : '')
+      label.textContent = editing ? editorNodeLabels[n.id] + (n.hidden ? ' (unsichtbar)' : '') + (n.review ? ' ⚠' : '')
                                   : ((mark && icon) ? icon + ' ' : '') + n.name;
       g.appendChild(label);
     }
@@ -1886,7 +1921,7 @@ function renderMap(){
   }
   updateLabelVisibility();
   updateSmallMapCentering();
-  if(viewMode==='geo' && !editing) renderGeo();
+  if(viewMode==='geo') renderGeo();
 }
 
 let lastMapGeom = null;
@@ -2081,7 +2116,9 @@ function startDrag(ev, nodeId, minGx, minGy){
   selectedNodeId = nodeId;
   const svg = document.getElementById('map');
   dragState = { nodeId, minGx, minGy };
+  let moved = false;
   function onMove(e){
+    moved = true;
     const rect = svg.getBoundingClientRect();
     const px = e.clientX - rect.left;
     const py = e.clientY - rect.top;
@@ -2094,6 +2131,9 @@ function startDrag(ev, nodeId, minGx, minGy){
   function onUp(){
     window.removeEventListener('pointermove', onMove);
     window.removeEventListener('pointerup', onUp);
+    // im Plan von Hand verschoben = geprüft
+    const n = nodeById(nodeId);
+    if(moved && n && n.review){ n.review = false; renderNodeTable(); renderMap(); }
     save();
   }
   window.addEventListener('pointermove', onMove);
@@ -2287,14 +2327,16 @@ function renderNodeTable(){
   const labels = disambiguationLabels();
   const filter = document.getElementById('nodeFilterInput').value.trim().toLowerCase();
   const newestFirst = state.nodes.slice().reverse(); // Reihenfolge im Speicher = Erstellungsreihenfolge
-  const matches = filter ? newestFirst.filter(n => n.name.toLowerCase().includes(filter)) : newestFirst;
-  const visibleNodes = (filter || showAllNodes) ? matches : matches.slice(0, EDITOR_LIST_LIMIT);
+  const onlyReview = document.getElementById('onlyReview').checked;
+  const nodeBase = onlyReview ? newestFirst.filter(n=>n.review) : newestFirst;
+  const matches = filter ? nodeBase.filter(n => n.name.toLowerCase().includes(filter)) : nodeBase;
+  const visibleNodes = (filter || showAllNodes || onlyReview) ? matches : matches.slice(0, EDITOR_LIST_LIMIT);
   visibleNodes.forEach(n=>{
     const tr = document.createElement('tr');
     const kindName = n.hidden ? 'unsichtbar' : (n.kind && n.kind!=='regular' ? NODE_KINDS[n.kind].label : '');
     const tag = (nodeKindIcon(n) ? nodeKindIcon(n) + ' ' : '') +
                 (kindName ? ` <span style="color:var(--ink-soft);font-size:10px;">(${kindName})</span>` : '');
-    tr.innerHTML = `<td>${labels[n.id]} ${tag}</td><td style="white-space:nowrap;">
+    tr.innerHTML = `<td>${labels[n.id]} ${tag}${n.review ? ' <span title="Lage im Plan prüfen" style="color:#d98200;">⚠</span>' : ''}</td><td style="white-space:nowrap;">
       <button class="del-btn edit-node-btn" data-id="${n.id}" title="Bearbeiten" style="font-size:11px;">✎</button>
       <button class="del-btn toggle-hidden-btn" data-id="${n.id}" title="Sichtbarkeit umschalten" style="font-size:11px;color:var(--ink-soft);">${n.hidden ? '👁' : '🚫'}</button>
       <button class="del-btn" data-id="${n.id}">✕</button></td>`;
@@ -2303,7 +2345,9 @@ function renderNodeTable(){
   if(filter && !visibleNodes.length){
     tbody.innerHTML = `<tr><td colspan="2" style="color:var(--ink-soft);font-style:italic;">Keine Treffer.</td></tr>`;
   }
-  if(!filter) tbody.insertAdjacentHTML('beforeend', moreRow(2, state.nodes.length, showAllNodes, 'nodes'));
+  if(!filter && !onlyReview) tbody.insertAdjacentHTML('beforeend', moreRow(2, state.nodes.length, showAllNodes, 'nodes'));
+  if(onlyReview && !visibleNodes.length) tbody.innerHTML = `<tr><td colspan="2" style="color:var(--ink-soft);font-style:italic;">Nichts zu prüfen.</td></tr>`;
+  updateReviewInfo();
   tbody.querySelectorAll('.show-more-btn').forEach(b=> b.addEventListener('click', ()=>{ showAllNodes = !showAllNodes; renderNodeTable(); }));
   tbody.querySelectorAll('.edit-node-btn').forEach(b=> b.addEventListener('click', ()=>{
     startEditNode(b.getAttribute('data-id'));
@@ -2335,12 +2379,14 @@ function renderEdgeTable(){
     return (e.name? e.name+' — ' : '') + (a?a.name:'?') + ' ↔ ' + (b?b.name:'?');
   };
   const newestFirst = state.edges.slice().reverse();
-  const matches = filter ? newestFirst.filter(e => labelFor(e).toLowerCase().includes(filter)) : newestFirst;
-  const visibleEdges = (filter || showAllEdges) ? matches : matches.slice(0, EDITOR_LIST_LIMIT);
+  const onlyMissing = document.getElementById('onlyMissingGeom').checked;
+  const edgeBase = onlyMissing ? newestFirst.filter(e=>!e.geometry) : newestFirst;
+  const matches = filter ? edgeBase.filter(e => labelFor(e).toLowerCase().includes(filter)) : edgeBase;
+  const visibleEdges = (filter || showAllEdges || onlyMissing) ? matches : matches.slice(0, EDITOR_LIST_LIMIT);
   visibleEdges.forEach(e=>{
     const label = labelFor(e);
     const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${label}</td><td>${e.timeMin}</td><td style="white-space:nowrap;">
+    tr.innerHTML = `<td>${label}${e.geometry ? ' <span title="Wegverlauf gezeichnet" style="color:var(--accessible);font-weight:700;">〰</span>' : ''}</td><td>${e.timeMin}</td><td style="white-space:nowrap;">
       <button class="del-btn edit-edge-btn" data-id="${e.id}" title="Bearbeiten" style="font-size:11px;">✎</button>
       <button class="del-btn" data-id="${e.id}">✕</button></td>`;
     tbody.appendChild(tr);
@@ -2348,7 +2394,9 @@ function renderEdgeTable(){
   if(filter && !visibleEdges.length){
     tbody.innerHTML = `<tr><td colspan="3" style="color:var(--ink-soft);font-style:italic;">Keine Treffer.</td></tr>`;
   }
-  if(!filter) tbody.insertAdjacentHTML('beforeend', moreRow(3, state.edges.length, showAllEdges, 'edges'));
+  if(!filter && !onlyMissing) tbody.insertAdjacentHTML('beforeend', moreRow(3, state.edges.length, showAllEdges, 'edges'));
+  if(onlyMissing && !visibleEdges.length) tbody.innerHTML = `<tr><td colspan="3" style="color:var(--ink-soft);font-style:italic;">Alle Verbindungen haben einen Wegverlauf 🎉</td></tr>`;
+  updateGeomInfo();
   tbody.querySelectorAll('.show-more-btn').forEach(b=> b.addEventListener('click', ()=>{ showAllEdges = !showAllEdges; renderEdgeTable(); }));
   tbody.querySelectorAll('.edit-edge-btn').forEach(b=> b.addEventListener('click', ()=>{
     startEditEdge(b.getAttribute('data-id'));
@@ -3127,7 +3175,13 @@ document.getElementById('estimateTime').addEventListener('click', ()=>{
   if(!fromId||!toId||fromId===toId) return;
   const a=nodeById(fromId), b=nodeById(toId);
   let distM = parseFloat(document.getElementById('edgeDist').value);
-  if(!distM){ distM = haversine(a.lat,a.lng,b.lat,b.lng); document.getElementById('edgeDist').value = Math.round(distM); }
+  if(!distM){
+    const ed = editingEdgeId ? state.edges.find(x=>x.id===editingEdgeId) : null;
+    const g = (ed && ed.geometry && ((ed.from===fromId && ed.to===toId) || (ed.from===toId && ed.to===fromId))) ? ed.geometry : null;
+    distM = g ? lineLength(g) : haversine(a.lat,a.lng,b.lat,b.lng);
+    document.getElementById('edgeDist').value = Math.round(distM);
+    showToast(g ? 'Gehzeit aus dem gezeichneten Wegverlauf geschätzt.' : 'Gehzeit aus der Luftlinie geschätzt – mit gezeichnetem Verlauf wird es genauer.');
+  }
   const isSteig = document.getElementById('edgeType').value==='steig';
   const accessible = document.getElementById('edgeAccessible').checked;
   const speed = accessible ? 3200 : (isSteig ? 2800 : 4500); // m/h
@@ -3161,6 +3215,7 @@ function startEditNode(id){
   document.getElementById('addNode').textContent = '✓ Änderungen speichern';
   document.getElementById('cancelNodeEdit').style.display = 'block';
   document.getElementById('repositionNode').style.display = 'block';
+  document.getElementById('clearReview').style.display = n.review ? 'block' : 'none';
   selectedNodeId = id;
   renderMap();
 }
@@ -3172,6 +3227,8 @@ function cancelNodeEdit(){
   document.getElementById('addNode').textContent = '+ Knoten anlegen';
   document.getElementById('cancelNodeEdit').style.display = 'none';
   document.getElementById('repositionNode').style.display = 'none';
+  document.getElementById('clearReview').style.display = 'none';
+  geoPickedLL = null; geoPickCoords = false; updatePickCoordsBtn();
   selectedNodeId = null;
   renderMap();
 }
@@ -3320,14 +3377,19 @@ document.getElementById('addNode').addEventListener('click', ()=>{
   if(!name || !coords){ showToast('Bitte Name und Koordinaten im Format "49.8103, 12.1497" angeben.'); return; }
   if(editingNodeId){
     const n = nodeById(editingNodeId);
-    if(n){ n.name=name; n.lat=coords.lat; n.lng=coords.lng; n.hidden=hidden; n.kind=kind; }
+    if(n){
+      const movedPos = Math.abs(n.lat-coords.lat) > 1e-7 || Math.abs(n.lng-coords.lng) > 1e-7;
+      n.name=name; n.lat=coords.lat; n.lng=coords.lng; n.hidden=hidden; n.kind=kind;
+      if(movedPos){ n.review = true; syncEdgeEndpoints(n.id); } // neue Lage: im Plan prüfen
+    }
     cancelNodeEdit();
     showToast('Knoten aktualisiert.');
   } else {
     const id = 'n' + Date.now();
     const est = estimateGridPosition(coords.lat, coords.lng, null);
     const { gx, gy } = est || getViewportCenterGrid();
-    state.nodes.push({id, name, lat:coords.lat, lng:coords.lng, gx, gy, hidden, kind});
+    state.nodes.push({id, name, lat:coords.lat, lng:coords.lng, gx, gy, hidden, kind, review:true}); // Plan-Lage ist nur ein Vorschlag
+    geoPickedLL = null;
     document.getElementById('nodeName').value='';
     document.getElementById('nodeCoords').value='';
     document.getElementById('nodeKind').value='regular';
@@ -3376,6 +3438,8 @@ function startEditEdge(id){
   document.getElementById('edgeInfo').value = e.info || '';
   document.getElementById('addEdge').textContent = '✓ Änderungen speichern';
   document.getElementById('cancelEdgeEdit').style.display = 'block';
+  if(geoDraw && geoDraw.edgeId!==id) geoDraw = null;
+  renderGeomBox();
   updateBearingHint();
   renderMap();
 }
@@ -3392,6 +3456,8 @@ function cancelEdgeEdit(){
   document.getElementById('edgeInfo').value = '';
   document.getElementById('addEdge').textContent = '+ Verbindung anlegen';
   document.getElementById('cancelEdgeEdit').style.display = 'none';
+  geoDraw = null;
+  renderGeomBox();
   renderMap();
 }
 document.getElementById('cancelEdgeEdit').addEventListener('click', cancelEdgeEdit);
@@ -3410,6 +3476,11 @@ document.getElementById('addEdge').addEventListener('click', ()=>{
   if(type!=='strasse' && !name){ showToast('Bitte eine Bezeichnung für Weg/Steig angeben.'); return; }
   if(editingEdgeId){
     const e = state.edges.find(x=>x.id===editingEdgeId);
+    if(e && e.geometry && !(e.from===from && e.to===to)){
+      // Anfang/Ende geändert: Verlauf umdrehen oder (bei anderen Knoten) verwerfen
+      if(e.from===to && e.to===from) e.geometry = e.geometry.slice().reverse();
+      else { delete e.geometry; showToast('Anfang/Ende geändert – der alte Wegverlauf wurde entfernt.'); }
+    }
     if(e){ e.type=type; e.name=name; e.from=from; e.to=to; e.timeMin=timeMin; e.surface=surface; e.accessible=accessible; e.steep=steep; e.info=info; }
     cancelEdgeEdit();
     showToast('Verbindung aktualisiert.');
@@ -3508,7 +3579,7 @@ function syncNavZoomInput(){
 
 function enterEditingMode(){
   syncNavZoomInput();
-  if(viewMode==='geo'){ editorReturnToGeo = true; setViewMode('plan', false); }
+  document.body.classList.add('editing');
   if(nav.active) stopNavigation();
   stopLocationWatch();
   document.getElementById('filterPanel').style.display = 'none';
@@ -3523,6 +3594,8 @@ function enterEditingMode(){
   document.getElementById('helpOverlay').style.display='none';
   document.getElementById('zoomControls').style.display='none';
   render();
+  updateViewButtons();
+  if(geo){ geo.map.invalidateSize(); renderGeo(); }
 }
 function submitEditorGate(){
   const pass = document.getElementById('gateInput').value;
@@ -3556,7 +3629,10 @@ document.getElementById('exitEditor').addEventListener('click', ()=>{
   render();
   renderCornerCard();
   startLocationWatch();
-  if(editorReturnToGeo){ editorReturnToGeo = false; setViewMode('geo', false); }
+  document.body.classList.remove('editing');
+  geoDraw = null; geoPickCoords = false; geoPickedLL = null;
+  updateViewButtons();
+  if(geo){ geo.map.invalidateSize(); renderMap(); }
 });
 
 // ---------- editor: grid size ----------
@@ -4773,6 +4849,7 @@ function initGeo(){
   geo = { map, base, baseName, net, user:null, acc:null, fitted:false };
   map.on('dragstart', ()=>{ if(nav.active && nav.follow) setNavFollow(false); });
   map.on('zoomend', updateGeoLabelClass);
+  map.on('click', onGeoMapClick);
   return true;
 }
 function updateGeoLabelClass(){
@@ -4794,6 +4871,7 @@ function renderGeo(){
   if(!geo || viewMode!=='geo') return;
   const net = geo.net;
   net.clearLayers();
+  if(editing){ renderGeoEditor(net); return; }
   const navTargetId = (nav.active && !nav.done) ? nav.targets[nav.idx] : null;
   const round = { lineCap:'round', lineJoin:'round', interactive:false };
 
@@ -4884,6 +4962,13 @@ function updateViewButtons(){
     v.textContent = 'Karte'; v.title = 'Echte Karte anzeigen';
     b.style.display = 'none';
   }
+  const ev = document.getElementById('editorViewBtn'), eb = document.getElementById('editorBaseBtn');
+  if(ev){
+    ev.textContent = viewMode==='geo' ? 'Plan' : 'Karte';
+    ev.title = viewMode==='geo' ? 'U-Bahn-Plan anzeigen' : 'Echte Karte anzeigen';
+    eb.style.display = viewMode==='geo' ? '' : 'none';
+    eb.textContent = b.textContent; eb.title = b.title;
+  }
   const sub = document.querySelector('.topbar .sub');
   if(sub) sub.textContent = viewMode==='geo' ? 'Karte · Bayerische Vermessungsverwaltung' : 'schematische Wanderkarte';
 }
@@ -4922,6 +5007,302 @@ document.getElementById('baseToggle').addEventListener('click', ()=>{
   try{ localStorage.setItem(BASE_KEY, next); }catch(e){}
   updateViewButtons();
 });
+
+// =====================================================================
+// V2: Redaktion auf der genauen Karte
+//  • Verbindung antippen -> auswählen/bearbeiten, Wegverlauf zeichnen
+//  • Knoten ziehen -> neue Koordinaten, im Plan als "bitte prüfen" markiert
+//  • "Auf der Karte wählen" -> Koordinaten für neuen/geänderten Knoten
+// =====================================================================
+let geoDraw = null;        // { edgeId, pts:[[lat,lng],…] } – Zwischenpunkte des Verlaufs in Arbeit
+let geoPickCoords = false; // nächster Klick in die Karte liefert Knoten-Koordinaten
+let geoPickedLL = null;    // zuletzt gewählter Punkt (rote Markierung)
+
+function lineLength(pts){
+  let m = 0;
+  for(let i=1;i<pts.length;i++) m += haversine(pts[i-1][0], pts[i-1][1], pts[i][0], pts[i][1]);
+  return m;
+}
+function fmtLen(m){ return m < 1000 ? Math.round(m) + ' m' : (m/1000).toFixed(2).replace('.', ',') + ' km'; }
+function walkMinutes(m, type, accessible){
+  const speed = accessible ? 3200 : (type==='steig' ? 2800 : 4500); // m/h, wie "Zeit schätzen"
+  return Math.max(1, Math.round(m/speed*60));
+}
+function draftLatLngs(e){
+  const a = nodeById(e.from), b = nodeById(e.to);
+  return [[a.lat, a.lng], ...geoDraw.pts, [b.lat, b.lng]];
+}
+// Anfang/Ende gezeichneter Verläufe hängen immer an ihren Knoten
+function syncEdgeEndpoints(nodeId){
+  const n = nodeById(nodeId);
+  if(!n) return;
+  state.edges.forEach(e=>{
+    if(!e.geometry) return;
+    if(e.from===nodeId) e.geometry[0] = [n.lat, n.lng];
+    if(e.to===nodeId) e.geometry[e.geometry.length-1] = [n.lat, n.lng];
+  });
+}
+function moveNodeTo(n, ll){
+  n.lat = +ll.lat.toFixed(7); n.lng = +ll.lng.toFixed(7);
+  n.review = true;
+  syncEdgeEndpoints(n.id);
+  if(editingNodeId===n.id){
+    document.getElementById('nodeCoords').value = `${n.lat}, ${n.lng}`;
+    document.getElementById('clearReview').style.display = 'block';
+  }
+  save(); render();
+  showToast(`„${n.name}" verschoben – im Plan als „bitte prüfen" markiert.`);
+}
+function setGeoCursor(){
+  if(!geo) return;
+  const active = editing && (!!geoDraw || geoPickCoords);
+  geo.map.getContainer().classList.toggle('geo-crosshair', active);
+  if(active) geo.map.doubleClickZoom.disable(); else geo.map.doubleClickZoom.enable();
+}
+function updatePickCoordsBtn(){
+  const b = document.getElementById('pickCoordsMap');
+  if(b) b.classList.toggle('picking-active', geoPickCoords);
+  setGeoCursor();
+}
+function updateGeomInfo(){
+  const el = document.getElementById('geomInfo');
+  if(!el) return;
+  const done = state.edges.filter(e=>e.geometry).length;
+  el.textContent = `Wegverläufe gezeichnet: ${done} von ${state.edges.length}`;
+}
+function updateReviewInfo(){
+  const el = document.getElementById('reviewInfo');
+  if(!el) return;
+  const n = state.nodes.filter(x=>x.review).length;
+  el.textContent = n ? `⚠ ${n} Knoten im Plan prüfen (neu angelegt oder auf der Karte verschoben). Geprüft ist ein Knoten, sobald du ihn im Plan verschiebst oder „Position im Plan passt“ tippst.`
+                     : 'Alle Knoten im Plan geprüft ✓';
+}
+
+function geoNodeClicked(id){
+  if(pickingTarget){
+    document.getElementById(pickingTarget==='from' ? 'edgeFrom' : 'edgeTo').value = id;
+    pickingTarget = null;
+    updatePickingButtons();
+    updateBearingHint();
+    showToast('Knoten übernommen.');
+    renderMap();
+    return;
+  }
+  startEditNode(id);
+  document.querySelector('.section-nodes').scrollIntoView({ behavior:'smooth', block:'start' });
+}
+function geoEdgeClicked(id){
+  selectedEdgeId = id;
+  startEditEdge(id);
+  document.querySelector('.section-edges').scrollIntoView({ behavior:'smooth', block:'start' });
+}
+
+function onGeoMapClick(ev){
+  if(!editing) return;
+  const { lat, lng } = ev.latlng;
+  if(geoDraw){
+    geoDraw.pts.push([lat, lng]);
+    renderGeo(); renderGeomBox();
+    return;
+  }
+  if(geoPickCoords){
+    geoPickCoords = false;
+    geoPickedLL = [lat, lng];
+    document.getElementById('nodeCoords').value = `${lat.toFixed(7)}, ${lng.toFixed(7)}`;
+    updatePickCoordsBtn();
+    renderGeo();
+    showToast(editingNodeId ? 'Koordinaten übernommen – mit „Änderungen speichern“ bestätigen.'
+                            : 'Koordinaten übernommen – Namen eingeben und „Knoten anlegen“.');
+  }
+}
+
+function renderGeoEditor(net){
+  const drawEdge = geoDraw ? state.edges.find(e=>e.id===geoDraw.edgeId) : null;
+  if(geoDraw && !drawEdge) geoDraw = null;
+  const labels = disambiguationLabels();
+  const selEdge = selectedEdgeId ? state.edges.find(e=>e.id===selectedEdgeId) : null;
+
+  // Verbindungen: mit Verlauf kräftig, ohne Verlauf fein gepunktet (gerade Linie)
+  state.edges.forEach(edge=>{
+    if(drawEdge && edge.id===drawEdge.id) return;
+    const ll = geoLatLngsFor(edge);
+    if(!ll) return;
+    const color = edge.type==='strasse' ? '#6f6a5c' : cssColor(lineColorFor(edge.name || edge.id));
+    if(selEdge && selEdge.id===edge.id)
+      L.polyline(ll, { color:'#3b6e8c', weight:16, opacity:0.35, interactive:false, lineCap:'round', lineJoin:'round' }).addTo(net);
+    if(edge.geometry){
+      L.polyline(ll, { color, weight: edge.type==='strasse' ? 3 : 5, opacity:0.95, interactive:false,
+        dashArray: edge.type==='strasse' ? '6,6' : null, lineCap:'round', lineJoin:'round' }).addTo(net);
+    } else {
+      L.polyline(ll, { color, weight:2.5, opacity:0.9, dashArray:'2,7', interactive:false }).addTo(net);
+    }
+    if(!drawEdge){
+      const hit = L.polyline(ll, { color:'#000', opacity:0, weight:18 });
+      hit.on('click', (ev)=>{ L.DomEvent.stopPropagation(ev); setTimeout(()=>geoEdgeClicked(edge.id), 0); });
+      hit.addTo(net);
+    }
+  });
+
+  // Verlauf in Arbeit: Linie, Punkte (ziehen / antippen = löschen), helle Zwischenpunkte (= einfügen)
+  if(drawEdge){
+    const pts = draftLatLngs(drawEdge);
+    const line = L.polyline(pts, { color:'#e6007a', weight:4, opacity:0.9, interactive:false }).addTo(net);
+    for(let i=0;i<pts.length-1;i++){
+      const mid = [(pts[i][0]+pts[i+1][0])/2, (pts[i][1]+pts[i+1][1])/2];
+      const mm = L.marker(mid, { draggable:true, keyboard:false, zIndexOffset:500,
+        icon: L.divIcon({ className:'geo-icon', html:'<div class="geo-mid"></div>', iconSize:[12,12], iconAnchor:[6,6] }) });
+      const insert = ()=>{ const ll = mm.getLatLng(); geoDraw.pts.splice(i, 0, [ll.lat, ll.lng]); renderGeo(); renderGeomBox(); };
+      mm.on('click', (ev)=>{ L.DomEvent.stopPropagation(ev); insert(); });
+      mm.on('dragend', insert);
+      mm.addTo(net);
+    }
+    geoDraw.pts.forEach((p, j)=>{
+      const vm = L.marker(p, { draggable:true, keyboard:false, zIndexOffset:600,
+        icon: L.divIcon({ className:'geo-icon', html:'<div class="geo-vertex"></div>', iconSize:[14,14], iconAnchor:[7,7] }) });
+      vm.on('drag', ()=>{ const ll = vm.getLatLng(); geoDraw.pts[j] = [ll.lat, ll.lng]; line.setLatLngs(draftLatLngs(drawEdge)); });
+      vm.on('dragend', ()=>{ renderGeo(); renderGeomBox(); });
+      vm.on('click', (ev)=>{ L.DomEvent.stopPropagation(ev); geoDraw.pts.splice(j, 1); renderGeo(); renderGeomBox(); });
+      vm.addTo(net);
+    });
+  }
+
+  // Knoten: alle (auch unsichtbare), ziehbar; beim Zeichnen nicht anklickbar
+  state.nodes.forEach(n=>{
+    const isSel = n.id===selectedNodeId;
+    const isEnd = !!selEdge && (n.id===selEdge.from || n.id===selEdge.to);
+    const drawRole = drawEdge ? (n.id===drawEdge.from ? 'Anfang: ' : (n.id===drawEdge.to ? 'Ende: ' : '')) : '';
+    let cls = 'geo-node geo-dot';
+    if(n.hidden) cls += ' hid';
+    if(isSel) cls += ' sel';
+    if(isEnd || drawRole) cls += ' endp';
+    const size = n.hidden ? 12 : 16;
+    const icon = nodeKindIcon(n);
+    const keep = isSel || isEnd || !!drawRole || n.review;
+    let html = n.review ? '<div class="geo-review"></div>' : '';
+    html += `<div class="${cls}"></div>`;
+    html += `<div class="geo-label${keep ? ' keep' : ''}">${escapeHtml(drawRole + (icon ? icon + ' ' : '') + labels[n.id] + (n.review ? ' ⚠' : ''))}</div>`;
+    const m = L.marker([n.lat, n.lng], { keyboard:false, draggable: !drawEdge, interactive: !drawEdge,
+      zIndexOffset: (isSel || isEnd || drawRole) ? 800 : 0,
+      icon: L.divIcon({ className:'geo-icon', html, iconSize:[size, size], iconAnchor:[size/2, size/2] }) });
+    if(!drawEdge){
+      m.on('click', ()=> setTimeout(()=>geoNodeClicked(n.id), 0));
+      m.on('dragend', ()=> moveNodeTo(n, m.getLatLng()));
+    }
+    m.addTo(net);
+  });
+  if(geoPickedLL){
+    L.marker(geoPickedLL, { interactive:false, keyboard:false, zIndexOffset:900,
+      icon: L.divIcon({ className:'geo-icon', html:'<div class="geo-picked"></div>', iconSize:[14,14], iconAnchor:[7,7] }) }).addTo(net);
+  }
+  updateGeoLabelClass();
+  setGeoCursor();
+}
+
+// Kasten "Wegverlauf auf der Karte" im Bearbeiten-Formular einer Verbindung
+function renderGeomBox(){
+  const box = document.getElementById('geomBox');
+  if(!box) return;
+  const e = editingEdgeId ? state.edges.find(x=>x.id===editingEdgeId) : null;
+  if(!e){ box.style.display = 'none'; box.innerHTML = ''; return; }
+  const a = nodeById(e.from), b = nodeById(e.to);
+  box.style.display = 'block';
+  let html = '<div class="geom-title">Wegverlauf auf der Karte</div>';
+  if(geoDraw && geoDraw.edgeId===e.id){
+    const len = lineLength(draftLatLngs(e));
+    html += `<div class="hint">In die Karte klicken setzt den nächsten Punkt – von <b>${escapeHtml(a ? a.name : '?')}</b> nach <b>${escapeHtml(b ? b.name : '?')}</b>. Punkte lassen sich ziehen, Antippen löscht einen Punkt, die hellen Zwischenpunkte fügen einen ein. Tasten: ⌫ = letzten Punkt entfernen, Enter = übernehmen, Esc = abbrechen.</div>
+      <div class="geom-stat">${geoDraw.pts.length} Punkte · ${fmtLen(len)} · ca. ${walkMinutes(len, e.type, e.accessible)} min</div>
+      <div class="geom-btns">
+        <button class="btn-ghost btn-small" id="geomUndo" ${geoDraw.pts.length ? '' : 'disabled'}>↶ Letzten Punkt entfernen</button>
+        <button class="btn-ghost btn-small" id="geomCancel">Abbrechen</button>
+        <button class="btn-ghost btn-small go" id="geomApply" style="flex-basis:100%;">✓ Verlauf übernehmen</button>
+      </div>`;
+  } else if(e.geometry){
+    const len = lineLength(e.geometry);
+    const sugg = walkMinutes(len, e.type, e.accessible);
+    html += `<div class="geom-stat">✓ Verlauf vorhanden · ${fmtLen(len)} · ${e.geometry.length - 2} Zwischenpunkte<br>Gehzeit laut Verlauf ca. ${sugg} min (eingetragen: ${e.timeMin} min)</div>
+      <div class="geom-btns">
+        <button class="btn-ghost btn-small" id="geomDraw">✏️ Verlauf bearbeiten</button>
+        <button class="btn-ghost btn-small" id="geomTime">⏱ ${sugg} min übernehmen</button>
+        <button class="btn-ghost btn-small" id="geomDelete" style="flex-basis:100%;">Verlauf löschen</button>
+      </div>`;
+  } else {
+    html += `<div class="geom-stat">Noch kein Verlauf – auf der Karte erscheint bisher eine gerade Linie.</div>
+      <div class="geom-btns"><button class="btn-ghost btn-small go" id="geomDraw" style="flex-basis:100%;">✏️ Verlauf zeichnen</button></div>`;
+  }
+  box.innerHTML = html;
+  const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.addEventListener('click', fn); };
+  on('geomDraw', startGeoDraw);
+  on('geomUndo', undoGeoDraw);
+  on('geomCancel', cancelGeoDraw);
+  on('geomApply', applyGeoDraw);
+  on('geomDelete', deleteGeometry);
+  on('geomTime', ()=>{
+    document.getElementById('edgeTime').value = walkMinutes(lineLength(e.geometry), e.type, e.accessible);
+    document.getElementById('edgeDist').value = Math.round(lineLength(e.geometry));
+    showToast('Gehzeit eingetragen – mit „Änderungen speichern“ bestätigen.');
+  });
+}
+
+function startGeoDraw(){
+  const e = state.edges.find(x=>x.id===editingEdgeId);
+  if(!e) return;
+  if(viewMode!=='geo') setViewMode('geo');
+  if(!geo) return;
+  geoPickCoords = false; updatePickCoordsBtn();
+  geoDraw = { edgeId:e.id, pts: e.geometry ? e.geometry.slice(1, -1).map(p=>[p[0], p[1]]) : [] };
+  geo.map.fitBounds(L.latLngBounds(geoLatLngsFor(e)), { padding:[70,70], maxZoom:18 });
+  renderGeo(); renderGeomBox();
+  showToast('Jetzt in die Karte klicken und den Weg vom Anfang zum Ende nachzeichnen.');
+}
+function undoGeoDraw(){ if(geoDraw && geoDraw.pts.length){ geoDraw.pts.pop(); renderGeo(); renderGeomBox(); } }
+function cancelGeoDraw(){ geoDraw = null; renderGeo(); renderGeomBox(); }
+function applyGeoDraw(){
+  if(!geoDraw) return;
+  const e = state.edges.find(x=>x.id===geoDraw.edgeId);
+  if(!e){ geoDraw = null; return; }
+  e.geometry = draftLatLngs(e).map(p=>[+p[0].toFixed(7), +p[1].toFixed(7)]);
+  geoDraw = null;
+  save(); render(); renderGeomBox();
+  showToast(`Wegverlauf gespeichert (${fmtLen(lineLength(e.geometry))}).`);
+}
+async function deleteGeometry(){
+  const e = state.edges.find(x=>x.id===editingEdgeId);
+  if(!e || !e.geometry) return;
+  const ok = await showConfirm('Den gezeichneten Wegverlauf dieser Verbindung löschen? Auf der Karte erscheint dann wieder eine gerade Linie.', { yes:'Löschen', no:'Behalten' });
+  if(!ok) return;
+  delete e.geometry;
+  save(); render(); renderGeomBox();
+}
+
+document.addEventListener('keydown', (ev)=>{
+  if(!editing || !geoDraw) return;
+  const tag = (document.activeElement && document.activeElement.tagName) || '';
+  if(/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+  if(ev.key==='Escape') cancelGeoDraw();
+  else if(ev.key==='Enter'){ ev.preventDefault(); applyGeoDraw(); }
+  else if(ev.key==='Backspace' || (ev.key==='z' && (ev.metaKey || ev.ctrlKey))){ ev.preventDefault(); undoGeoDraw(); }
+});
+document.getElementById('pickCoordsMap').addEventListener('click', ()=>{
+  if(viewMode!=='geo') setViewMode('geo');
+  if(!geo) return;
+  geoDraw = null; renderGeomBox();
+  geoPickCoords = !geoPickCoords;
+  updatePickCoordsBtn();
+  renderGeo();
+  if(geoPickCoords) showToast('Jetzt die Stelle in der Karte anklicken.');
+});
+document.getElementById('clearReview').addEventListener('click', ()=>{
+  const n = nodeById(editingNodeId);
+  if(!n) return;
+  n.review = false;
+  document.getElementById('clearReview').style.display = 'none';
+  save(); render();
+  showToast(`„${n.name}" als geprüft markiert.`);
+});
+document.getElementById('onlyReview').addEventListener('change', renderNodeTable);
+document.getElementById('onlyMissingGeom').addEventListener('change', renderEdgeTable);
+document.getElementById('editorViewBtn').addEventListener('click', ()=> setViewMode(viewMode==='geo' ? 'plan' : 'geo'));
+document.getElementById('editorBaseBtn').addEventListener('click', ()=> document.getElementById('baseToggle').click());
 
 // ---------- init ----------
 (async function init(){
