@@ -1,2 +1,2 @@
-# Wegsteig_V2
+# wegsteig_V2
 WegeApp mit Kartenlayout
