@@ -978,6 +978,49 @@
   .geom-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
   .geom-btns button{flex:1 1 45%;}
   .geom-btns .go{background:var(--route-highlight);color:#fff;border-color:var(--route-highlight);}
+  /* ---------- V2: Erfassen (Redakteure unterwegs) ---------- */
+  body.capture .zoom-controls, body.capture .fab, body.capture .map-hint, body.capture .editor-toggle,
+  body.capture .help-btn, body.capture .route-corner, body.capture .path-info, body.capture .nav-card,
+  body.capture .filter-panel{display:none !important;}
+  .cap-panel{position:fixed;left:0;right:0;bottom:0;z-index:55;max-width:520px;margin:0 auto;
+    background:var(--panel);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,0.18);
+    padding:12px 16px calc(16px + env(safe-area-inset-bottom));max-height:72vh;overflow-y:auto;}
+  .cap-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px;}
+  .cap-title{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:21px;line-height:1.15;}
+  .cap-sub{font-size:13px;color:var(--ink-soft);margin-top:2px;}
+  .cap-sub a{color:var(--ink);text-decoration:underline;cursor:pointer;}
+  .cap-x{background:none;border:none;font-size:22px;padding:2px 6px;color:var(--ink-soft);}
+  .cap-row{display:flex;gap:8px;margin:8px 0;}
+  .cap-btn{flex:1;min-height:54px;border-radius:12px;border:1.5px solid var(--hairline);background:#fff;
+    font:inherit;font-weight:700;font-size:16px;color:var(--ink);padding:10px;}
+  .cap-btn.rec{background:#c3402b;border-color:#c3402b;color:#fff;}
+  .cap-btn.ok{background:var(--accessible);border-color:var(--accessible);color:#fff;}
+  .cap-btn.send{background:var(--ink);border-color:var(--ink);color:#fff;width:100%;margin-top:4px;}
+  .cap-btn:disabled{opacity:0.4;}
+  .cap-hint{font-size:12.5px;color:var(--ink-soft);margin:6px 0;line-height:1.4;}
+  .cap-stats{font-family:'Barlow Semi Condensed',sans-serif;font-size:32px;font-weight:700;margin:2px 0 4px 0;}
+  .cap-stats small{display:block;font-family:'IBM Plex Sans',sans-serif;font-size:13px;font-weight:400;color:var(--ink-soft);}
+  .cap-chips{display:flex;flex-wrap:wrap;gap:6px;}
+  .cap-chip{padding:9px 13px;border-radius:20px;border:1.5px solid var(--hairline);background:#fff;font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);}
+  .cap-chip.on{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .cap-panel textarea{width:100%;padding:10px;border:1px solid var(--hairline);border-radius:var(--radius);font:inherit;font-size:16px;resize:vertical;}
+  .cap-panel input[type=text]{font-size:16px;}
+  .cap-check{display:flex;align-items:center;gap:10px;font-size:15px;padding:6px 0;}
+  .cap-check input{width:22px;height:22px;margin:0;}
+  .cap-drafts{margin:10px 0 4px 0;border-top:1px solid var(--hairline);}
+  .cap-draft{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--hairline);font-size:14.5px;}
+  .cap-draft span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .cap-draft button{border:none;background:none;color:var(--accent);font-size:16px;padding:4px 8px;}
+  .geo-draft{position:absolute;inset:0;border-radius:50%;background:#ff9f00;border:3px solid #fff;box-sizing:border-box;box-shadow:0 0 0 2px rgba(0,0,0,0.2);}
+  .section-inbox{background:rgba(255,159,0,0.14);border-left-color:#ff9f00;}
+  .section-inbox h2{color:#b36b00 !important;}
+  .pkg{background:#fff;border:1px solid var(--hairline);border-radius:8px;padding:9px 10px;margin:8px 0;}
+  .pkg.active{border:2px solid #ff9f00;}
+  .pkg-head{font-size:13.5px;margin-bottom:4px;}
+  .pkg-item{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;padding:3px 0;line-height:1.35;}
+  .pkg-item input{margin-top:2px;}
+  .pkg-btns{display:flex;gap:6px;margin-top:6px;}
+  .pkg-btns button{flex:1;}
   .geo-user{position:absolute;inset:0;border-radius:50%;background:#1a73e8;border:3px solid #fff;
     box-shadow:0 0 0 2px rgba(26,115,232,0.35);animation:userBlink 1.2s ease-in-out infinite;box-sizing:border-box;}
 </style>
@@ -1045,6 +1088,11 @@
       <button id="exitEditor">Fertig</button>
     </div>
   </div>
+    <div class="editor-section section-inbox" style="margin-top:0;">
+      <h2>Eingegangene Pakete</h2>
+      <div id="inboxList"></div>
+      <div class="hint">Redakteure erfassen unterwegs über den Link <b>…/#erfassen</b> und schicken ihre Änderungen als Link per Nachricht. Öffne diesen Link in dem Browser, in dem du die Redaktion machst (z. B. über WhatsApp Web) – dann erscheint das Paket hier.</div>
+    </div>
     <h2>Darstellung</h2>
     <label>Zoom / Größe der Darstellung <span id="gridUnitLabel">70 px</span></label>
     <input type="range" id="gridUnitSlider" min="30" max="110" step="5" value="70" style="width:100%;">
@@ -1258,6 +1306,8 @@
 </div>
 
 <button class="editor-toggle" id="editorToggle">Redaktion</button>
+<button class="editor-toggle" id="captureToggle" style="left:96px;display:none;">Erfassen</button>
+<div class="cap-panel" id="capPanel" style="display:none;"></div>
 
 <div class="gate-backdrop" id="gateBackdrop" style="display:none;"></div>
 <div class="gate-card" id="gateCard" style="display:none;">
@@ -3578,6 +3628,7 @@ function syncNavZoomInput(){
 }
 
 function enterEditingMode(){
+  if(capture.active) exitCapture(true);
   syncNavZoomInput();
   document.body.classList.add('editing');
   if(nav.active) stopNavigation();
@@ -3596,6 +3647,8 @@ function enterEditingMode(){
   render();
   updateViewButtons();
   if(geo){ geo.map.invalidateSize(); renderGeo(); }
+  renderInbox();
+  if(pendingPreviewId){ const id = pendingPreviewId; pendingPreviewId = null; previewPackage(id); }
 }
 function submitEditorGate(){
   const pass = document.getElementById('gateInput').value;
@@ -3619,6 +3672,7 @@ document.getElementById('gateInput').addEventListener('keydown', (e)=>{
 });
 document.getElementById('exitEditor').addEventListener('click', ()=>{
   editing = false;
+  previewPkgId = null;
   selectedNodeId = null;
   if(editingNodeId) cancelNodeEdit();
   if(editingEdgeId) cancelEdgeEdit();
@@ -4368,9 +4422,9 @@ async function requestWakeLock(){
 }
 document.addEventListener('visibilitychange', ()=>{
   if(document.visibilityState==='visible'){
-    if(nav.active) requestWakeLock();
+    if(nav.active || capture.recording) requestWakeLock();
     startLocationWatch();
-  } else if(!nav.active){
+  } else if(!nav.active && !capture.recording){
     stopLocationWatch(); // im Hintergrund kein GPS laufen lassen (Akku)
   }
 });
@@ -4428,6 +4482,7 @@ function stopNavigation(){
 function onNavPosition(p){
   const c = p.coords;
   nav.pos = { lat:c.latitude, lng:c.longitude, acc:c.accuracy };
+  if(capture.active) captureOnPosition();
   // ohne Kompass: Gehrichtung aus GPS nehmen, sobald man sich bewegt
   if(nav.headingSource!=='compass' && Number.isFinite(c.heading) && c.speed > 0.6){
     nav.heading = c.heading; nav.headingSource = 'gps';
@@ -4847,7 +4902,7 @@ function initGeo(){
   base[baseName].addTo(map);
   const net = L.layerGroup().addTo(map);
   geo = { map, base, baseName, net, user:null, acc:null, fitted:false };
-  map.on('dragstart', ()=>{ if(nav.active && nav.follow) setNavFollow(false); });
+  map.on('dragstart', ()=>{ if(nav.active && nav.follow) setNavFollow(false); if(capture.active){ capture.follow = false; renderCapPanel(); } });
   map.on('zoomend', updateGeoLabelClass);
   map.on('click', onGeoMapClick);
   return true;
@@ -4871,7 +4926,8 @@ function renderGeo(){
   if(!geo || viewMode!=='geo') return;
   const net = geo.net;
   net.clearLayers();
-  if(editing){ renderGeoEditor(net); return; }
+  if(editing){ renderGeoEditor(net); renderPkgPreview(net); return; }
+  if(capture.active){ renderGeoCapture(net); return; }
   const navTargetId = (nav.active && !nav.done) ? nav.targets[nav.idx] : null;
   const round = { lineCap:'round', lineJoin:'round', interactive:false };
 
@@ -5304,6 +5360,616 @@ document.getElementById('onlyMissingGeom').addEventListener('change', renderEdge
 document.getElementById('editorViewBtn').addEventListener('click', ()=> setViewMode(viewMode==='geo' ? 'plan' : 'geo'));
 document.getElementById('editorBaseBtn').addEventListener('click', ()=> document.getElementById('baseToggle').click());
 
+// =====================================================================
+// V2: ERFASSEN – einfache Handy-Ansicht für Redakteure (Link …/#erfassen)
+// Wege per GPS aufzeichnen, Orte setzen, Hinweise zu bestehenden Wegen.
+// Alles bleibt als Entwurf auf dem Handy und wird als Link per Nachricht
+// an die Redaktion geschickt (Daten stecken im #-Teil des Links).
+// =====================================================================
+const CAP_FLAG_KEY = 'wegsteig-v2-capture';
+const CAP_NAME_KEY = 'wegsteig-v2-name';
+const CAP_DRAFTS_KEY = 'wegsteig-v2-drafts';
+const CAP_LASTSENT_KEY = 'wegsteig-v2-lastsent';
+const INBOX_KEY = 'wegsteig-v2-inbox';
+const CAP_MIN_STEP_M = 5;      // neue Spur-Punkte frühestens alle 5 m
+const CAP_MAX_ACC_M = 35;      // ungenauere GPS-Punkte werden ignoriert
+const CAP_SIMPLIFY_M = 4;      // Spur vor dem Senden glätten (Douglas-Peucker)
+const CAP_SNAP_M = 25;         // Anfang/Ende einer Spur so nah an einem Knoten -> dieser Knoten
+const SURFACES = ['Asphalt','Pflaster','Schotter','Waldweg','Wiese','Wurzeln/Fels','Treppe','unbekannt'];
+const capture = { active:false, view:'home', recording:false, track:[], startT:0, timer:null,
+                  form:{}, placeMarker:null, recLine:null, noteEdgeId:null, follow:true, prevView:'plan', link:'' };
+let pendingPreviewId = null;
+let previewPkgId = null;
+
+function lsGet(k, fb){ try{ const v = localStorage.getItem(k); return v===null ? fb : JSON.parse(v); }catch(e){ return fb; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
+function capName(){ try{ return localStorage.getItem(CAP_NAME_KEY) || ''; }catch(e){ return ''; } }
+function loadDrafts(){ const d = lsGet(CAP_DRAFTS_KEY, null); return d && Array.isArray(d.t) ? d : { t:[], o:[], h:[] }; }
+function saveDrafts(d){ if(!lsSet(CAP_DRAFTS_KEY, d)) showToast('Speichern auf dem Gerät nicht möglich.'); }
+function draftCount(d){ return d.t.length + d.o.length + d.h.length; }
+function newId(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+
+// ---------- Hilfsfunktionen: Glätten, Kodieren, Komprimieren ----------
+function simplifyTrack(pts, tolM){
+  if(pts.length < 3) return pts.slice();
+  const o = pts[0];
+  const xy = pts.map(p=>toLocalMeters(p[0], p[1], o[0], o[1]));
+  const keep = new Uint8Array(pts.length); keep[0] = keep[pts.length-1] = 1;
+  const stack = [[0, pts.length-1]];
+  while(stack.length){
+    const [a, b] = stack.pop();
+    let best = -1, bestD = 0;
+    for(let i=a+1;i<b;i++){
+      const d = pointToSegmentDist(xy[i].x, xy[i].y, xy[a].x, xy[a].y, xy[b].x, xy[b].y);
+      if(d > bestD){ bestD = d; best = i; }
+    }
+    if(best>0 && bestD > tolM){ keep[best] = 1; stack.push([a, best], [best, b]); }
+  }
+  return pts.filter((_, i)=>keep[i]);
+}
+// Google-Polyline-Verfahren (Genauigkeit ca. 1 m) – kompakt für Links
+function encodePolyline(pts){
+  let out = '', pl = 0, pg = 0;
+  const enc = v=>{ v = v < 0 ? ~(v<<1) : (v<<1); let s = ''; while(v >= 0x20){ s += String.fromCharCode((0x20 | (v & 0x1f)) + 63); v >>= 5; } return s + String.fromCharCode(v + 63); };
+  pts.forEach(([la, lo])=>{ const a = Math.round(la*1e5), b = Math.round(lo*1e5); out += enc(a-pl) + enc(b-pg); pl = a; pg = b; });
+  return out;
+}
+function decodePolyline(str){
+  const pts = []; let i = 0, la = 0, lo = 0;
+  const dec = ()=>{ let r = 0, sh = 0, b; do{ b = str.charCodeAt(i++) - 63; r |= (b & 0x1f) << sh; sh += 5; }while(b >= 0x20 && i <= str.length); return (r & 1) ? ~(r >> 1) : (r >> 1); };
+  while(i < str.length){ la += dec(); lo += dec(); pts.push([la/1e5, lo/1e5]); }
+  return pts;
+}
+function b64url(bytes){
+  let bin = ''; for(let i=0;i<bytes.length;i+=0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i+0x8000));
+  return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function unb64url(str){
+  const bin = atob(str.replace(/-/g,'+').replace(/_/g,'/'));
+  const out = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+async function packToString(obj){
+  const json = new TextEncoder().encode(JSON.stringify(obj));
+  if(typeof CompressionStream!=='undefined'){
+    try{
+      const cs = new Blob([json]).stream().pipeThrough(new CompressionStream('deflate-raw'));
+      return 'z' + b64url(new Uint8Array(await new Response(cs).arrayBuffer()));
+    }catch(e){ /* ohne Kompression weiter */ }
+  }
+  return 'j' + b64url(json);
+}
+async function unpackString(str){
+  const bytes = unb64url(str.slice(1));
+  let text;
+  if(str[0]==='z'){
+    const ds = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    text = await new Response(ds).text();
+  } else text = new TextDecoder().decode(bytes);
+  return JSON.parse(text);
+}
+
+// ---------- Ansicht betreten / verlassen ----------
+function enterCapture(){
+  if(editing){ showToast('Bitte zuerst die Redaktion verlassen.'); return; }
+  if(!initGeo()) return;
+  try{ localStorage.setItem(CAP_FLAG_KEY, '1'); }catch(e){}
+  if(nav.active) stopNavigation();
+  closeSheet(); hidePathInfo();
+  document.getElementById('filterPanel').style.display = 'none';
+  capture.active = true;
+  capture.prevView = viewMode;
+  capture.follow = true;
+  document.body.classList.add('capture');
+  setViewMode('geo', false);
+  capture.view = capName() ? 'home' : 'name';
+  startLocationWatch();
+  renderCapPanel();
+  renderGeo();
+  if(nav.pos) geo.map.setView([nav.pos.lat, nav.pos.lng], 17);
+}
+async function exitCapture(force){
+  if(capture.recording && !force){
+    const ok = await showConfirm('Die Aufzeichnung läuft noch. Abbrechen und die Ansicht verlassen?', { yes:'Verlassen', no:'Weiter aufzeichnen' });
+    if(!ok) return;
+  }
+  stopRecTimer();
+  capture.recording = false; capture.track = [];
+  if(capture.recLine){ capture.recLine.remove(); capture.recLine = null; }
+  removePlaceMarker();
+  capture.active = false;
+  document.body.classList.remove('capture');
+  document.getElementById('capPanel').style.display = 'none';
+  document.getElementById('geoMap').style.bottom = '';
+  document.getElementById('captureToggle').style.display = 'block';
+  if(location.hash==='#erfassen') history.replaceState(null, '', location.pathname + location.search);
+  setViewMode(capture.prevView || 'plan', false);
+  updateFabLabel();
+}
+document.getElementById('captureToggle').addEventListener('click', enterCapture);
+
+// ---------- Karte in der Erfassen-Ansicht ----------
+function renderGeoCapture(net){
+  const tap = capture.view==='home';
+  state.edges.forEach(edge=>{
+    const ll = geoLatLngsFor(edge);
+    if(!ll) return;
+    const color = edge.type==='strasse' ? '#6f6a5c' : cssColor(lineColorFor(edge.name || edge.id));
+    if(capture.noteEdgeId===edge.id)
+      L.polyline(ll, { color:'#ff9f00', weight:16, opacity:0.6, interactive:false, lineCap:'round' }).addTo(net);
+    L.polyline(ll, { color, weight: edge.type==='strasse' ? 3 : 5, opacity: edge.geometry ? 0.9 : 0.55,
+      dashArray: edge.type==='strasse' ? '6,6' : null, interactive:false, lineCap:'round', lineJoin:'round' }).addTo(net);
+    if(tap){
+      const hit = L.polyline(ll, { color:'#000', opacity:0, weight:24 });
+      hit.on('click', (ev)=>{ L.DomEvent.stopPropagation(ev); setTimeout(()=>openNoteForm(edge.id), 0); });
+      hit.addTo(net);
+    }
+  });
+  state.nodes.forEach(n=>{
+    if(n.hidden) return;
+    const icon = nodeKindIcon(n);
+    const size = icon ? 22 : 12;
+    const html = (icon ? `<div class="geo-node geo-poi">${icon}</div>` : '<div class="geo-node geo-dot" style="border-width:2.5px;"></div>')
+               + `<div class="geo-label">${escapeHtml(n.name)}</div>`;
+    L.marker([n.lat, n.lng], { interactive:false, keyboard:false,
+      icon: L.divIcon({ className:'geo-icon', html, iconSize:[size, size], iconAnchor:[size/2, size/2] }) }).addTo(net);
+  });
+  const d = loadDrafts();
+  d.t.forEach(t=> L.polyline(t.pts, { color:'#ff9f00', weight:5, dashArray:'8,6', interactive:false }).addTo(net));
+  d.o.forEach(o=> L.marker([o.lat, o.lng], { interactive:false, keyboard:false, zIndexOffset:500,
+    icon: L.divIcon({ className:'geo-icon', html:`<div class="geo-draft"></div><div class="geo-label keep">${escapeHtml(o.n || 'Ort')}</div>`, iconSize:[16,16], iconAnchor:[8,8] }) }).addTo(net));
+  updateGeoLabelClass();
+}
+
+// ---------- Aufzeichnen ----------
+function captureOnPosition(){
+  const P = nav.pos;
+  if(capture.recording && P && (P.acc||999) <= CAP_MAX_ACC_M){
+    const last = capture.track[capture.track.length-1];
+    if(!last || haversine(last[0], last[1], P.lat, P.lng) >= CAP_MIN_STEP_M){
+      capture.track.push([P.lat, P.lng]);
+      if(capture.recLine) capture.recLine.setLatLngs(capture.track);
+    }
+  }
+  if(capture.follow && geo && P) geo.map.panTo([P.lat, P.lng], { animate:true });
+  if(capture.recording) updateRecStats();
+}
+function stopRecTimer(){ if(capture.timer){ clearInterval(capture.timer); capture.timer = null; } }
+function startRecording(){
+  if(!navigator.geolocation){ showToast('Dieses Gerät kann keinen Standort bestimmen.'); return; }
+  capture.recording = true;
+  capture.track = [];
+  capture.startT = Date.now();
+  capture.follow = true;
+  if(nav.pos && (nav.pos.acc||999) <= CAP_MAX_ACC_M) capture.track.push([nav.pos.lat, nav.pos.lng]);
+  capture.recLine = L.polyline(capture.track, { color:'#e6007a', weight:5, opacity:0.9, interactive:false }).addTo(geo.map);
+  startLocationWatch();
+  requestWakeLock();
+  capture.view = 'rec';
+  renderCapPanel(); renderGeo();
+  stopRecTimer();
+  capture.timer = setInterval(updateRecStats, 1000);
+}
+function updateRecStats(){
+  const el = document.getElementById('capRecStats');
+  if(!el) return;
+  const len = lineLength(capture.track);
+  const sec = Math.floor((Date.now() - capture.startT)/1000);
+  const acc = nav.pos ? `GPS ± ${Math.round(nav.pos.acc)} m` : 'GPS wird gesucht…';
+  const weak = nav.pos && nav.pos.acc > CAP_MAX_ACC_M ? ' – zu ungenau, Punkte werden übersprungen' : '';
+  el.innerHTML = `${fmtLen(len)} · ${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')} min<small>${acc}${weak} · ${capture.track.length} Punkte</small>`;
+}
+function stopRecording(){
+  stopRecTimer();
+  capture.recording = false;
+  if(nav.wakeLock && !nav.active){ try{ nav.wakeLock.release(); }catch(e){} nav.wakeLock = null; }
+  if(capture.track.length < 2 || lineLength(capture.track) < 15){
+    if(capture.recLine){ capture.recLine.remove(); capture.recLine = null; }
+    capture.view = 'home'; renderCapPanel(); renderGeo();
+    showToast('Die Aufzeichnung war zu kurz (unter 15 m) und wurde verworfen.');
+    return;
+  }
+  capture.form = { ty:'weg', s:'unbekannt' };
+  capture.view = 'track';
+  renderCapPanel();
+}
+async function cancelRecording(){
+  const ok = await showConfirm('Aufzeichnung verwerfen?', { yes:'Verwerfen', no:'Weiter' });
+  if(!ok) return;
+  stopRecTimer();
+  capture.recording = false; capture.track = [];
+  if(capture.recLine){ capture.recLine.remove(); capture.recLine = null; }
+  capture.view = 'home'; renderCapPanel(); renderGeo();
+}
+function saveTrackDraft(){
+  const d = loadDrafts();
+  const f = capture.form;
+  d.t.push({ id:newId(), pts: simplifyTrack(capture.track, CAP_SIMPLIFY_M).map(p=>[+p[0].toFixed(6), +p[1].toFixed(6)]),
+             ty:f.ty, n:(document.getElementById('capName').value||'').trim().slice(0,80), s:f.s,
+             a: document.getElementById('capAcc').checked ? 1 : 0, st: document.getElementById('capSteep').checked ? 1 : 0,
+             i:(document.getElementById('capInfo').value||'').trim().slice(0,600) });
+  saveDrafts(d);
+  capture.track = [];
+  if(capture.recLine){ capture.recLine.remove(); capture.recLine = null; }
+  capture.view = 'home'; renderCapPanel(); renderGeo();
+  showToast('Weg als Entwurf gespeichert.');
+}
+
+// ---------- Ort setzen ----------
+function removePlaceMarker(){ if(capture.placeMarker){ capture.placeMarker.remove(); capture.placeMarker = null; } }
+function openPlaceForm(){
+  const c = nav.pos ? [nav.pos.lat, nav.pos.lng] : [geo.map.getCenter().lat, geo.map.getCenter().lng];
+  removePlaceMarker();
+  capture.placeMarker = L.marker(c, { draggable:true, keyboard:false, zIndexOffset:3000,
+    icon: L.divIcon({ className:'geo-icon', html:'<div class="geo-draft" style="background:#c3402b;"></div>', iconSize:[24,24], iconAnchor:[12,12] }) }).addTo(geo.map);
+  geo.map.setView(c, Math.max(geo.map.getZoom(), 18));
+  capture.follow = false;
+  capture.form = { k:'regular' };
+  capture.view = 'place';
+  renderCapPanel();
+}
+function savePlaceDraft(){
+  const name = (document.getElementById('capName').value||'').trim().slice(0,80);
+  if(!name){ showToast('Bitte einen Namen für den Ort eingeben.'); return; }
+  const ll = capture.placeMarker.getLatLng();
+  const d = loadDrafts();
+  d.o.push({ id:newId(), lat:+ll.lat.toFixed(6), lng:+ll.lng.toFixed(6), n:name, k:capture.form.k,
+             i:(document.getElementById('capInfo').value||'').trim().slice(0,600) });
+  saveDrafts(d);
+  removePlaceMarker();
+  capture.view = 'home'; renderCapPanel(); renderGeo();
+  showToast('Ort als Entwurf gespeichert.');
+}
+
+// ---------- Hinweis zu bestehendem Weg ----------
+function openNoteForm(edgeId){
+  capture.noteEdgeId = edgeId;
+  capture.view = 'note';
+  renderCapPanel(); renderGeo();
+}
+function saveNoteDraft(){
+  const text = (document.getElementById('capInfo').value||'').trim().slice(0,600);
+  if(!text){ showToast('Bitte den Hinweis eintippen.'); return; }
+  const e = state.edges.find(x=>x.id===capture.noteEdgeId);
+  const d = loadDrafts();
+  d.h.push({ id:newId(), e:capture.noteEdgeId, n: e ? edgeTitleLong(e) : '', x:text });
+  saveDrafts(d);
+  capture.noteEdgeId = null;
+  capture.view = 'home'; renderCapPanel(); renderGeo();
+  showToast('Hinweis als Entwurf gespeichert.');
+}
+function edgeTitleLong(e){
+  const a = nodeById(e.from), b = nodeById(e.to);
+  return (e.name ? e.name + ': ' : (EDGE_TYPE_LABEL[e.type] || 'Weg') + ' ') + (a ? a.name : '?') + ' ↔ ' + (b ? b.name : '?');
+}
+
+// ---------- Senden ----------
+async function buildPackageUrl(){
+  const d = loadDrafts();
+  const pkg = { v:1, id:newId(), by:capName(), at:Date.now(),
+    t: d.t.map(t=>({ p:encodePolyline(t.pts), ty:t.ty, n:t.n, s:t.s, a:t.a, st:t.st, i:t.i })),
+    o: d.o.map(o=>({ la:o.lat, lo:o.lng, n:o.n, k:o.k, i:o.i })),
+    h: d.h.map(h=>({ e:h.e, n:h.n, x:h.x })) };
+  return location.origin + location.pathname + '#paket=' + await packToString(pkg);
+}
+async function sendDrafts(){
+  const d = loadDrafts();
+  if(!draftCount(d)) return;
+  const url = await buildPackageUrl();
+  lsSet(CAP_LASTSENT_KEY, { url, at:Date.now() });
+  const text = `Wegenetz – Änderungen von ${capName()} (${draftSummary(d)}). Zum Übernehmen in der Redaktion öffnen:`;
+  if(navigator.share){
+    try{
+      await navigator.share({ title:'Wegenetz – Änderungen', text, url });
+      const ok = await showConfirm('Wurde die Nachricht verschickt? Dann werden die Entwürfe hier entfernt.', { yes:'Ja, verschickt', no:'Noch behalten' });
+      if(ok){ saveDrafts({ t:[], o:[], h:[] }); renderCapPanel(); renderGeo(); showToast('Danke! Die Redaktion prüft deine Änderungen.'); }
+      return;
+    }catch(e){ if(e && e.name==='AbortError') return; }
+  }
+  capture.link = url;
+  capture.view = 'link';
+  renderCapPanel();
+  try{ await navigator.clipboard.writeText(text + ' ' + url); showToast('Link kopiert – jetzt in eine Nachricht an die Redaktion einfügen.'); }catch(e){}
+}
+function draftSummary(d){
+  const parts = [];
+  if(d.t.length) parts.push(d.t.length===1 ? '1 Weg' : d.t.length + ' Wege');
+  if(d.o.length) parts.push(d.o.length===1 ? '1 Ort' : d.o.length + ' Orte');
+  if(d.h.length) parts.push(d.h.length===1 ? '1 Hinweis' : d.h.length + ' Hinweise');
+  return parts.join(', ') || 'nichts';
+}
+
+// ---------- Panel ----------
+function chips(group, options, current){
+  return '<div class="cap-chips">' + options.map(([v, label])=>
+    `<button class="cap-chip${v===current ? ' on' : ''}" data-chip="${group}" data-val="${escapeHtml(v)}">${escapeHtml(label)}</button>`).join('') + '</div>';
+}
+function renderCapPanel(){
+  const panel = document.getElementById('capPanel');
+  if(!capture.active){ panel.style.display = 'none'; return; }
+  panel.style.display = 'block';
+  const name = capName();
+  const v = capture.view;
+  let h = '';
+  const head = (title, sub, closable)=>`<div class="cap-head"><div><div class="cap-title">${title}</div>${sub ? `<div class="cap-sub">${sub}</div>` : ''}</div>${closable ? '<button class="cap-x" data-act="exit" aria-label="Schließen">✕</button>' : ''}</div>`;
+  const recenter = capture.follow ? '' : '<button class="cap-btn" data-act="recenter" style="flex:0 0 auto;min-height:40px;font-size:14px;margin-bottom:4px;">◎ Karte auf mich</button>';
+  if(v==='name'){
+    h += head('Erfassen', 'Neue Wege und Orte für das Wegenetz sammeln', true);
+    h += `<label>Wie heißt du?</label><input type="text" id="capName" value="${escapeHtml(name)}" placeholder="Vorname" autocomplete="given-name">
+          <div class="cap-hint">Der Name wird mitgeschickt, damit die Redaktion weiß, von wem die Änderungen kommen.</div>
+          <div class="cap-row"><button class="cap-btn ok" data-act="saveName">Weiter</button></div>`;
+  } else if(v==='home'){
+    const d = loadDrafts();
+    h += head('Erfassen', `als <b>${escapeHtml(name)}</b> · <a data-act="rename">ändern</a>`, true);
+    h += recenter;
+    h += `<div class="cap-row"><button class="cap-btn rec" data-act="startRec">● Weg aufzeichnen</button>
+          <button class="cap-btn" data-act="place">📍 Ort hier setzen</button></div>
+          <div class="cap-hint">Einen bestehenden Weg auf der Karte antippen, um einen Hinweis dazu zu schicken (z. B. „gesperrt“ oder „sehr matschig“).</div>`;
+    if(draftCount(d)){
+      h += '<div class="cap-drafts">';
+      d.t.forEach(t=>{ h += `<div class="cap-draft"><span>〰 ${escapeHtml(t.n || EDGE_TYPE_LABEL[t.ty] || 'Weg')} · ${fmtLen(lineLength(t.pts))}</span><button data-act="del" data-kind="t" data-id="${t.id}" aria-label="Löschen">✕</button></div>`; });
+      d.o.forEach(o=>{ h += `<div class="cap-draft"><span>📍 ${escapeHtml(o.n)}</span><button data-act="del" data-kind="o" data-id="${o.id}" aria-label="Löschen">✕</button></div>`; });
+      d.h.forEach(x=>{ h += `<div class="cap-draft"><span>💬 ${escapeHtml(x.x)}</span><button data-act="del" data-kind="h" data-id="${x.id}" aria-label="Löschen">✕</button></div>`; });
+      h += '</div>';
+    }
+    h += `<button class="cap-btn send" data-act="send" ${draftCount(d) ? '' : 'disabled'}>📤 An die Redaktion senden${draftCount(d) ? ' (' + draftSummary(d) + ')' : ''}</button>`;
+    if(!draftCount(d)) h += '<div class="cap-hint">Noch keine Entwürfe. Sie bleiben auf deinem Handy, bis du sie sendest.</div>';
+  } else if(v==='rec'){
+    h += head('Aufzeichnung läuft', 'Den Weg einfach ablaufen', false);
+    h += `<div class="cap-stats" id="capRecStats"></div>
+          <div class="cap-hint">Bildschirm eingeschaltet lassen – bei gesperrtem Handy stoppt das iPhone die Standortbestimmung.</div>
+          ${recenter}
+          <div class="cap-row"><button class="cap-btn ok" data-act="stopRec">■ Fertig</button>
+          <button class="cap-btn" data-act="cancelRec">Verwerfen</button></div>`;
+  } else if(v==='track'){
+    h += head('Weg beschreiben', `${fmtLen(lineLength(capture.track))} aufgezeichnet`, false);
+    h += `<label>Art</label>${chips('ty', [['weg','Weg'],['steig','Steig'],['strasse','Straße']], capture.form.ty)}
+          <label>Name (falls bekannt)</label><input type="text" id="capName" placeholder="z. B. Naabtalweg">
+          <label>Untergrund</label>${chips('s', SURFACES.map(x=>[x,x]), capture.form.s)}
+          <label class="cap-check"><input type="checkbox" id="capAcc"> barrierefrei (Kinderwagen, Rollstuhl)</label>
+          <label class="cap-check"><input type="checkbox" id="capSteep"> steil / erschwert</label>
+          <label>Notiz (optional)</label><textarea id="capInfo" rows="2" placeholder="z. B. schöner Blick, bei Regen rutschig"></textarea>
+          <div class="cap-row"><button class="cap-btn ok" data-act="saveTrack">Speichern</button>
+          <button class="cap-btn" data-act="cancelRec">Verwerfen</button></div>`;
+  } else if(v==='place'){
+    h += head('Ort setzen', 'Den roten Punkt bei Bedarf auf der Karte verschieben', false);
+    h += `<label>Name</label><input type="text" id="capName" placeholder="z. B. Aussichtsbank am Hang">
+          <label>Art</label>${chips('k', [['regular','Ort / Abzweig'],['zoigl','🍺 Zoigl'],['wirtshaus','🍽️ Wirtshaus'],['uebernachtung','🛏️ Übernachtung'],['sehenswuerdigkeit','⭐ Sehenswert']], capture.form.k)}
+          <label>Notiz (optional)</label><textarea id="capInfo" rows="2"></textarea>
+          <div class="cap-row"><button class="cap-btn ok" data-act="savePlace">Speichern</button>
+          <button class="cap-btn" data-act="cancelPlace">Abbrechen</button></div>`;
+  } else if(v==='note'){
+    const e = state.edges.find(x=>x.id===capture.noteEdgeId);
+    h += head('Hinweis zum Weg', e ? escapeHtml(edgeTitleLong(e)) : '', false);
+    h += `<textarea id="capInfo" rows="3" placeholder="z. B. Weg ist gesperrt, Brücke kaputt, Name stimmt nicht…"></textarea>
+          <div class="cap-row"><button class="cap-btn ok" data-act="saveNote">Speichern</button>
+          <button class="cap-btn" data-act="cancelNote">Abbrechen</button></div>`;
+  } else if(v==='link'){
+    h += head('Link zum Senden', 'Teilen ist auf diesem Gerät nicht verfügbar', false);
+    h += `<div class="cap-hint">Diesen Link kopieren und als Nachricht an die Redaktion schicken (WhatsApp, Signal, Mail):</div>
+          <textarea rows="4" readonly onclick="this.select()">${escapeHtml(capture.link)}</textarea>
+          <div class="cap-row"><button class="cap-btn ok" data-act="linkDone">Verschickt – Entwürfe entfernen</button>
+          <button class="cap-btn" data-act="home">Zurück</button></div>`;
+  }
+  panel.innerHTML = h;
+  if(v==='rec') updateRecStats();
+  // Karte nur bis zur Oberkante des Panels, damit Mitte und Quellenangabe sichtbar bleiben
+  requestAnimationFrame(()=>{
+    if(!capture.active) return;
+    document.getElementById('geoMap').style.bottom = panel.offsetHeight + 'px';
+    if(geo) geo.map.invalidateSize();
+  });
+}
+document.getElementById('capPanel').addEventListener('click', async (ev)=>{
+  const chip = ev.target.closest('[data-chip]');
+  if(chip){
+    capture.form[chip.getAttribute('data-chip')] = chip.getAttribute('data-val');
+    chip.parentElement.querySelectorAll('.cap-chip').forEach(c=>c.classList.toggle('on', c===chip));
+    return;
+  }
+  const t = ev.target.closest('[data-act]');
+  if(!t) return;
+  const act = t.getAttribute('data-act');
+  if(act==='exit') exitCapture();
+  else if(act==='rename'){ capture.view = 'name'; renderCapPanel(); }
+  else if(act==='saveName'){
+    const n = (document.getElementById('capName').value||'').trim().slice(0,40);
+    if(!n){ showToast('Bitte einen Namen eingeben.'); return; }
+    try{ localStorage.setItem(CAP_NAME_KEY, n); }catch(e){}
+    capture.view = 'home'; renderCapPanel();
+  }
+  else if(act==='recenter'){ capture.follow = true; if(nav.pos) geo.map.setView([nav.pos.lat, nav.pos.lng], Math.max(geo.map.getZoom(), 17)); renderCapPanel(); }
+  else if(act==='startRec') startRecording();
+  else if(act==='stopRec') stopRecording();
+  else if(act==='cancelRec') cancelRecording();
+  else if(act==='saveTrack') saveTrackDraft();
+  else if(act==='place') openPlaceForm();
+  else if(act==='savePlace') savePlaceDraft();
+  else if(act==='cancelPlace'){ removePlaceMarker(); capture.view = 'home'; renderCapPanel(); }
+  else if(act==='saveNote') saveNoteDraft();
+  else if(act==='cancelNote'){ capture.noteEdgeId = null; capture.view = 'home'; renderCapPanel(); renderGeo(); }
+  else if(act==='send') sendDrafts();
+  else if(act==='home'){ capture.view = 'home'; renderCapPanel(); }
+  else if(act==='linkDone'){ saveDrafts({ t:[], o:[], h:[] }); capture.view = 'home'; renderCapPanel(); renderGeo(); }
+  else if(act==='del'){
+    const ok = await showConfirm('Diesen Entwurf löschen?', { yes:'Löschen', no:'Behalten' });
+    if(!ok) return;
+    const d = loadDrafts(), k = t.getAttribute('data-kind'), id = t.getAttribute('data-id');
+    d[k] = d[k].filter(x=>x.id!==id);
+    saveDrafts(d); renderCapPanel(); renderGeo();
+  }
+});
+
+// =====================================================================
+// Pakete empfangen (Link …#paket=…) und in der Redaktion übernehmen
+// =====================================================================
+function loadInbox(){ const v = lsGet(INBOX_KEY, []); return Array.isArray(v) ? v : []; }
+function saveInbox(v){ lsSet(INBOX_KEY, v); }
+function cleanText(v, max){ return typeof v==='string' ? v.slice(0, max) : ''; }
+function sanitizePackage(raw){
+  if(!raw || raw.v!==1) return null;
+  const okLL = (a, b)=> Number.isFinite(a) && Number.isFinite(b) && Math.abs(a)<=90 && Math.abs(b)<=180;
+  const pkg = { id: cleanText(raw.id, 40) || newId(), by: cleanText(raw.by, 40) || 'Unbekannt',
+                at: Number.isFinite(raw.at) ? raw.at : Date.now(), t:[], o:[], h:[] };
+  (Array.isArray(raw.t) ? raw.t : []).forEach(t=>{
+    let pts = [];
+    try{ pts = decodePolyline(String(t.p||'')); }catch(e){}
+    pts = pts.filter(p=>okLL(p[0], p[1]));
+    if(pts.length < 2) return;
+    pkg.t.push({ pts, ty: ['weg','steig','strasse'].includes(t.ty) ? t.ty : 'weg', n:cleanText(t.n, 80),
+                 s: SURFACES.includes(t.s) ? t.s : 'unbekannt', a:!!t.a, st:!!t.st, i:cleanText(t.i, 600) });
+  });
+  (Array.isArray(raw.o) ? raw.o : []).forEach(o=>{
+    if(!okLL(o.la, o.lo)) return;
+    pkg.o.push({ lat:o.la, lng:o.lo, n:cleanText(o.n, 80) || 'Neuer Ort', k: NODE_KINDS[o.k] ? o.k : 'regular', i:cleanText(o.i, 600) });
+  });
+  (Array.isArray(raw.h) ? raw.h : []).forEach(h=>{
+    const x = cleanText(h.x, 600);
+    if(x) pkg.h.push({ e:cleanText(h.e, 60), n:cleanText(h.n, 160), x });
+  });
+  return (pkg.t.length || pkg.o.length || pkg.h.length) ? pkg : null;
+}
+async function handleHash(){
+  const h = location.hash || '';
+  if(h.startsWith('#paket=')){
+    let pkg = null;
+    try{ pkg = sanitizePackage(await unpackString(h.slice(7))); }catch(e){ pkg = null; }
+    history.replaceState(null, '', location.pathname + location.search);
+    if(!pkg){ showToast('Das Paket konnte nicht gelesen werden – evtl. wurde der Link beim Kopieren abgeschnitten.'); return; }
+    const inbox = loadInbox();
+    if(!inbox.some(p=>p.id===pkg.id)){ inbox.push(pkg); saveInbox(inbox); }
+    const ok = await showConfirm(`Änderungspaket von ${pkg.by} erhalten (${draftSummary(pkg)}). Jetzt in der Redaktion ansehen?`, { yes:'Ansehen', no:'Später' });
+    if(!ok){ showToast('Das Paket wartet in der Redaktion unter „Eingegangene Pakete“.'); return; }
+    if(editing) previewPackage(pkg.id);
+    else { pendingPreviewId = pkg.id; openEditorGate(); }
+  } else if(h==='#erfassen' && !capture.active){
+    enterCapture();
+  }
+}
+
+function renderInbox(){
+  const box = document.getElementById('inboxList');
+  if(!box) return;
+  const inbox = loadInbox();
+  if(!inbox.length){ box.innerHTML = '<div class="hint" style="margin:0;">Keine offenen Pakete.</div>'; return; }
+  box.innerHTML = inbox.slice().reverse().map(p=>{
+    const when = new Date(p.at).toLocaleString('de-DE', { dateStyle:'short', timeStyle:'short' });
+    const items = [];
+    p.t.forEach((t, i)=> items.push(['t', i, `〰 ${escapeHtml(t.n || EDGE_TYPE_LABEL[t.ty])} · ${EDGE_TYPE_LABEL[t.ty]} · ${fmtLen(lineLength(t.pts))} · ${escapeHtml(t.s)}${t.a ? ' · ♿' : ''}${t.st ? ' · ▲' : ''}${t.i ? '<br><i>' + escapeHtml(t.i) + '</i>' : ''}`, t.skip]));
+    p.o.forEach((o, i)=> items.push(['o', i, `📍 ${(NODE_KINDS[o.k] && NODE_KINDS[o.k].icon) ? NODE_KINDS[o.k].icon + ' ' : ''}${escapeHtml(o.n)}${o.i ? '<br><i>' + escapeHtml(o.i) + '</i>' : ''}`, o.skip]));
+    p.h.forEach((x, i)=> items.push(['h', i, `💬 <b>${escapeHtml(x.n || 'Weg')}</b>: ${escapeHtml(x.x)}`, null]));
+    return `<div class="pkg${p.id===previewPkgId ? ' active' : ''}">
+      <div class="pkg-head"><b>Von ${escapeHtml(p.by)}</b> · ${when}</div>
+      ${items.map(([k, i, html, skip])=> k==='h'
+        ? `<div class="pkg-item"><span style="width:13px;"></span><div>${html}</div></div>`
+        : `<label class="pkg-item" style="font-family:inherit;text-transform:none;letter-spacing:0;color:var(--ink);margin:0;"><input type="checkbox" data-pkg="${p.id}" data-k="${k}" data-i="${i}" ${skip ? '' : 'checked'}><div>${html}</div></label>`).join('')}
+      <div class="pkg-btns">
+        <button class="btn-ghost btn-small" data-pact="show" data-pkg="${p.id}">Auf Karte zeigen</button>
+        <button class="btn-ghost btn-small" data-pact="apply" data-pkg="${p.id}" style="background:var(--accessible);color:#fff;border-color:var(--accessible);">Übernehmen</button>
+        <button class="btn-ghost btn-small" data-pact="drop" data-pkg="${p.id}">Verwerfen</button>
+      </div></div>`;
+  }).join('');
+}
+document.getElementById('inboxList').addEventListener('change', (ev)=>{
+  const cb = ev.target.closest('input[data-pkg]');
+  if(!cb) return;
+  const inbox = loadInbox();
+  const p = inbox.find(x=>x.id===cb.getAttribute('data-pkg'));
+  if(!p) return;
+  p[cb.getAttribute('data-k')][+cb.getAttribute('data-i')].skip = !cb.checked;
+  saveInbox(inbox);
+  renderGeo();
+});
+document.getElementById('inboxList').addEventListener('click', async (ev)=>{
+  const b = ev.target.closest('[data-pact]');
+  if(!b) return;
+  const id = b.getAttribute('data-pkg'), act = b.getAttribute('data-pact');
+  if(act==='show') previewPackage(id);
+  else if(act==='apply') applyPackage(id);
+  else if(act==='drop'){
+    const ok = await showConfirm('Dieses Paket verwerfen? Es wird nichts übernommen.', { yes:'Verwerfen', no:'Behalten' });
+    if(!ok) return;
+    saveInbox(loadInbox().filter(p=>p.id!==id));
+    if(previewPkgId===id) previewPkgId = null;
+    renderInbox(); renderGeo();
+  }
+});
+
+function previewPackage(id){
+  const p = loadInbox().find(x=>x.id===id);
+  if(!p) return;
+  previewPkgId = id;
+  if(viewMode!=='geo') setViewMode('geo');
+  if(!geo) return;
+  const pts = [];
+  p.t.forEach(t=>pts.push(...t.pts));
+  p.o.forEach(o=>pts.push([o.lat, o.lng]));
+  p.h.forEach(h=>{ const e = state.edges.find(x=>x.id===h.e); const ll = e && geoLatLngsFor(e); if(ll) pts.push(...ll); });
+  if(pts.length) geo.map.fitBounds(L.latLngBounds(pts), { padding:[80,80], maxZoom:18 });
+  renderInbox(); renderGeo();
+  const sec = document.querySelector('.section-inbox');
+  if(sec) sec.scrollIntoView({ behavior:'smooth', block:'start' });
+}
+function renderPkgPreview(net){
+  if(!previewPkgId) return;
+  const p = loadInbox().find(x=>x.id===previewPkgId);
+  if(!p) return;
+  p.h.forEach(h=>{ const e = state.edges.find(x=>x.id===h.e); const ll = e && geoLatLngsFor(e);
+    if(ll) L.polyline(ll, { color:'#ff9f00', weight:16, opacity:0.45, interactive:false, lineCap:'round' }).addTo(net); });
+  p.t.forEach(t=> L.polyline(t.pts, { color:'#ff9f00', weight:6, opacity: t.skip ? 0.3 : 0.95, dashArray:'10,6', interactive:false }).addTo(net));
+  p.o.forEach(o=> L.marker([o.lat, o.lng], { interactive:false, keyboard:false, zIndexOffset:1500,
+    icon: L.divIcon({ className:'geo-icon', html:`<div class="geo-draft"${o.skip ? ' style="opacity:.35"' : ''}></div><div class="geo-label keep">${escapeHtml(o.n)}</div>`, iconSize:[18,18], iconAnchor:[9,9] }) }).addTo(net));
+}
+
+// nächsten sichtbaren oder unsichtbaren Knoten im Umkreis finden
+function nearestNodeWithin(lat, lng, maxM){
+  let best = null, bd = Infinity;
+  state.nodes.forEach(n=>{ const d = haversine(lat, lng, n.lat, n.lng); if(d < bd){ bd = d; best = n; } });
+  return bd <= maxM ? best : null;
+}
+function addNodeFromPackage(lat, lng, name, kind){
+  const est = estimateGridPosition(lat, lng, null);
+  const { gx, gy } = est || getViewportCenterGrid();
+  const n = { id:'n' + Date.now() + Math.random().toString(36).slice(2, 5), name, lat:+lat.toFixed(7), lng:+lng.toFixed(7),
+              gx, gy, hidden:false, kind: kind || 'regular', review:true };
+  state.nodes.push(n);
+  return n;
+}
+async function applyPackage(id){
+  const inbox = loadInbox();
+  const p = inbox.find(x=>x.id===id);
+  if(!p) return;
+  const tracks = p.t.filter(t=>!t.skip), places = p.o.filter(o=>!o.skip);
+  if(!tracks.length && !places.length){
+    const ok = await showConfirm('Es ist nichts zum Übernehmen ausgewählt (Hinweise werden nur angezeigt). Paket als erledigt entfernen?', { yes:'Entfernen', no:'Behalten' });
+    if(ok){ saveInbox(inbox.filter(x=>x.id!==id)); previewPkgId = null; renderInbox(); renderGeo(); }
+    return;
+  }
+  const ok = await showConfirm(`${tracks.length} Weg(e) und ${places.length} Ort(e) von ${p.by} ins Wegenetz übernehmen? Neue Knoten werden im Plan als „bitte prüfen“ markiert.`, { yes:'Übernehmen', no:'Abbrechen' });
+  if(!ok) return;
+  let newNodes = 0;
+  // zuerst Orte, damit Wege an ihnen andocken können
+  places.forEach(o=>{ addNodeFromPackage(o.lat, o.lng, o.n, o.k); newNodes++; });
+  tracks.forEach((t, i)=>{
+    const a0 = t.pts[0], b0 = t.pts[t.pts.length-1];
+    let A = nearestNodeWithin(a0[0], a0[1], CAP_SNAP_M);
+    if(!A){ A = addNodeFromPackage(a0[0], a0[1], `${t.n || 'Neuer Weg'} – Anfang`, 'regular'); newNodes++; }
+    let B = nearestNodeWithin(b0[0], b0[1], CAP_SNAP_M);
+    if(!B || B.id===A.id){ B = addNodeFromPackage(b0[0], b0[1], `${t.n || 'Neuer Weg'} – Ende`, 'regular'); newNodes++; }
+    const geom = t.pts.map(q=>[q[0], q[1]]);
+    geom[0] = [A.lat, A.lng]; geom[geom.length-1] = [B.lat, B.lng];
+    const len = lineLength(geom);
+    const info = t.i || '';
+    state.edges.push({ id:'e' + Date.now() + '_' + i, type:t.ty, name:t.n, from:A.id, to:B.id,
+      timeMin: walkMinutes(len, t.ty, t.a), accessible:t.a, steep:t.st, surface:t.s, info, points:[], geometry:geom });
+  });
+  saveInbox(inbox.filter(x=>x.id!==id));
+  previewPkgId = null;
+  await save();
+  render(); renderInbox();
+  showToast(`Übernommen: ${tracks.length} Weg(e), ${places.length} Ort(e). ${newNodes} neue Knoten – bitte Namen und Lage im Plan prüfen ⚠.`);
+}
+
 // ---------- init ----------
 (async function init(){
   await load();
@@ -5318,7 +5984,10 @@ document.getElementById('editorBaseBtn').addEventListener('click', ()=> document
   if(startView==='geo') setViewMode('geo');
   startLocationWatch(); // eigenen Standort direkt beim Öffnen anzeigen
   setupCompassOnFirstTap();
-  maybeShowHelpOnStart();
+  try{ if(localStorage.getItem(CAP_FLAG_KEY)==='1') document.getElementById('captureToggle').style.display = 'block'; }catch(e){}
+  await handleHash();
+  window.addEventListener('hashchange', handleHash);
+  if(!capture.active) maybeShowHelpOnStart();
 })();
 
 // ---------- Web-App: Service Worker (Offline-Nutzung, Installation auf dem Handy) ----------
