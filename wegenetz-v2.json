@@ -1,5 +1,7 @@
 {
-  "schemaVersion": 1,
+  "app": "wegsteig",
+  "appVersion": 2,
+  "schemaVersion": 2,
   "gridUnit": 80,
   "gridSubdivision": 2,
   "navZoom": 2.1,
@@ -17,22 +19,24 @@
     {
       "id": "n1788099415829",
       "name": "Stachus",
-      "lat": 49.79871754892532,
-      "lng": 12.158582887843473,
+      "lat": 49.7987031,
+      "lng": 12.1585755,
       "gx": 14.5,
       "gy": 7.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788099451950",
       "name": "Hanslsteig",
-      "lat": 49.79933122139302,
-      "lng": 12.157924328975595,
+      "lat": 49.7993212,
+      "lng": 12.1578982,
       "gx": 13,
       "gy": 6,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788099475245",
@@ -47,32 +51,35 @@
     {
       "id": "n1788099527589",
       "name": "Schusterweg",
-      "lat": 49.80195944773293,
-      "lng": 12.155758505090992,
+      "lat": 49.8019241,
+      "lng": 12.1557887,
       "gx": 7,
       "gy": 0,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788099563573",
       "name": "Stadtplatz",
-      "lat": 49.80307286469388,
-      "lng": 12.154816401015625,
+      "lat": 49.8030943,
+      "lng": 12.1548392,
       "gx": 3.5,
       "gy": -3.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788099680665",
       "name": "Frühlingsstrasse",
-      "lat": 49.79978877663179,
-      "lng": 12.158372373251256,
+      "lat": 49.7998025,
+      "lng": 12.1583489,
       "gx": 14,
       "gy": 4,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788099942265",
@@ -107,52 +114,57 @@
     {
       "id": "n1788119563821",
       "name": "Parrplatz",
-      "lat": 49.80266896096643,
-      "lng": 12.15605623629772,
+      "lat": 49.8026434,
+      "lng": 12.1560958,
       "gx": 8.5,
       "gy": -3.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788119726045",
       "name": "Lehnerberg",
-      "lat": 49.80240662634883,
-      "lng": 12.155414158000115,
+      "lat": 49.8023474,
+      "lng": 12.1554159,
       "gx": 6,
       "gy": -1,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788119935548",
       "name": "Geschw.-Scholl-Strasse",
-      "lat": 49.803241212802845,
-      "lng": 12.155581031510978,
+      "lat": 49.8032311,
+      "lng": 12.1555822,
       "gx": 7,
       "gy": -5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788120275500",
       "name": "Schwanerweg",
-      "lat": 49.803021387022326,
-      "lng": 12.155798342895482,
+      "lat": 49.8029983,
+      "lng": 12.1558195,
       "gx": 8,
       "gy": -4,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788120421096",
       "name": "Zum Posterer",
-      "lat": 49.8031801258658,
-      "lng": 12.156271085708239,
+      "lat": 49.8028589,
+      "lng": 12.156525,
       "gx": 10,
       "gy": -5,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1788120569710",
@@ -167,22 +179,24 @@
     {
       "id": "n1788152339000",
       "name": "Stadtplatz",
-      "lat": 49.80304325296631,
-      "lng": 12.154116800050208,
+      "lat": 49.8030095,
+      "lng": 12.1540399,
       "gx": 1,
       "gy": -1,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788152516381",
       "name": "Dammststrasse",
-      "lat": 49.802679600219484,
-      "lng": 12.154321228583338,
+      "lat": 49.8026339,
+      "lng": 12.1542196,
       "gx": 2.5,
       "gy": 0.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788152681057",
@@ -197,12 +211,13 @@
     {
       "id": "n1788153011969",
       "name": "Zwischen den Stodln",
-      "lat": 49.80283122589916,
-      "lng": 12.154966664885869,
+      "lat": 49.8028347,
+      "lng": 12.1549934,
       "gx": 5,
       "gy": -2,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788153164420",
@@ -217,42 +232,46 @@
     {
       "id": "n1788153396935",
       "name": "Brauhaus/Zoiglskulptur",
-      "lat": 49.801669250165,
-      "lng": 12.15534088959158,
+      "lat": 49.8016402,
+      "lng": 12.1554118,
       "gx": 6.5,
       "gy": 1.5,
       "hidden": false,
-      "kind": "sehenswuerdigkeit"
+      "kind": "sehenswuerdigkeit",
+      "review": false
     },
     {
       "id": "n1788153495011",
       "name": "Braugasse",
-      "lat": 49.80175855218511,
-      "lng": 12.155816846149737,
+      "lat": 49.8017605,
+      "lng": 12.1558678,
       "gx": 7.5,
       "gy": 0.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788153650600",
       "name": "Zwischen den Stodln",
-      "lat": 49.80274631230983,
-      "lng": 12.154602757455756,
+      "lat": 49.8027308,
+      "lng": 12.1546327,
       "gx": 4,
       "gy": -1,
       "hidden": true,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788153988450",
       "name": "Naznsteig",
-      "lat": 49.80311574401541,
-      "lng": 12.15406264313135,
+      "lat": 49.8031177,
+      "lng": 12.154052,
       "gx": 1.5,
       "gy": -1.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788154061081",
@@ -367,12 +386,13 @@
     {
       "id": "n1788242245365",
       "name": "Stadlmanngasse",
-      "lat": 49.80150618886613,
-      "lng": 12.15600933502244,
+      "lat": 49.8015086,
+      "lng": 12.1560676,
       "gx": 8,
       "gy": 1,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788242441932",
@@ -387,8 +407,8 @@
     {
       "id": "n1788242591592",
       "name": "Furt",
-      "lat": 49.80114142868235,
-      "lng": 12.155605592012122,
+      "lat": 49.8011424,
+      "lng": 12.1556613,
       "gx": 6.5,
       "gy": 2.5,
       "hidden": false,
@@ -407,8 +427,8 @@
     {
       "id": "n1788243199567",
       "name": "Oberer Anger",
-      "lat": 49.800252525738806,
-      "lng": 12.156302250091638,
+      "lat": 49.8002197,
+      "lng": 12.1563533,
       "gx": 7.5,
       "gy": 5.5,
       "hidden": false,
@@ -417,18 +437,19 @@
     {
       "id": "n1788243341197",
       "name": "Oberer Anger",
-      "lat": 49.80040830410452,
-      "lng": 12.15682795693032,
+      "lat": 49.8004101,
+      "lng": 12.1568576,
       "gx": 10,
       "gy": 3,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788287598317",
       "name": "Oberer Anger",
-      "lat": 49.79962691055142,
-      "lng": 12.156905503137583,
+      "lat": 49.799612,
+      "lng": 12.1569487,
       "gx": 10,
       "gy": 6,
       "hidden": true,
@@ -437,12 +458,13 @@
     {
       "id": "n1788287702719",
       "name": "Am Anger",
-      "lat": 49.798543127533115,
-      "lng": 12.158116051539738,
+      "lat": 49.7985231,
+      "lng": 12.1581544,
       "gx": 13.5,
       "gy": 8.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788288144975",
@@ -451,18 +473,19 @@
       "lng": 12.157591815408662,
       "gx": 12.5,
       "gy": 5.5,
-      "hidden": true,
-      "kind": "regular"
+      "hidden": false,
+      "kind": "sehenswuerdigkeit"
     },
     {
       "id": "n1788288275516",
       "name": "Am Anger",
-      "lat": 49.7994171663613,
-      "lng": 12.157460098249333,
+      "lat": 49.799406,
+      "lng": 12.1575375,
       "gx": 11.5,
       "gy": 6.5,
       "hidden": true,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1788288563974",
@@ -477,8 +500,8 @@
     {
       "id": "n1788288603880",
       "name": "Schulweg",
-      "lat": 49.79923527203084,
-      "lng": 12.15620335071836,
+      "lat": 49.7991792,
+      "lng": 12.1562004,
       "gx": 7.5,
       "gy": 9,
       "hidden": false,
@@ -487,8 +510,8 @@
     {
       "id": "n1788288867993",
       "name": "Goethestrasse",
-      "lat": 49.798888581593005,
-      "lng": 12.155079988408515,
+      "lat": 49.7988641,
+      "lng": 12.1550363,
       "gx": 3.5,
       "gy": 9,
       "hidden": false,
@@ -587,8 +610,8 @@
     {
       "id": "n1795341293206",
       "name": "Hans-Böckler-Strasse",
-      "lat": 49.80005991241314,
-      "lng": 12.152305456684461,
+      "lat": 49.8000656,
+      "lng": 12.152338,
       "gx": -3.5,
       "gy": 7,
       "hidden": false,
@@ -637,12 +660,13 @@
     {
       "id": "n1795368909711",
       "name": "Gottesackerweg",
-      "lat": 49.80322132874246,
-      "lng": 12.156370270129706,
+      "lat": 49.803206,
+      "lng": 12.156356,
       "gx": 9.5,
       "gy": -5.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795368972344",
@@ -667,12 +691,13 @@
     {
       "id": "n1795370635442",
       "name": "Winterling-Porzellan-Strasse",
-      "lat": 49.799416385629115,
-      "lng": 12.160999207517508,
+      "lat": 49.7994285,
+      "lng": 12.1610123,
       "gx": 19.5,
       "gy": 3.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795370866649",
@@ -737,12 +762,13 @@
     {
       "id": "n1795372070483",
       "name": "Albert-Schweitzer-Strasse",
-      "lat": 49.79666550137539,
-      "lng": 12.16055729277682,
+      "lat": 49.7967277,
+      "lng": 12.1606207,
       "gx": 19,
       "gy": 12,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795372172855",
@@ -867,68 +893,74 @@
     {
       "id": "n1795815056095",
       "name": "Zum Roudn",
-      "lat": 49.80315889487311,
-      "lng": 12.154362383891028,
+      "lat": 49.8031272,
+      "lng": 12.1543604,
       "gx": 2,
       "gy": -2,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795815126458",
       "name": "Fiedlschneider",
-      "lat": 49.80328021241596,
-      "lng": 12.15548805614724,
+      "lat": 49.8032311,
+      "lng": 12.1554387,
       "gx": 6.5,
       "gy": -4.5,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795815175788",
       "name": "Binner",
-      "lat": 49.80360653699337,
-      "lng": 12.15614055503037,
+      "lat": 49.8035557,
+      "lng": 12.1562219,
       "gx": 9,
       "gy": -7,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795854931524",
       "name": "Gasthof Weißer Schwan",
-      "lat": 49.80274786543763,
-      "lng": 12.15622079081745,
+      "lat": 49.8027351,
+      "lng": 12.1562339,
       "gx": 9,
       "gy": -4,
       "hidden": false,
-      "kind": "uebernachtung"
+      "kind": "uebernachtung",
+      "review": false
     },
     {
       "id": "n1795855142395",
       "name": "beim Gloser",
-      "lat": 49.802453622138245,
-      "lng": 12.155824060152737,
+      "lat": 49.8024755,
+      "lng": 12.1558075,
       "gx": 7,
       "gy": -2,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795855287600",
       "name": "Wolframstubn",
-      "lat": 49.80203756439182,
-      "lng": 12.155180428565622,
+      "lat": 49.8020323,
+      "lng": 12.1551543,
       "gx": 5.5,
       "gy": 0.5,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795855413861",
       "name": "Schloßhof",
-      "lat": 49.80150736492024,
-      "lng": 12.15340237033411,
+      "lat": 49.8015216,
+      "lng": 12.1534216,
       "gx": 1,
       "gy": 3,
       "hidden": false,
@@ -937,8 +969,8 @@
     {
       "id": "n1795855449086",
       "name": "Schloßhof",
-      "lat": 49.80136497363291,
-      "lng": 12.153503623733798,
+      "lat": 49.8013865,
+      "lng": 12.1534002,
       "gx": 1,
       "gy": 3.5,
       "hidden": false,
@@ -997,72 +1029,79 @@
     {
       "id": "n1795947569921",
       "name": "Hammerweg",
-      "lat": 49.79874306038035,
-      "lng": 12.165980142338757,
+      "lat": 49.7987447,
+      "lng": 12.166028,
       "gx": 29.5,
       "gy": 4.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795947663501",
       "name": "Schafferhof",
-      "lat": 49.79967134498474,
-      "lng": 12.16433470696343,
+      "lat": 49.7997306,
+      "lng": 12.1642873,
       "gx": 26.5,
       "gy": 2,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795947775864",
       "name": "Burg Neuhaus",
-      "lat": 49.7995252006108,
-      "lng": 12.163587865848971,
+      "lat": 49.7994354,
+      "lng": 12.1633431,
       "gx": 25.5,
       "gy": 3,
       "hidden": false,
-      "kind": "sehenswuerdigkeit"
+      "kind": "sehenswuerdigkeit",
+      "review": false
     },
     {
       "id": "n1795947831330",
       "name": "Burgstrasse",
-      "lat": 49.79940972169512,
-      "lng": 12.164024682847847,
+      "lat": 49.7994147,
+      "lng": 12.1639949,
       "gx": 26.5,
       "gy": 3,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795948075450",
       "name": "Kirchsteig",
-      "lat": 49.800074859693495,
-      "lng": 12.16305478438887,
+      "lat": 49.8000587,
+      "lng": 12.1630374,
       "gx": 23.5,
       "gy": -0.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795948216392",
       "name": "Burgsteig",
-      "lat": 49.800050327372055,
-      "lng": 12.163165674349392,
+      "lat": 49.8000293,
+      "lng": 12.1630561,
       "gx": 24,
       "gy": 0,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795948357363",
       "name": "Lingl",
-      "lat": 49.80020649169325,
-      "lng": 12.165206698967689,
+      "lat": 49.8002405,
+      "lng": 12.1652462,
       "gx": 29,
       "gy": -0.5,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795948411463",
@@ -1097,32 +1136,35 @@
     {
       "id": "n1795948629846",
       "name": "Bahler",
-      "lat": 49.80056470475295,
-      "lng": 12.165902906026922,
+      "lat": 49.8005789,
+      "lng": 12.1658899,
       "gx": 30.5,
       "gy": -2,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795948660045",
       "name": "Käck'n",
-      "lat": 49.80078388547133,
-      "lng": 12.166339113015464,
+      "lat": 49.8007901,
+      "lng": 12.1663325,
       "gx": 31.5,
       "gy": -3,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795948686871",
       "name": "Schoilmichl",
-      "lat": 49.80085694549032,
-      "lng": 12.166612432584238,
+      "lat": 49.8009061,
+      "lng": 12.1666959,
       "gx": 32,
       "gy": -3.5,
       "hidden": false,
-      "kind": "zoigl"
+      "kind": "zoigl",
+      "review": false
     },
     {
       "id": "n1795948729905",
@@ -1187,22 +1229,24 @@
     {
       "id": "n1795949193465",
       "name": "Pointweg-Heimatweg",
-      "lat": 49.80132478301147,
-      "lng": 12.166603207872491,
+      "lat": 49.8013363,
+      "lng": 12.1665645,
       "gx": 32,
       "gy": -4.5,
       "hidden": true,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795949242410",
       "name": "Heimatweg",
-      "lat": 49.80100247355396,
-      "lng": 12.166740352067253,
+      "lat": 49.800978,
+      "lng": 12.1667093,
       "gx": 32.5,
       "gy": -4,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795949526830",
@@ -1217,142 +1261,156 @@
     {
       "id": "n1795949966124",
       "name": "Am Krähenhügel",
-      "lat": 49.79677788829807,
-      "lng": 12.16840773787894,
+      "lat": 49.7967631,
+      "lng": 12.168434,
       "gx": 35.5,
       "gy": 10,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950103128",
       "name": "Jägersteig",
-      "lat": 49.7981935375836,
-      "lng": 12.167966567756297,
+      "lat": 49.7984105,
+      "lng": 12.1683562,
       "gx": 34.5,
       "gy": 5.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950140817",
       "name": "Jägersteig",
-      "lat": 49.79800667257082,
-      "lng": 12.167025082897025,
+      "lat": 49.7979257,
+      "lng": 12.1670473,
       "gx": 29.5,
       "gy": 7,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950503397",
       "name": "Tulpenweg",
-      "lat": 49.79807183401814,
-      "lng": 12.167950243774078,
+      "lat": 49.7981249,
+      "lng": 12.1679565,
       "gx": 33.5,
       "gy": 6.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950588137",
       "name": "Tulpenweg",
-      "lat": 49.79837304849248,
-      "lng": 12.168017683074183,
+      "lat": 49.798362,
+      "lng": 12.1680021,
       "gx": 33.5,
       "gy": 5.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950800416",
       "name": "Hackenbühlsteig",
-      "lat": 49.79739843179775,
-      "lng": 12.169568273432853,
+      "lat": 49.7973579,
+      "lng": 12.1695149,
       "gx": 35.5,
       "gy": 7.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795950876483",
       "name": "Hackenbühlsteig",
-      "lat": 49.79750931358773,
-      "lng": 12.169849766230193,
+      "lat": 49.7975275,
+      "lng": 12.1698743,
       "gx": 36.5,
       "gy": 6.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795951041752",
       "name": "Gartenstrasse",
-      "lat": 49.7986719889048,
-      "lng": 12.168329304251843,
+      "lat": 49.7986858,
+      "lng": 12.1682864,
       "gx": 34.5,
       "gy": 4,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795951188942",
       "name": "Hackenbühlstrasse",
-      "lat": 49.796447015932195,
-      "lng": 12.170201953028132,
+      "lat": 49.7964273,
+      "lng": 12.1702109,
       "gx": 37.5,
       "gy": 10,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795951345996",
       "name": "Schulweg (Neuhaus)",
-      "lat": 49.79760314481907,
-      "lng": 12.17047906147819,
+      "lat": 49.7975795,
+      "lng": 12.1704859,
       "gx": 38,
       "gy": 6,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795951406573",
       "name": "Hl. Geist Kirche",
-      "lat": 49.798445153064186,
-      "lng": 12.170928346254694,
+      "lat": 49.7984071,
+      "lng": 12.1708345,
       "gx": 39,
       "gy": 3,
       "hidden": false,
-      "kind": "sehenswuerdigkeit"
+      "kind": "sehenswuerdigkeit",
+      "review": false
     },
     {
       "id": "n1795951594084",
       "name": "Hackenbühlstrasse",
-      "lat": 49.799651383997954,
-      "lng": 12.168160913247696,
+      "lat": 49.7996813,
+      "lng": 12.1682328,
       "gx": 34.5,
       "gy": 1.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "regular",
+      "review": false
     },
     {
       "id": "n1795953067015",
       "name": "Gasthof Weißer Schwan",
-      "lat": 49.80274786543763,
-      "lng": 12.15622079081745,
+      "lat": 49.8027481,
+      "lng": 12.1562152,
       "gx": 8.5,
       "gy": -4,
       "hidden": false,
-      "kind": "wirtshaus"
+      "kind": "wirtshaus",
+      "review": false
     },
     {
       "id": "n1795953530304",
       "name": "Kirche St. Emmeram",
-      "lat": 49.80267328969799,
-      "lng": 12.155431389986921,
+      "lat": 49.8026442,
+      "lng": 12.1553649,
       "gx": 7,
       "gy": -3,
       "hidden": false,
-      "kind": "sehenswuerdigkeit"
+      "kind": "sehenswuerdigkeit",
+      "review": false
     },
     {
       "id": "n1795953773175",
@@ -1367,12 +1425,13 @@
     {
       "id": "n1795953903692",
       "name": "Brauhaus Neuhaus",
-      "lat": 49.8005501336315,
-      "lng": 12.167207319378482,
+      "lat": 49.8005954,
+      "lng": 12.1672189,
       "gx": 33.5,
       "gy": -3,
       "hidden": false,
-      "kind": "sehenswuerdigkeit"
+      "kind": "sehenswuerdigkeit",
+      "review": false
     },
     {
       "id": "n1796106427460",
@@ -1513,6 +1572,27 @@
       "gy": -1,
       "hidden": true,
       "kind": "regular"
+    },
+    {
+      "id": "n1796386285567",
+      "name": "Oberer Anger",
+      "lat": 49.8002474,
+      "lng": 12.1565196,
+      "gx": 8.5,
+      "gy": 4.5,
+      "hidden": true,
+      "kind": "regular"
+    },
+    {
+      "id": "n1796398808287",
+      "name": "Rot-Kreuz-Platz",
+      "lat": 49.7964654,
+      "lng": 12.1693084,
+      "gx": 36.5,
+      "gy": 10,
+      "hidden": false,
+      "kind": "regular",
+      "review": false
     }
   ],
   "edges": [
@@ -1522,12 +1602,26 @@
       "name": "",
       "from": "n1788099415829",
       "to": "n1788099451950",
-      "timeMin": 1,
+      "timeMin": 2,
       "accessible": true,
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7987031,
+          12.1585755
+        ],
+        [
+          49.7987845,
+          12.1584374
+        ],
+        [
+          49.7993212,
+          12.1578982
+        ]
+      ]
     },
     {
       "id": "e1788099768166",
@@ -1535,7 +1629,7 @@
       "name": "Hanslsteig",
       "from": "n1788099451950",
       "to": "n1788099680665",
-      "timeMin": 5,
+      "timeMin": 3,
       "accessible": false,
       "steep": true,
       "surface": "Schotter",
@@ -1549,6 +1643,48 @@
           "gx": 16,
           "gy": 6
         }
+      ],
+      "geometry": [
+        [
+          49.7993212,
+          12.1578982
+        ],
+        [
+          49.7993541,
+          12.1580686
+        ],
+        [
+          49.799322,
+          12.1582751
+        ],
+        [
+          49.7992303,
+          12.1584213
+        ],
+        [
+          49.7991203,
+          12.1585688
+        ],
+        [
+          49.7991316,
+          12.1586023
+        ],
+        [
+          49.7993549,
+          12.1585567
+        ],
+        [
+          49.7995203,
+          12.1585044
+        ],
+        [
+          49.799683,
+          12.1584333
+        ],
+        [
+          49.7998025,
+          12.1583489
+        ]
       ]
     },
     {
@@ -1610,7 +1746,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8006364,
+          12.1567463
+        ],
+        [
+          49.8015086,
+          12.1560676
+        ]
+      ]
     },
     {
       "id": "e1788117949391",
@@ -1697,7 +1843,17 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8023474,
+          12.1554159
+        ],
+        [
+          49.8024755,
+          12.1558075
+        ]
+      ]
     },
     {
       "id": "e1788120011470",
@@ -1710,7 +1866,17 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8032311,
+          12.1555822
+        ],
+        [
+          49.8029983,
+          12.1558195
+        ]
+      ]
     },
     {
       "id": "e1788120127893",
@@ -1723,7 +1889,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8032311,
+          12.1555822
+        ],
+        [
+          49.8032311,
+          12.1554387
+        ]
+      ]
     },
     {
       "id": "e1788120489389",
@@ -1736,7 +1912,25 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8029983,
+          12.1558195
+        ],
+        [
+          49.8030147,
+          12.1558852
+        ],
+        [
+          49.8031272,
+          12.156128
+        ],
+        [
+          49.803206,
+          12.156356
+        ]
+      ]
     },
     {
       "id": "e1788120618334",
@@ -1762,7 +1956,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8034342,
+          12.1560934
+        ],
+        [
+          49.8032311,
+          12.1555822
+        ]
+      ]
     },
     {
       "id": "e1788122507174",
@@ -1775,7 +1979,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8026434,
+          12.1560958
+        ],
+        [
+          49.8029983,
+          12.1558195
+        ]
+      ]
     },
     {
       "id": "e1788124139016",
@@ -1814,7 +2028,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8031177,
+          12.154052
+        ],
+        [
+          49.8031272,
+          12.1543604
+        ]
+      ]
     },
     {
       "id": "e1788152590621",
@@ -1892,7 +2116,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8022319,
+          12.1549771
+        ],
+        [
+          49.8023474,
+          12.1554159
+        ]
+      ]
     },
     {
       "id": "e1788153453195",
@@ -1905,7 +2139,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8022319,
+          12.1549771
+        ],
+        [
+          49.8020323,
+          12.1551543
+        ]
+      ]
     },
     {
       "id": "e1788153525498",
@@ -1918,7 +2162,21 @@
       "steep": true,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8017605,
+          12.1558678
+        ],
+        [
+          49.8016583,
+          12.1555513
+        ],
+        [
+          49.8016402,
+          12.1554118
+        ]
+      ]
     },
     {
       "id": "e1788153697264",
@@ -2223,7 +2481,25 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8011424,
+          12.1556613
+        ],
+        [
+          49.8012983,
+          12.1557337
+        ],
+        [
+          49.8013917,
+          12.155782
+        ],
+        [
+          49.8015086,
+          12.1560676
+        ]
+      ]
     },
     {
       "id": "e1788242742119",
@@ -2236,7 +2512,25 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8011424,
+          12.1556613
+        ],
+        [
+          49.8010247,
+          12.1555513
+        ],
+        [
+          49.8010005,
+          12.1553743
+        ],
+        [
+          49.8010638,
+          12.1549521
+        ]
+      ]
     },
     {
       "id": "e1788242937381",
@@ -2280,6 +2574,44 @@
           "gx": 5,
           "gy": 3.5
         }
+      ],
+      "geometry": [
+        [
+          49.8002197,
+          12.1563533
+        ],
+        [
+          49.800282,
+          12.1560851
+        ],
+        [
+          49.8005478,
+          12.1558638
+        ],
+        [
+          49.8007027,
+          12.1556626
+        ],
+        [
+          49.8008135,
+          12.15555
+        ],
+        [
+          49.8008646,
+          12.1554011
+        ],
+        [
+          49.8009321,
+          12.1552603
+        ],
+        [
+          49.8010308,
+          12.1549988
+        ],
+        [
+          49.8010638,
+          12.1549521
+        ]
       ]
     },
     {
@@ -2293,13 +2625,23 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7995513,
+          12.1575918
+        ],
+        [
+          49.7993212,
+          12.1578982
+        ]
+      ]
     },
     {
       "id": "e1788243438352",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1788243341197",
+      "from": "n1796386285567",
       "to": "n1788243199567",
       "timeMin": 1,
       "accessible": true,
@@ -2319,7 +2661,21 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7987031,
+          12.1585755
+        ],
+        [
+          49.7986771,
+          12.1585286
+        ],
+        [
+          49.7985231,
+          12.1581544
+        ]
+      ]
     },
     {
       "id": "e1788287825259",
@@ -2337,15 +2693,29 @@
           "gx": 9.5,
           "gy": 6.5
         }
+      ],
+      "geometry": [
+        [
+          49.8002197,
+          12.1563533
+        ],
+        [
+          49.8001072,
+          12.1563238
+        ],
+        [
+          49.7996735,
+          12.1566158
+        ]
       ]
     },
     {
       "id": "e1788287861597",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1788243199567",
+      "from": "n1796386285567",
       "to": "n1788287598317",
-      "timeMin": 2,
+      "timeMin": 1,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
@@ -2355,6 +2725,28 @@
           "gx": 8.5,
           "gy": 4.5
         }
+      ],
+      "geometry": [
+        [
+          49.8002474,
+          12.1565196
+        ],
+        [
+          49.800179,
+          12.1566269
+        ],
+        [
+          49.7998735,
+          12.1569005
+        ],
+        [
+          49.7997367,
+          12.1569675
+        ],
+        [
+          49.799612,
+          12.1569487
+        ]
       ]
     },
     {
@@ -2373,6 +2765,32 @@
           "gx": 10.5,
           "gy": 6.5
         }
+      ],
+      "geometry": [
+        [
+          49.799406,
+          12.1575375
+        ],
+        [
+          49.7994129,
+          12.157398
+        ],
+        [
+          49.7993878,
+          12.1572733
+        ],
+        [
+          49.7993766,
+          12.1571727
+        ],
+        [
+          49.7993982,
+          12.1571043
+        ],
+        [
+          49.799612,
+          12.1569487
+        ]
       ]
     },
     {
@@ -2386,7 +2804,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7995513,
+          12.1575918
+        ],
+        [
+          49.8004101,
+          12.1568576
+        ]
+      ]
     },
     {
       "id": "e1788288335502",
@@ -2399,7 +2827,29 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7995513,
+          12.1575918
+        ],
+        [
+          49.799535,
+          12.1575589
+        ],
+        [
+          49.7995012,
+          12.1575308
+        ],
+        [
+          49.7994259,
+          12.1575455
+        ],
+        [
+          49.799406,
+          12.1575375
+        ]
+      ]
     },
     {
       "id": "e1788288675435",
@@ -2421,6 +2871,28 @@
           "gx": 8.5,
           "gy": 8
         }
+      ],
+      "geometry": [
+        [
+          49.7996735,
+          12.1566158
+        ],
+        [
+          49.7996051,
+          12.1564633
+        ],
+        [
+          49.7994874,
+          12.1565437
+        ],
+        [
+          49.7992866,
+          12.1565115
+        ],
+        [
+          49.7991792,
+          12.1562004
+        ]
       ]
     },
     {
@@ -2596,6 +3068,20 @@
           "gx": 9.5,
           "gy": 6.5
         }
+      ],
+      "geometry": [
+        [
+          49.7996735,
+          12.1566158
+        ],
+        [
+          49.7995921,
+          12.1567382
+        ],
+        [
+          49.799612,
+          12.1569487
+        ]
       ]
     },
     {
@@ -2780,6 +3266,28 @@
           "gx": 15.5,
           "gy": 7.5
         }
+      ],
+      "geometry": [
+        [
+          49.7987031,
+          12.1585755
+        ],
+        [
+          49.7987429,
+          12.1590972
+        ],
+        [
+          49.7987741,
+          12.1594566
+        ],
+        [
+          49.7993835,
+          12.1607924
+        ],
+        [
+          49.7994285,
+          12.1610123
+        ]
       ]
     },
     {
@@ -2788,12 +3296,26 @@
       "name": "Winterling-Porzellan-Strasse",
       "from": "n1795370635442",
       "to": "n1795370866649",
-      "timeMin": 2,
+      "timeMin": 3,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7994285,
+          12.1610123
+        ],
+        [
+          49.7983551,
+          12.1616721
+        ],
+        [
+          49.7982187,
+          12.1618132
+        ]
+      ]
     },
     {
       "id": "e1795371030664",
@@ -2801,7 +3323,7 @@
       "name": "Akaziensteig",
       "from": "n1795370956733",
       "to": "n1795370866649",
-      "timeMin": 5,
+      "timeMin": 6,
       "accessible": false,
       "steep": true,
       "surface": "Treppe",
@@ -2815,6 +3337,32 @@
           "gx": 20,
           "gy": 8
         }
+      ],
+      "geometry": [
+        [
+          49.7963137,
+          12.1615902
+        ],
+        [
+          49.7969804,
+          12.1629328
+        ],
+        [
+          49.7974306,
+          12.1625304
+        ],
+        [
+          49.798085,
+          12.1618062
+        ],
+        [
+          49.7981543,
+          12.161774
+        ],
+        [
+          49.7982187,
+          12.1618132
+        ]
       ]
     },
     {
@@ -2828,7 +3376,25 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7987031,
+          12.1585755
+        ],
+        [
+          49.7977492,
+          12.1591991
+        ],
+        [
+          49.7968939,
+          12.1603203
+        ],
+        [
+          49.7967277,
+          12.1606207
+        ]
+      ]
     },
     {
       "id": "e1795371432422",
@@ -2849,12 +3415,30 @@
       "name": "Am Anger",
       "from": "n1788288275516",
       "to": "n1788287702719",
-      "timeMin": 1,
+      "timeMin": 2,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.799406,
+          12.1575375
+        ],
+        [
+          49.7992156,
+          12.1576139
+        ],
+        [
+          49.7990779,
+          12.1575938
+        ],
+        [
+          49.7985231,
+          12.1581544
+        ]
+      ]
     },
     {
       "id": "e1795371748465",
@@ -3046,7 +3630,25 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7994285,
+          12.1610123
+        ],
+        [
+          49.7995116,
+          12.1612215
+        ],
+        [
+          49.7995636,
+          12.1616185
+        ],
+        [
+          49.7996185,
+          12.1622689
+        ]
+      ]
     },
     {
       "id": "e1795501825778",
@@ -3240,6 +3842,20 @@
           "gx": 5.5,
           "gy": -3.5
         }
+      ],
+      "geometry": [
+        [
+          49.8030943,
+          12.1548392
+        ],
+        [
+          49.8031653,
+          12.1553273
+        ],
+        [
+          49.8032311,
+          12.1554387
+        ]
       ]
     },
     {
@@ -3253,7 +3869,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8030943,
+          12.1548392
+        ],
+        [
+          49.8031272,
+          12.1543604
+        ]
+      ]
     },
     {
       "id": "e1795855036287",
@@ -3266,7 +3892,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8028589,
+          12.156525
+        ],
+        [
+          49.8027351,
+          12.1562339
+        ]
+      ]
     },
     {
       "id": "e1795855224615",
@@ -3279,7 +3915,17 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8026434,
+          12.1560958
+        ],
+        [
+          49.8024755,
+          12.1558075
+        ]
+      ]
     },
     {
       "id": "e1795855359082",
@@ -3292,7 +3938,17 @@
       "steep": false,
       "surface": "Pflaster",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8016402,
+          12.1554118
+        ],
+        [
+          49.8020323,
+          12.1551543
+        ]
+      ]
     },
     {
       "id": "e1795855613778",
@@ -3305,7 +3961,21 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8015216,
+          12.1534216
+        ],
+        [
+          49.801551,
+          12.1539259
+        ],
+        [
+          49.8017002,
+          12.1543709
+        ]
+      ]
     },
     {
       "id": "e1795855660157",
@@ -3323,6 +3993,24 @@
           "gx": -1,
           "gy": 3
         }
+      ],
+      "geometry": [
+        [
+          49.8015216,
+          12.1534216
+        ],
+        [
+          49.8015302,
+          12.1531695
+        ],
+        [
+          49.8013917,
+          12.1524829
+        ],
+        [
+          49.8012232,
+          12.1522875
+        ]
       ]
     },
     {
@@ -3428,7 +4116,41 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7996185,
+          12.1622689
+        ],
+        [
+          49.7990996,
+          12.1627396
+        ],
+        [
+          49.7988537,
+          12.1632546
+        ],
+        [
+          49.7987776,
+          12.1635282
+        ],
+        [
+          49.7987395,
+          12.163834
+        ],
+        [
+          49.7985836,
+          12.1645635
+        ],
+        [
+          49.7985386,
+          12.164982
+        ],
+        [
+          49.7985654,
+          12.165309
+        ]
+      ]
     },
     {
       "id": "e1795947604025",
@@ -3463,6 +4185,60 @@
           "gx": 27,
           "gy": 3.5
         }
+      ],
+      "geometry": [
+        [
+          49.7987447,
+          12.166028
+        ],
+        [
+          49.7989299,
+          12.1660039
+        ],
+        [
+          49.7990442,
+          12.1658993
+        ],
+        [
+          49.7990546,
+          12.1658
+        ],
+        [
+          49.7989611,
+          12.1656069
+        ],
+        [
+          49.7989368,
+          12.1654084
+        ],
+        [
+          49.7989472,
+          12.1651563
+        ],
+        [
+          49.7989992,
+          12.1648344
+        ],
+        [
+          49.7991203,
+          12.1645367
+        ],
+        [
+          49.7991948,
+          12.1642604
+        ],
+        [
+          49.7992744,
+          12.1640593
+        ],
+        [
+          49.7993333,
+          12.1640003
+        ],
+        [
+          49.7994147,
+          12.1639949
+        ]
       ]
     },
     {
@@ -3476,7 +4252,21 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7994354,
+          12.1633431
+        ],
+        [
+          49.7994389,
+          12.1636556
+        ],
+        [
+          49.7994147,
+          12.1639949
+        ]
+      ]
     },
     {
       "id": "e1795947982536",
@@ -3494,6 +4284,16 @@
           "gx": 27,
           "gy": 2.5
         }
+      ],
+      "geometry": [
+        [
+          49.7994733,
+          12.1643969
+        ],
+        [
+          49.7994147,
+          12.1639949
+        ]
       ]
     },
     {
@@ -3507,7 +4307,21 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7996185,
+          12.1622689
+        ],
+        [
+          49.7997955,
+          12.1626484
+        ],
+        [
+          49.8000587,
+          12.1630374
+        ]
+      ]
     },
     {
       "id": "e1795948263897",
@@ -3538,6 +4352,28 @@
           "gx": 24,
           "gy": 1.5
         }
+      ],
+      "geometry": [
+        [
+          49.8000293,
+          12.1630561
+        ],
+        [
+          49.7999271,
+          12.1630964
+        ],
+        [
+          49.7994995,
+          12.1631004
+        ],
+        [
+          49.7994476,
+          12.1631393
+        ],
+        [
+          49.7994354,
+          12.1633431
+        ]
       ]
     },
     {
@@ -3551,7 +4387,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7994733,
+          12.1643969
+        ],
+        [
+          49.7997306,
+          12.1642873
+        ]
+      ]
     },
     {
       "id": "e1795948536922",
@@ -3564,7 +4410,29 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7994733,
+          12.1643969
+        ],
+        [
+          49.7994986,
+          12.1645649
+        ],
+        [
+          49.7995627,
+          12.164695
+        ],
+        [
+          49.799651,
+          12.1647151
+        ],
+        [
+          49.7998683,
+          12.1646563
+        ]
+      ]
     },
     {
       "id": "e1795948574179",
@@ -3577,7 +4445,29 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8002405,
+          12.1652462
+        ],
+        [
+          49.8001816,
+          12.1650665
+        ],
+        [
+          49.8000786,
+          12.1647862
+        ],
+        [
+          49.7999773,
+          12.1646936
+        ],
+        [
+          49.7998683,
+          12.1646563
+        ]
+      ]
     },
     {
       "id": "e1795948803291",
@@ -3774,7 +4664,21 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8002405,
+          12.1652462
+        ],
+        [
+          49.8002786,
+          12.1653025
+        ],
+        [
+          49.8003509,
+          12.1654336
+        ]
+      ]
     },
     {
       "id": "e1795949792485",
@@ -3787,7 +4691,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8005789,
+          12.1658899
+        ],
+        [
+          49.8003509,
+          12.1654336
+        ]
+      ]
     },
     {
       "id": "e1795949809967",
@@ -3800,7 +4714,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8005789,
+          12.1658899
+        ],
+        [
+          49.8007901,
+          12.1663325
+        ]
+      ]
     },
     {
       "id": "e1795949826008",
@@ -3813,7 +4737,21 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8009061,
+          12.1666959
+        ],
+        [
+          49.8008603,
+          12.1664813
+        ],
+        [
+          49.8007901,
+          12.1663325
+        ]
+      ]
     },
     {
       "id": "e1795949854959",
@@ -3839,20 +4777,56 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7998683,
+          12.1646563
+        ],
+        [
+          49.7997306,
+          12.1642873
+        ]
+      ]
     },
     {
       "id": "e1795950011341",
       "type": "weg",
       "name": "Krähenhügel",
-      "from": "n1795947442717",
+      "from": "n1795947569921",
       "to": "n1795950140817",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7987447,
+          12.166028
+        ],
+        [
+          49.7986269,
+          12.1663271
+        ],
+        [
+          49.798588,
+          12.1664384
+        ],
+        [
+          49.7984798,
+          12.1666194
+        ],
+        [
+          49.7983066,
+          12.1668005
+        ],
+        [
+          49.7979257,
+          12.1670473
+        ]
+      ]
     },
     {
       "id": "e1795950218005",
@@ -3870,6 +4844,44 @@
           "gx": 32.5,
           "gy": 10
         }
+      ],
+      "geometry": [
+        [
+          49.7967631,
+          12.168434
+        ],
+        [
+          49.7967692,
+          12.1683267
+        ],
+        [
+          49.7968229,
+          12.1681148
+        ],
+        [
+          49.7969363,
+          12.1677513
+        ],
+        [
+          49.7970029,
+          12.1676588
+        ],
+        [
+          49.7971293,
+          12.1675569
+        ],
+        [
+          49.797441,
+          12.1673825
+        ],
+        [
+          49.7976851,
+          12.1671867
+        ],
+        [
+          49.7979257,
+          12.1670473
+        ]
       ]
     },
     {
@@ -3896,6 +4908,56 @@
           "gx": 30.5,
           "gy": 6.5
         }
+      ],
+      "geometry": [
+        [
+          49.798362,
+          12.1680021
+        ],
+        [
+          49.7984157,
+          12.1679284
+        ],
+        [
+          49.7984131,
+          12.1678586
+        ],
+        [
+          49.798285,
+          12.167872
+        ],
+        [
+          49.7981266,
+          12.1675998
+        ],
+        [
+          49.7981664,
+          12.1674402
+        ],
+        [
+          49.798143,
+          12.1673182
+        ],
+        [
+          49.797911,
+          12.1673343
+        ],
+        [
+          49.7978868,
+          12.1673034
+        ],
+        [
+          49.7978781,
+          12.167235
+        ],
+        [
+          49.7979379,
+          12.1671009
+        ],
+        [
+          49.7979257,
+          12.1670473
+        ]
       ]
     },
     {
@@ -3914,6 +4976,28 @@
           "gx": 33.5,
           "gy": 8
         }
+      ],
+      "geometry": [
+        [
+          49.7981249,
+          12.1679565
+        ],
+        [
+          49.7978738,
+          12.1679378
+        ],
+        [
+          49.7972575,
+          12.1681148
+        ],
+        [
+          49.7970047,
+          12.1682543
+        ],
+        [
+          49.7967631,
+          12.168434
+        ]
       ]
     },
     {
@@ -3927,7 +5011,21 @@
       "steep": true,
       "surface": "Wurzeln/Fels",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.798362,
+          12.1680021
+        ],
+        [
+          49.7983517,
+          12.1681041
+        ],
+        [
+          49.7984105,
+          12.1683562
+        ]
+      ]
     },
     {
       "id": "e1795950728263",
@@ -3940,7 +5038,17 @@
       "steep": true,
       "surface": "Wurzeln/Fels",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7981249,
+          12.1679565
+        ],
+        [
+          49.798362,
+          12.1680021
+        ]
+      ]
     },
     {
       "id": "e1795950915828",
@@ -3948,18 +5056,40 @@
       "name": "Hackenbühlsteig",
       "from": "n1795950800416",
       "to": "n1795950876483",
-      "timeMin": 2,
+      "timeMin": 1,
       "accessible": false,
       "steep": true,
       "surface": "Treppe",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7973579,
+          12.1695149
+        ],
+        [
+          49.7973916,
+          12.1696034
+        ],
+        [
+          49.7974392,
+          12.1697576
+        ],
+        [
+          49.7974834,
+          12.1698287
+        ],
+        [
+          49.7975275,
+          12.1698743
+        ]
+      ]
     },
     {
       "id": "e1795950940333",
       "type": "strasse",
       "name": "Gaartenstrasse",
-      "from": "n1795949966124",
+      "from": "n1796398808287",
       "to": "n1795950800416",
       "timeMin": 1,
       "accessible": true,
@@ -3984,6 +5114,28 @@
           "gx": 34.5,
           "gy": 7
         }
+      ],
+      "geometry": [
+        [
+          49.7984105,
+          12.1683562
+        ],
+        [
+          49.7977872,
+          12.1685869
+        ],
+        [
+          49.7976106,
+          12.1687531
+        ],
+        [
+          49.7974514,
+          12.1691501
+        ],
+        [
+          49.7973579,
+          12.1695149
+        ]
       ]
     },
     {
@@ -4010,20 +5162,52 @@
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7986858,
+          12.1682864
+        ],
+        [
+          49.7981162,
+          12.1691005
+        ],
+        [
+          49.7975275,
+          12.1698743
+        ]
+      ]
     },
     {
       "id": "e1795951235167",
       "type": "strasse",
       "name": "Sonnenstrasse",
       "from": "n1795949966124",
-      "to": "n1795951188942",
-      "timeMin": 3,
+      "to": "n1796398808287",
+      "timeMin": 1,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7967631,
+          12.168434
+        ],
+        [
+          49.7966039,
+          12.1688645
+        ],
+        [
+          49.7965173,
+          12.1690871
+        ],
+        [
+          49.7964654,
+          12.1693084
+        ]
+      ]
     },
     {
       "id": "e1795951273377",
@@ -4031,7 +5215,7 @@
       "name": "Hackenbühlstrasse",
       "from": "n1795951188942",
       "to": "n1795950876483",
-      "timeMin": 2,
+      "timeMin": 3,
       "accessible": true,
       "steep": true,
       "surface": "Asphalt",
@@ -4041,6 +5225,28 @@
           "gx": 37.5,
           "gy": 7
         }
+      ],
+      "geometry": [
+        [
+          49.7964273,
+          12.1702109
+        ],
+        [
+          49.7969977,
+          12.1703571
+        ],
+        [
+          49.797164,
+          12.1703249
+        ],
+        [
+          49.7973094,
+          12.1702123
+        ],
+        [
+          49.7975275,
+          12.1698743
+        ]
       ]
     },
     {
@@ -4062,12 +5268,46 @@
       "name": "Schulweg (Neuhaus)",
       "from": "n1795951406573",
       "to": "n1795951345996",
-      "timeMin": 4,
+      "timeMin": 3,
       "accessible": true,
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7984071,
+          12.1708345
+        ],
+        [
+          49.7983205,
+          12.1707916
+        ],
+        [
+          49.7981404,
+          12.1705234
+        ],
+        [
+          49.7980885,
+          12.1703839
+        ],
+        [
+          49.7980089,
+          12.1702927
+        ],
+        [
+          49.797905,
+          12.1703678
+        ],
+        [
+          49.7978842,
+          12.1705395
+        ],
+        [
+          49.7975795,
+          12.1704859
+        ]
+      ]
     },
     {
       "id": "e1795951630636",
@@ -4080,7 +5320,25 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7996813,
+          12.1682328
+        ],
+        [
+          49.7996328,
+          12.1681792
+        ],
+        [
+          49.7990996,
+          12.1681094
+        ],
+        [
+          49.7986858,
+          12.1682864
+        ]
+      ]
     },
     {
       "id": "e1795951666398",
@@ -4088,12 +5346,34 @@
       "name": "Wurzer Strasse",
       "from": "n1795951594084",
       "to": "n1795951406573",
-      "timeMin": 4,
+      "timeMin": 5,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7996813,
+          12.1682328
+        ],
+        [
+          49.7994943,
+          12.1684796
+        ],
+        [
+          49.799335,
+          12.1689355
+        ],
+        [
+          49.798923,
+          12.1707273
+        ],
+        [
+          49.7984071,
+          12.1708345
+        ]
+      ]
     },
     {
       "id": "e1795951716951",
@@ -4111,6 +5391,24 @@
           "gx": 34,
           "gy": -2.5
         }
+      ],
+      "geometry": [
+        [
+          49.7996813,
+          12.1682328
+        ],
+        [
+          49.8004015,
+          12.1677017
+        ],
+        [
+          49.8005608,
+          12.167353
+        ],
+        [
+          49.8005954,
+          12.1672189
+        ]
       ]
     },
     {
@@ -4124,7 +5422,17 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8026434,
+          12.1560958
+        ],
+        [
+          49.8027351,
+          12.1562339
+        ]
+      ]
     },
     {
       "id": "e1795953392227",
@@ -4155,6 +5463,24 @@
           "gx": 6,
           "gy": -2
         }
+      ],
+      "geometry": [
+        [
+          49.8023474,
+          12.1554159
+        ],
+        [
+          49.802388,
+          12.1554574
+        ],
+        [
+          49.8025326,
+          12.1553609
+        ],
+        [
+          49.8026442,
+          12.1553649
+        ]
       ]
     },
     {
@@ -4173,6 +5499,32 @@
           "gx": 7.5,
           "gy": -3.5
         }
+      ],
+      "geometry": [
+        [
+          49.8026434,
+          12.1560958
+        ],
+        [
+          49.8026538,
+          12.156014
+        ],
+        [
+          49.8025741,
+          12.155845
+        ],
+        [
+          49.8025066,
+          12.1554078
+        ],
+        [
+          49.8025733,
+          12.1553609
+        ],
+        [
+          49.8026442,
+          12.1553649
+        ]
       ]
     },
     {
@@ -4212,7 +5564,33 @@
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.800978,
+          12.1667093
+        ],
+        [
+          49.8009607,
+          12.166889
+        ],
+        [
+          49.8008629,
+          12.1669239
+        ],
+        [
+          49.800772,
+          12.1669883
+        ],
+        [
+          49.8006239,
+          12.1671988
+        ],
+        [
+          49.8005954,
+          12.1672189
+        ]
+      ]
     },
     {
       "id": "e1796106895474",
@@ -4509,6 +5887,56 @@
       "surface": "Asphalt",
       "info": "",
       "points": []
+    },
+    {
+      "id": "e1796386365471",
+      "type": "strasse",
+      "name": "Oberer Anger",
+      "from": "n1796386285567",
+      "to": "n1788243341197",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8002474,
+          12.1565196
+        ],
+        [
+          49.8004101,
+          12.1568576
+        ]
+      ]
+    },
+    {
+      "id": "e1796398860989",
+      "type": "strasse",
+      "name": "Sonnenstrasse",
+      "from": "n1796398808287",
+      "to": "n1795951188942",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7964654,
+          12.1693084
+        ],
+        [
+          49.7963831,
+          12.1695203
+        ],
+        [
+          49.7964273,
+          12.1702109
+        ]
+      ]
     }
   ]
 }
