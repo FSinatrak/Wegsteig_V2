@@ -1,23 +1,29 @@
 {
   "app": "wegsteig",
   "appVersion": 2,
-  "schemaVersion": 2,
+  "schemaVersion": 3,
+  "gemeinde": {
+    "ags": "09374168",
+    "name": "Windischeschenbach"
+  },
   "gridUnit": 80,
   "gridSubdivision": 2,
   "navZoom": 2.1,
   "nodes": [
     {
-      "id": "n2",
+      "id": "09374168-n2",
+      "gemeinde": "09374168",
       "name": "Bahnhof",
       "lat": 49.794747649306295,
       "lng": 12.165029250776852,
       "gx": 26.5,
       "gy": 19.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1788099415829",
+      "id": "09374168-n1788099415829",
+      "gemeinde": "09374168",
       "name": "Stachus",
       "lat": 49.7987031,
       "lng": 12.1585755,
@@ -27,7 +33,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099451950",
+      "id": "09374168-n1788099451950",
+      "gemeinde": "09374168",
       "name": "Hanslsteig",
       "lat": 49.7993212,
       "lng": 12.1578982,
@@ -37,7 +44,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099475245",
+      "id": "09374168-n1788099475245",
+      "gemeinde": "09374168",
       "name": "Eigenheimstufen",
       "lat": 49.80063637212088,
       "lng": 12.156746343394087,
@@ -47,7 +55,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099527589",
+      "id": "09374168-n1788099527589",
+      "gemeinde": "09374168",
       "name": "Schusterweg",
       "lat": 49.8019241,
       "lng": 12.1557887,
@@ -57,7 +66,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099563573",
+      "id": "09374168-n1788099563573",
+      "gemeinde": "09374168",
       "name": "Stadtplatz",
       "lat": 49.8030943,
       "lng": 12.1548392,
@@ -67,7 +77,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099680665",
+      "id": "09374168-n1788099680665",
+      "gemeinde": "09374168",
       "name": "Frühlingsstrasse",
       "lat": 49.7998025,
       "lng": 12.1583489,
@@ -77,17 +88,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1788099942265",
+      "id": "09374168-n1788099942265",
+      "gemeinde": "09374168",
       "name": "Frühlingsstrasse",
-      "lat": 49.801061963774636,
-      "lng": 12.157270065228028,
+      "lat": 49.8010602,
+      "lng": 12.1573685,
       "gx": 12.5,
       "gy": 0.5,
       "hidden": false,
       "kind": "regular"
     },
     {
-      "id": "n1788118068650",
+      "id": "09374168-n1788118068650",
+      "gemeinde": "09374168",
       "name": "Geschw.-Scholl-Strasse",
       "lat": 49.80226656427947,
       "lng": 12.15652220436407,
@@ -97,18 +110,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1788118180067",
+      "id": "09374168-n1788118180067",
+      "gemeinde": "09374168",
       "name": "SchusterwegTreppe",
       "lat": 49.8020496,
       "lng": 12.1562192,
       "gx": 8.5,
       "gy": -1.5,
       "hidden": true,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788119563821",
+      "id": "09374168-n1788119563821",
+      "gemeinde": "09374168",
       "name": "Parrplatz",
       "lat": 49.8026434,
       "lng": 12.1560958,
@@ -118,7 +132,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788119726045",
+      "id": "09374168-n1788119726045",
+      "gemeinde": "09374168",
       "name": "Lehnerberg",
       "lat": 49.8023474,
       "lng": 12.1554159,
@@ -128,7 +143,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788119935548",
+      "id": "09374168-n1788119935548",
+      "gemeinde": "09374168",
       "name": "Geschw.-Scholl-Strasse",
       "lat": 49.8032311,
       "lng": 12.1555822,
@@ -138,7 +154,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788120275500",
+      "id": "09374168-n1788120275500",
+      "gemeinde": "09374168",
       "name": "Schwanerweg",
       "lat": 49.8029983,
       "lng": 12.1558195,
@@ -148,7 +165,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788120421096",
+      "id": "09374168-n1788120421096",
+      "gemeinde": "09374168",
       "name": "Zum Posterer",
       "lat": 49.8028589,
       "lng": 12.156525,
@@ -158,28 +176,30 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1788120569710",
+      "id": "09374168-n1788120569710",
+      "gemeinde": "09374168",
       "name": "Stadtbrunnen",
       "lat": 49.80343419047937,
       "lng": 12.15609337164776,
       "gx": 8.5,
       "gy": -6.5,
       "hidden": false,
-      "kind": "regular"
+      "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1788152339000",
+      "id": "09374168-n1788152339000",
+      "gemeinde": "09374168",
       "name": "Stadtplatz",
       "lat": 49.8030113,
       "lng": 12.1540882,
       "gx": 1,
       "gy": -1,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788152516381",
+      "id": "09374168-n1788152516381",
+      "gemeinde": "09374168",
       "name": "Dammststrasse",
       "lat": 49.8026339,
       "lng": 12.1542196,
@@ -189,7 +209,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788152681057",
+      "id": "09374168-n1788152681057",
+      "gemeinde": "09374168",
       "name": "Dammweg",
       "lat": 49.80221659431437,
       "lng": 12.154405105631918,
@@ -199,7 +220,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788153011969",
+      "id": "09374168-n1788153011969",
+      "gemeinde": "09374168",
       "name": "Zwischen den Stodln",
       "lat": 49.8028347,
       "lng": 12.1549934,
@@ -209,7 +231,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788153164420",
+      "id": "09374168-n1788153164420",
+      "gemeinde": "09374168",
       "name": "Braugasse",
       "lat": 49.802231893097286,
       "lng": 12.15497706724309,
@@ -219,7 +242,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788153396935",
+      "id": "09374168-n1788153396935",
+      "gemeinde": "09374168",
       "name": "Brauhaus/Zoiglskulptur",
       "lat": 49.8016402,
       "lng": 12.1554118,
@@ -229,7 +253,8 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1788153495011",
+      "id": "09374168-n1788153495011",
+      "gemeinde": "09374168",
       "name": "Braugasse",
       "lat": 49.8017605,
       "lng": 12.1558678,
@@ -239,7 +264,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788153650600",
+      "id": "09374168-n1788153650600",
+      "gemeinde": "09374168",
       "name": "Zwischen den Stodln",
       "lat": 49.8027308,
       "lng": 12.1546327,
@@ -249,7 +275,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788153988450",
+      "id": "09374168-n1788153988450",
+      "gemeinde": "09374168",
       "name": "Naznsteig",
       "lat": 49.8031177,
       "lng": 12.154052,
@@ -259,95 +286,96 @@
       "kind": "regular"
     },
     {
-      "id": "n1788154061081",
+      "id": "09374168-n1788154061081",
+      "gemeinde": "09374168",
       "name": "Naznsteig",
       "lat": 49.8043122,
       "lng": 12.154001,
       "gx": 1.5,
       "gy": -7.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788154448013",
+      "id": "09374168-n1788154448013",
+      "gemeinde": "09374168",
       "name": "Bergstrasse",
       "lat": 49.8043191,
       "lng": 12.1556868,
       "gx": 8,
       "gy": -7.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788154725495",
+      "id": "09374168-n1788154725495",
+      "gemeinde": "09374168",
       "name": "Dammweg",
       "lat": 49.8029628,
       "lng": 12.1534766,
       "gx": 0,
       "gy": -1,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788154861983",
+      "id": "09374168-n1788154861983",
+      "gemeinde": "09374168",
       "name": "Wasserschloss",
       "lat": 49.8025759,
       "lng": 12.1524212,
       "gx": -2,
       "gy": 0.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788154975568",
+      "id": "09374168-n1788154975568",
+      "gemeinde": "09374168",
       "name": "Dammweg",
       "lat": 49.8025672,
       "lng": 12.1538334,
       "gx": 1,
       "gy": 0.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788155353769",
+      "id": "09374168-n1788155353769",
+      "gemeinde": "09374168",
       "name": "Wasserschloss",
       "lat": 49.8025343,
       "lng": 12.1509741,
       "gx": -6,
       "gy": 0.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788155456589",
+      "id": "09374168-n1788155456589",
+      "gemeinde": "09374168",
       "name": "Zentinariumsweg",
       "lat": 49.8030433,
       "lng": 12.1508119,
       "gx": -6,
       "gy": -1,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788155708338",
-      "name": "Zentinariumsweg",
+      "id": "09374168-n1788155708338",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Weg",
       "lat": 49.8019604,
       "lng": 12.1508199,
       "gx": -6,
       "gy": 3,
-      "hidden": true,
-      "kind": "regular",
-      "review": false
+      "hidden": false,
+      "kind": "regular"
     },
     {
-      "id": "n1788155909388",
+      "id": "09374168-n1788155909388",
+      "gemeinde": "09374168",
       "name": "Zentinariumsweg",
       "lat": 49.80175366857913,
       "lng": 12.150686767268022,
@@ -357,7 +385,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788156081126",
+      "id": "09374168-n1788156081126",
+      "gemeinde": "09374168",
       "name": "Schnurrenackerweg",
       "lat": 49.803089273405604,
       "lng": 12.151069922696443,
@@ -367,18 +396,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1788156206183",
+      "id": "09374168-n1788156206183",
+      "gemeinde": "09374168",
       "name": "Schnurrenackerweg",
       "lat": 49.8037989,
       "lng": 12.1503773,
       "gx": -6.5,
       "gy": -4,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788242245365",
+      "id": "09374168-n1788242245365",
+      "gemeinde": "09374168",
       "name": "Stadlmanngasse",
       "lat": 49.8015086,
       "lng": 12.1560676,
@@ -388,7 +418,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788242441932",
+      "id": "09374168-n1788242441932",
+      "gemeinde": "09374168",
       "name": "Stadlmanngasse",
       "lat": 49.80116226457227,
       "lng": 12.154444057387993,
@@ -398,7 +429,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788242591592",
+      "id": "09374168-n1788242591592",
+      "gemeinde": "09374168",
       "name": "Furt",
       "lat": 49.8011424,
       "lng": 12.1556613,
@@ -408,7 +440,8 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1788243067042",
+      "id": "09374168-n1788243067042",
+      "gemeinde": "09374168",
       "name": "Oberer Anger",
       "lat": 49.80106380164279,
       "lng": 12.154952139329744,
@@ -418,7 +451,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788243199567",
+      "id": "09374168-n1788243199567",
+      "gemeinde": "09374168",
       "name": "Oberer Anger",
       "lat": 49.8002197,
       "lng": 12.1563533,
@@ -428,7 +462,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788243341197",
+      "id": "09374168-n1788243341197",
+      "gemeinde": "09374168",
       "name": "Oberer Anger",
       "lat": 49.8004101,
       "lng": 12.1568576,
@@ -438,7 +473,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788287598317",
+      "id": "09374168-n1788287598317",
+      "gemeinde": "09374168",
       "name": "Oberer Anger",
       "lat": 49.799612,
       "lng": 12.1569487,
@@ -448,7 +484,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788287702719",
+      "id": "09374168-n1788287702719",
+      "gemeinde": "09374168",
       "name": "Am Anger",
       "lat": 49.7985231,
       "lng": 12.1581544,
@@ -458,7 +495,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788288144975",
+      "id": "09374168-n1788288144975",
+      "gemeinde": "09374168",
       "name": "Sternbrunnen",
       "lat": 49.79955125309237,
       "lng": 12.157591815408662,
@@ -468,7 +506,8 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1788288275516",
+      "id": "09374168-n1788288275516",
+      "gemeinde": "09374168",
       "name": "Am Anger",
       "lat": 49.799406,
       "lng": 12.1575375,
@@ -478,7 +517,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788288563974",
+      "id": "09374168-n1788288563974",
+      "gemeinde": "09374168",
       "name": "Schulweg",
       "lat": 49.79967348323904,
       "lng": 12.156615813551825,
@@ -488,7 +528,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788288603880",
+      "id": "09374168-n1788288603880",
+      "gemeinde": "09374168",
       "name": "Schulweg",
       "lat": 49.7991792,
       "lng": 12.1562004,
@@ -498,7 +539,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788288867993",
+      "id": "09374168-n1788288867993",
+      "gemeinde": "09374168",
       "name": "Goethestrasse",
       "lat": 49.7988641,
       "lng": 12.1550363,
@@ -508,18 +550,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1788289241655",
+      "id": "09374168-n1788289241655",
+      "gemeinde": "09374168",
       "name": "Bergweg",
       "lat": 49.8050358,
       "lng": 12.1534123,
       "gx": 1,
       "gy": -9.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788289486401",
+      "id": "09374168-n1788289486401",
+      "gemeinde": "09374168",
       "name": "Vogelweg",
       "lat": 49.80544329981583,
       "lng": 12.153333648101551,
@@ -529,7 +572,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788289525034",
+      "id": "09374168-n1788289525034",
+      "gemeinde": "09374168",
       "name": "Vogelweg",
       "lat": 49.80548659026003,
       "lng": 12.152042987569594,
@@ -539,7 +583,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788289557779",
+      "id": "09374168-n1788289557779",
+      "gemeinde": "09374168",
       "name": "Vogelweg",
       "lat": 49.80597713762566,
       "lng": 12.153282582143103,
@@ -549,7 +594,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1788289728473",
+      "id": "09374168-n1788289728473",
+      "gemeinde": "09374168",
       "name": "Bussardweg",
       "lat": 49.80594015239903,
       "lng": 12.152052373890653,
@@ -559,18 +605,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1788289836758",
+      "id": "09374168-n1788289836758",
+      "gemeinde": "09374168",
       "name": "Loipenweg",
       "lat": 49.8053474,
       "lng": 12.1507019,
       "gx": -4.5,
       "gy": -9.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1788289944786",
+      "id": "09374168-n1788289944786",
+      "gemeinde": "09374168",
       "name": "Forellenstrasse",
       "lat": 49.805078030022024,
       "lng": 12.151339149765452,
@@ -580,7 +627,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795340874743",
+      "id": "09374168-n1795340874743",
+      "gemeinde": "09374168",
       "name": "Schlosshof",
       "lat": 49.801700198092234,
       "lng": 12.154370856036369,
@@ -590,7 +638,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795341001371",
+      "id": "09374168-n1795341001371",
+      "gemeinde": "09374168",
       "name": "Schlosshof",
       "lat": 49.80122318582008,
       "lng": 12.152287481542082,
@@ -600,7 +649,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795341293206",
+      "id": "09374168-n1795341293206",
+      "gemeinde": "09374168",
       "name": "Hans-Böckler-Strasse",
       "lat": 49.8000656,
       "lng": 12.152338,
@@ -610,7 +660,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795341352079",
+      "id": "09374168-n1795341352079",
+      "gemeinde": "09374168",
       "name": "Pfarrer-Roeseneder-Strasse",
       "lat": 49.800385016325585,
       "lng": 12.151393516034238,
@@ -620,7 +671,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795342036142",
+      "id": "09374168-n1795342036142",
+      "gemeinde": "09374168",
       "name": "Kerschensteinerstrasse",
       "lat": 49.799591819642266,
       "lng": 12.154595273769548,
@@ -630,7 +682,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795342239094",
+      "id": "09374168-n1795342239094",
+      "gemeinde": "09374168",
       "name": "Adolf-Kolping-Strasse",
       "lat": 49.7993710771921,
       "lng": 12.15323785773044,
@@ -640,18 +693,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1795368773330",
+      "id": "09374168-n1795368773330",
+      "gemeinde": "09374168",
       "name": "Tor zum Waldnaabtal",
       "lat": 49.8043018,
       "lng": 12.1597677,
       "gx": 13.5,
       "gy": -11.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795368909711",
+      "id": "09374168-n1795368909711",
+      "gemeinde": "09374168",
       "name": "Gottesackerweg",
       "lat": 49.803206,
       "lng": 12.156356,
@@ -661,7 +715,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795368972344",
+      "id": "09374168-n1795368972344",
+      "gemeinde": "09374168",
       "name": "Friedhof",
       "lat": 49.80347076871751,
       "lng": 12.157489680306611,
@@ -671,7 +726,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795369078181",
+      "id": "09374168-n1795369078181",
+      "gemeinde": "09374168",
       "name": "Friedhof",
       "lat": 49.80302743385231,
       "lng": 12.159276835211237,
@@ -681,7 +737,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795370635442",
+      "id": "09374168-n1795370635442",
+      "gemeinde": "09374168",
       "name": "Winterling-Porzellan-Strasse",
       "lat": 49.7994285,
       "lng": 12.1610123,
@@ -691,7 +748,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795370866649",
+      "id": "09374168-n1795370866649",
+      "gemeinde": "09374168",
       "name": "Akaziensteig",
       "lat": 49.798218748948806,
       "lng": 12.161813249935774,
@@ -701,7 +759,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795370956733",
+      "id": "09374168-n1795370956733",
+      "gemeinde": "09374168",
       "name": "Akaziensteig",
       "lat": 49.79631369250932,
       "lng": 12.161590209868594,
@@ -711,7 +770,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795371655269",
+      "id": "09374168-n1795371655269",
+      "gemeinde": "09374168",
       "name": "Angerpointstrasse",
       "lat": 49.79728913748233,
       "lng": 12.155277966448134,
@@ -721,7 +781,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795371875797",
+      "id": "09374168-n1795371875797",
+      "gemeinde": "09374168",
       "name": "Schweitzerpfad",
       "lat": 49.79743295591439,
       "lng": 12.157106203294495,
@@ -731,29 +792,30 @@
       "kind": "regular"
     },
     {
-      "id": "n1795371992144",
+      "id": "09374168-n1795371992144",
+      "gemeinde": "09374168",
       "name": "Schweitzerpfad",
       "lat": 49.7970341,
       "lng": 12.157394,
       "gx": 9.5,
       "gy": 13.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795372028434",
+      "id": "09374168-n1795372028434",
+      "gemeinde": "09374168",
       "name": "Schweitzerpfad",
       "lat": 49.7966567,
       "lng": 12.1575898,
       "gx": 10,
       "gy": 14,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795372070483",
+      "id": "09374168-n1795372070483",
+      "gemeinde": "09374168",
       "name": "Albert-Schweitzer-Strasse",
       "lat": 49.7967277,
       "lng": 12.1606207,
@@ -763,7 +825,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795372172855",
+      "id": "09374168-n1795372172855",
+      "gemeinde": "09374168",
       "name": "Albert-Schweitzer-Strasse",
       "lat": 49.79636883807031,
       "lng": 12.157559918650342,
@@ -773,7 +836,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795372198487",
+      "id": "09374168-n1795372198487",
+      "gemeinde": "09374168",
       "name": "Albert-Schweitzer-Strasse",
       "lat": 49.7960107371565,
       "lng": 12.157436639118147,
@@ -783,7 +847,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795372262882",
+      "id": "09374168-n1795372262882",
+      "gemeinde": "09374168",
       "name": "Stützelstrasse",
       "lat": 49.79667462941064,
       "lng": 12.155238802226435,
@@ -793,7 +858,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795501658708",
+      "id": "09374168-n1795501658708",
+      "gemeinde": "09374168",
       "name": "Naabstrasse",
       "lat": 49.7996185028107,
       "lng": 12.162268865762442,
@@ -803,73 +869,74 @@
       "kind": "regular"
     },
     {
-      "id": "n1795501795720",
+      "id": "09374168-n1795501795720",
+      "gemeinde": "09374168",
       "name": "Tor zum Waldnaabtal (Neuhaus)",
       "lat": 49.8017189,
       "lng": 12.16418,
       "gx": 26.5,
       "gy": -3.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795502046745",
+      "id": "09374168-n1795502046745",
+      "gemeinde": "09374168",
       "name": "Abzweig Demeshofweg",
       "lat": 49.8048194,
       "lng": 12.1641183,
       "gx": 22.5,
       "gy": -11.5,
       "hidden": true,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795502288089",
+      "id": "09374168-n1795502288089",
+      "gemeinde": "09374168",
       "name": "Waldspielplatz",
       "lat": 49.8049319,
       "lng": 12.159808,
       "gx": 16,
       "gy": -13,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795502881117",
+      "id": "09374168-n1795502881117",
+      "gemeinde": "09374168",
       "name": "Galgenkatherlweg (Umgehungsstrasse)",
       "lat": 49.8059351,
       "lng": 12.1630964,
       "gx": 24.5,
       "gy": -15.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795503247650",
+      "id": "09374168-n1795503247650",
+      "gemeinde": "09374168",
       "name": "Barchweg",
       "lat": 49.8074956,
       "lng": 12.1553703,
       "gx": 8.5,
       "gy": -18,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795503386056",
+      "id": "09374168-n1795503386056",
+      "gemeinde": "09374168",
       "name": "Abzweig Naabdemenreuth",
       "lat": 49.8076522,
       "lng": 12.1511512,
       "gx": -1.5,
       "gy": -18,
       "hidden": true,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795503521715",
+      "id": "09374168-n1795503521715",
+      "gemeinde": "09374168",
       "name": "Barchweg",
       "lat": 49.807266146166214,
       "lng": 12.15002149389653,
@@ -879,7 +946,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795503699962",
+      "id": "09374168-n1795503699962",
+      "gemeinde": "09374168",
       "name": "Loipenweg",
       "lat": 49.806876728685914,
       "lng": 12.149995511325281,
@@ -889,7 +957,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795815056095",
+      "id": "09374168-n1795815056095",
+      "gemeinde": "09374168",
       "name": "Zum Roudn",
       "lat": 49.8031272,
       "lng": 12.1543604,
@@ -899,7 +968,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795815126458",
+      "id": "09374168-n1795815126458",
+      "gemeinde": "09374168",
       "name": "Fiedlschneider",
       "lat": 49.8032311,
       "lng": 12.1554387,
@@ -909,7 +979,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795815175788",
+      "id": "09374168-n1795815175788",
+      "gemeinde": "09374168",
       "name": "Binner",
       "lat": 49.8035557,
       "lng": 12.1562219,
@@ -919,7 +990,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795854931524",
+      "id": "09374168-n1795854931524",
+      "gemeinde": "09374168",
       "name": "Gasthof Weißer Schwan",
       "lat": 49.8027351,
       "lng": 12.1562339,
@@ -929,7 +1001,8 @@
       "kind": "uebernachtung"
     },
     {
-      "id": "n1795855142395",
+      "id": "09374168-n1795855142395",
+      "gemeinde": "09374168",
       "name": "beim Gloser",
       "lat": 49.8024755,
       "lng": 12.1558075,
@@ -939,7 +1012,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795855287600",
+      "id": "09374168-n1795855287600",
+      "gemeinde": "09374168",
       "name": "Wolframstubn",
       "lat": 49.8020323,
       "lng": 12.1551543,
@@ -949,7 +1023,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795855413861",
+      "id": "09374168-n1795855413861",
+      "gemeinde": "09374168",
       "name": "Schloßhof",
       "lat": 49.8015216,
       "lng": 12.1534216,
@@ -959,7 +1034,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795855449086",
+      "id": "09374168-n1795855449086",
+      "gemeinde": "09374168",
       "name": "Schloßhof",
       "lat": 49.8013865,
       "lng": 12.1534002,
@@ -969,18 +1045,19 @@
       "kind": "uebernachtung"
     },
     {
-      "id": "n1795946253524",
+      "id": "09374168-n1795946253524",
+      "gemeinde": "09374168",
       "name": "Schlosszelchweg",
       "lat": 49.8005746,
       "lng": 12.150895,
       "gx": -5,
       "gy": 5.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795946356247",
+      "id": "09374168-n1795946356247",
+      "gemeinde": "09374168",
       "name": "Schlosszelchweg",
       "lat": 49.80025181239952,
       "lng": 12.150413310950858,
@@ -990,7 +1067,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795946532869",
+      "id": "09374168-n1795946532869",
+      "gemeinde": "09374168",
       "name": "Bürgermeister-Seitz-Strasse",
       "lat": 49.800914681435096,
       "lng": 12.149074450668461,
@@ -1000,7 +1078,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795946961691",
+      "id": "09374168-n1795946961691",
+      "gemeinde": "09374168",
       "name": "Bischof-Ketteler-Strasse",
       "lat": 49.80129938754904,
       "lng": 12.149846607666271,
@@ -1010,7 +1089,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795947442717",
+      "id": "09374168-n1795947442717",
+      "gemeinde": "09374168",
       "name": "Am Krähenhügel",
       "lat": 49.798565370022175,
       "lng": 12.165309007298056,
@@ -1020,7 +1100,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795947569921",
+      "id": "09374168-n1795947569921",
+      "gemeinde": "09374168",
       "name": "Hammerweg",
       "lat": 49.7987447,
       "lng": 12.166028,
@@ -1030,7 +1111,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795947663501",
+      "id": "09374168-n1795947663501",
+      "gemeinde": "09374168",
       "name": "Schafferhof",
       "lat": 49.7997306,
       "lng": 12.1642873,
@@ -1040,7 +1122,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795947775864",
+      "id": "09374168-n1795947775864",
+      "gemeinde": "09374168",
       "name": "Burg Neuhaus",
       "lat": 49.7994354,
       "lng": 12.1633431,
@@ -1050,7 +1133,8 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1795947831330",
+      "id": "09374168-n1795947831330",
+      "gemeinde": "09374168",
       "name": "Burgstrasse",
       "lat": 49.7994147,
       "lng": 12.1639949,
@@ -1060,7 +1144,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948075450",
+      "id": "09374168-n1795948075450",
+      "gemeinde": "09374168",
       "name": "Kirchsteig",
       "lat": 49.8000587,
       "lng": 12.1630374,
@@ -1070,7 +1155,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948216392",
+      "id": "09374168-n1795948216392",
+      "gemeinde": "09374168",
       "name": "Burgsteig",
       "lat": 49.8000293,
       "lng": 12.1630561,
@@ -1080,7 +1166,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948357363",
+      "id": "09374168-n1795948357363",
+      "gemeinde": "09374168",
       "name": "Lingl",
       "lat": 49.8002405,
       "lng": 12.1652462,
@@ -1090,7 +1177,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795948411463",
+      "id": "09374168-n1795948411463",
+      "gemeinde": "09374168",
       "name": "Schafferhof",
       "lat": 49.79947331628803,
       "lng": 12.16439694563124,
@@ -1100,7 +1188,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948490096",
+      "id": "09374168-n1795948490096",
+      "gemeinde": "09374168",
       "name": "Schafferhof",
       "lat": 49.799868266994835,
       "lng": 12.16465634206837,
@@ -1110,7 +1199,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948608260",
+      "id": "09374168-n1795948608260",
+      "gemeinde": "09374168",
       "name": "Teicher",
       "lat": 49.800350868949565,
       "lng": 12.165433569393677,
@@ -1120,7 +1210,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795948629846",
+      "id": "09374168-n1795948629846",
+      "gemeinde": "09374168",
       "name": "Bahler",
       "lat": 49.8005789,
       "lng": 12.1658899,
@@ -1130,7 +1221,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795948660045",
+      "id": "09374168-n1795948660045",
+      "gemeinde": "09374168",
       "name": "Käck'n",
       "lat": 49.8007901,
       "lng": 12.1663325,
@@ -1140,7 +1232,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795948686871",
+      "id": "09374168-n1795948686871",
+      "gemeinde": "09374168",
       "name": "Schoilmichl",
       "lat": 49.8009061,
       "lng": 12.1666959,
@@ -1150,7 +1243,8 @@
       "kind": "zoigl"
     },
     {
-      "id": "n1795948729905",
+      "id": "09374168-n1795948729905",
+      "gemeinde": "09374168",
       "name": "Zum Waldnaabtal",
       "lat": 49.800648456851945,
       "lng": 12.165223748310583,
@@ -1160,7 +1254,8 @@
       "kind": "uebernachtung"
     },
     {
-      "id": "n1795948769761",
+      "id": "09374168-n1795948769761",
+      "gemeinde": "09374168",
       "name": "Zum Waldnaabtal",
       "lat": 49.800648456851945,
       "lng": 12.165223748310583,
@@ -1170,18 +1265,19 @@
       "kind": "wirtshaus"
     },
     {
-      "id": "n1795948896135",
+      "id": "09374168-n1795948896135",
+      "gemeinde": "09374168",
       "name": "Pointweg",
       "lat": 49.8015701,
       "lng": 12.1649404,
       "gx": 28.5,
       "gy": -4,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795948932583",
+      "id": "09374168-n1795948932583",
+      "gemeinde": "09374168",
       "name": "Heimatweg",
       "lat": 49.80084002263321,
       "lng": 12.164909401438893,
@@ -1191,29 +1287,30 @@
       "kind": "regular"
     },
     {
-      "id": "n1795948986251",
+      "id": "09374168-n1795948986251",
+      "gemeinde": "09374168",
       "name": "Am Bühl",
       "lat": 49.8010784,
       "lng": 12.164703,
       "gx": 27.5,
       "gy": -3,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795949042883",
+      "id": "09374168-n1795949042883",
+      "gemeinde": "09374168",
       "name": "Fuhrweg",
       "lat": 49.8015424,
       "lng": 12.1637481,
       "gx": 26,
       "gy": -3,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1795949193465",
+      "id": "09374168-n1795949193465",
+      "gemeinde": "09374168",
       "name": "Pointweg-Heimatweg",
       "lat": 49.8013363,
       "lng": 12.1665645,
@@ -1223,7 +1320,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795949242410",
+      "id": "09374168-n1795949242410",
+      "gemeinde": "09374168",
       "name": "Heimatweg",
       "lat": 49.800978,
       "lng": 12.1667093,
@@ -1233,7 +1331,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795949526830",
+      "id": "09374168-n1795949526830",
+      "gemeinde": "09374168",
       "name": "Am Bühl",
       "lat": 49.80078350624057,
       "lng": 12.16426037159486,
@@ -1243,7 +1342,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795949966124",
+      "id": "09374168-n1795949966124",
+      "gemeinde": "09374168",
       "name": "Am Krähenhügel",
       "lat": 49.7967631,
       "lng": 12.168434,
@@ -1253,7 +1353,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950103128",
+      "id": "09374168-n1795950103128",
+      "gemeinde": "09374168",
       "name": "Jägersteig",
       "lat": 49.7984105,
       "lng": 12.1683562,
@@ -1263,7 +1364,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950140817",
+      "id": "09374168-n1795950140817",
+      "gemeinde": "09374168",
       "name": "Jägersteig",
       "lat": 49.7979257,
       "lng": 12.1670473,
@@ -1273,7 +1375,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950503397",
+      "id": "09374168-n1795950503397",
+      "gemeinde": "09374168",
       "name": "Tulpenweg",
       "lat": 49.7981249,
       "lng": 12.1679565,
@@ -1283,7 +1386,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950588137",
+      "id": "09374168-n1795950588137",
+      "gemeinde": "09374168",
       "name": "Tulpenweg",
       "lat": 49.798362,
       "lng": 12.1680021,
@@ -1293,7 +1397,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950800416",
+      "id": "09374168-n1795950800416",
+      "gemeinde": "09374168",
       "name": "Hackenbühlsteig",
       "lat": 49.7973579,
       "lng": 12.1695149,
@@ -1303,7 +1408,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795950876483",
+      "id": "09374168-n1795950876483",
+      "gemeinde": "09374168",
       "name": "Hackenbühlsteig",
       "lat": 49.7975275,
       "lng": 12.1698743,
@@ -1313,7 +1419,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795951041752",
+      "id": "09374168-n1795951041752",
+      "gemeinde": "09374168",
       "name": "Gartenstrasse",
       "lat": 49.7986858,
       "lng": 12.1682864,
@@ -1323,7 +1430,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795951188942",
+      "id": "09374168-n1795951188942",
+      "gemeinde": "09374168",
       "name": "Hackenbühlstrasse",
       "lat": 49.7964273,
       "lng": 12.1702109,
@@ -1333,7 +1441,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795951345996",
+      "id": "09374168-n1795951345996",
+      "gemeinde": "09374168",
       "name": "Schulweg (Neuhaus)",
       "lat": 49.7975795,
       "lng": 12.1704859,
@@ -1343,17 +1452,19 @@
       "kind": "regular"
     },
     {
-      "id": "n1795951406573",
+      "id": "09374168-n1795951406573",
+      "gemeinde": "09374168",
       "name": "Hl. Geist Kirche",
-      "lat": 49.7984071,
-      "lng": 12.1708345,
-      "gx": 39,
-      "gy": 3,
+      "lat": 49.7986425,
+      "lng": 12.170738,
+      "gx": 41.5,
+      "gy": 0.5,
       "hidden": false,
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1795951594084",
+      "id": "09374168-n1795951594084",
+      "gemeinde": "09374168",
       "name": "Hackenbühlstrasse",
       "lat": 49.7996813,
       "lng": 12.1682328,
@@ -1363,7 +1474,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1795953067015",
+      "id": "09374168-n1795953067015",
+      "gemeinde": "09374168",
       "name": "Gasthof Weißer Schwan",
       "lat": 49.8027481,
       "lng": 12.1562152,
@@ -1373,7 +1485,8 @@
       "kind": "wirtshaus"
     },
     {
-      "id": "n1795953530304",
+      "id": "09374168-n1795953530304",
+      "gemeinde": "09374168",
       "name": "Kirche St. Emmeram",
       "lat": 49.8026442,
       "lng": 12.1553649,
@@ -1383,7 +1496,8 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1795953773175",
+      "id": "09374168-n1795953773175",
+      "gemeinde": "09374168",
       "name": "Zoiglskulptur",
       "lat": 49.800347029884136,
       "lng": 12.165212322418967,
@@ -1393,29 +1507,30 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1795953903692",
+      "id": "09374168-n1795953903692",
+      "gemeinde": "09374168",
       "name": "Brauhaus Neuhaus",
       "lat": 49.8005815,
       "lng": 12.1672404,
       "gx": 33.5,
       "gy": -3,
       "hidden": false,
-      "kind": "sehenswuerdigkeit",
-      "review": false
+      "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1796106427460",
+      "id": "09374168-n1796106427460",
+      "gemeinde": "09374168",
       "name": "Hofbauerweg",
       "lat": 49.7946534,
       "lng": 12.1627825,
       "gx": 22,
       "gy": 19.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796106480773",
+      "id": "09374168-n1796106480773",
+      "gemeinde": "09374168",
       "name": "kleine Stützelvilla",
       "lat": 49.795712970768435,
       "lng": 12.163409885503683,
@@ -1425,18 +1540,19 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1796106528879",
+      "id": "09374168-n1796106528879",
+      "gemeinde": "09374168",
       "name": "Hofbauerweg",
       "lat": 49.7951625,
       "lng": 12.1627074,
       "gx": 22,
       "gy": 18,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796106677779",
+      "id": "09374168-n1796106677779",
+      "gemeinde": "09374168",
       "name": "Dr.-Martin-Luther-Strasse",
       "lat": 49.79592944755701,
       "lng": 12.162632301782196,
@@ -1446,7 +1562,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796107307185",
+      "id": "09374168-n1796107307185",
+      "gemeinde": "09374168",
       "name": "Winklerstrasse",
       "lat": 49.795506886218966,
       "lng": 12.159536528209385,
@@ -1456,7 +1573,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796107415157",
+      "id": "09374168-n1796107415157",
+      "gemeinde": "09374168",
       "name": "Winklerstrasse",
       "lat": 49.7959616503088,
       "lng": 12.159429649184512,
@@ -1466,29 +1584,30 @@
       "kind": "regular"
     },
     {
-      "id": "n1796108203648",
+      "id": "09374168-n1796108203648",
+      "gemeinde": "09374168",
       "name": "Dr-Martin-Luther-Strasse",
       "lat": 49.7953287,
       "lng": 12.158094,
       "gx": 11,
       "gy": 16.5,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796108346476",
+      "id": "09374168-n1796108346476",
+      "gemeinde": "09374168",
       "name": "Xaver-Lindner-Strasse",
       "lat": 49.7947504,
       "lng": 12.1583945,
       "gx": 12,
       "gy": 18,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796108427335",
+      "id": "09374168-n1796108427335",
+      "gemeinde": "09374168",
       "name": "Rieglesteinstrasse",
       "lat": 49.79272971404952,
       "lng": 12.158882327385701,
@@ -1498,7 +1617,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796108513258",
+      "id": "09374168-n1796108513258",
+      "gemeinde": "09374168",
       "name": "Haus St. Elisabeth",
       "lat": 49.790867613810164,
       "lng": 12.165222348584726,
@@ -1508,18 +1628,19 @@
       "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1796108847839",
+      "id": "09374168-n1796108847839",
+      "gemeinde": "09374168",
       "name": "Elisabethheim",
       "lat": 49.7915073,
       "lng": 12.1660548,
       "gx": 28,
       "gy": 29,
       "hidden": true,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796193740342",
+      "id": "09374168-n1796193740342",
+      "gemeinde": "09374168",
       "name": "Kirchsteig",
       "lat": 49.80040370958862,
       "lng": 12.165027058521883,
@@ -1529,7 +1650,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796193947406",
+      "id": "09374168-n1796193947406",
+      "gemeinde": "09374168",
       "name": "Am Bühl",
       "lat": 49.80078284922112,
       "lng": 12.164453065766669,
@@ -1539,7 +1661,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796194041625",
+      "id": "09374168-n1796194041625",
+      "gemeinde": "09374168",
       "name": "Am Bühl",
       "lat": 49.80045651232131,
       "lng": 12.164589858432366,
@@ -1549,7 +1672,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796386285567",
+      "id": "09374168-n1796386285567",
+      "gemeinde": "09374168",
       "name": "Oberer Anger",
       "lat": 49.8002474,
       "lng": 12.1565196,
@@ -1559,7 +1683,8 @@
       "kind": "regular"
     },
     {
-      "id": "n1796398808287",
+      "id": "09374168-n1796398808287",
+      "gemeinde": "09374168",
       "name": "Rot-Kreuz-Platz",
       "lat": 49.7964654,
       "lng": 12.1693084,
@@ -1569,90 +1694,399 @@
       "kind": "regular"
     },
     {
-      "id": "n1796425296427",
+      "id": "09374168-n1796425296427",
+      "gemeinde": "09374168",
       "name": "Waldnaabsteig",
       "lat": 49.8065435,
       "lng": 12.163614,
       "gx": 25,
       "gy": -18,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796425445677",
+      "id": "09374168-n1796425445677",
+      "gemeinde": "09374168",
       "name": "Waldnaabsteig",
       "lat": 49.8055785,
       "lng": 12.1608514,
       "gx": 18.5,
       "gy": -15,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796426087435",
+      "id": "09374168-n1796426087435",
+      "gemeinde": "09374168",
       "name": "Freiherr-vom-Stein-Strasse",
       "lat": 49.8041893,
       "lng": 12.1590757,
       "gx": 13,
       "gy": -11,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796426698652",
+      "id": "09374168-n1796426698652",
+      "gemeinde": "09374168",
       "name": "Zentinariumsplatz",
       "lat": 49.8028113,
       "lng": 12.1508843,
       "gx": -6,
       "gy": 0,
       "hidden": false,
-      "kind": "sehenswuerdigkeit",
-      "review": false
+      "kind": "sehenswuerdigkeit"
     },
     {
-      "id": "n1796428831171",
+      "id": "09374168-n1796428831171",
+      "gemeinde": "09374168",
       "name": "Dr.-Martin-Luther-Strasse",
       "lat": 49.7955434,
       "lng": 12.1625787,
       "gx": 21.5,
       "gy": 17,
       "hidden": false,
-      "kind": "regular",
-      "review": false
+      "kind": "regular"
     },
     {
-      "id": "n1796428983483",
+      "id": "09374168-n1796428983483",
+      "gemeinde": "09374168",
       "name": "Demeshofweg",
       "lat": 49.800997,
       "lng": 12.1671224,
       "gx": 33,
       "gy": -4,
       "hidden": false,
-      "kind": "regular",
-      "review": true
+      "kind": "regular"
     },
     {
-      "id": "n1796429039017",
+      "id": "09374168-n1796429039017",
+      "gemeinde": "09374168",
       "name": "Demeshofweg",
       "lat": 49.801738,
       "lng": 12.1675032,
       "gx": 34,
       "gy": -6.5,
       "hidden": false,
-      "kind": "regular",
-      "review": true
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796484580415",
+      "gemeinde": "09374168",
+      "name": "Ringweg",
+      "lat": 49.794231,
+      "lng": 12.1586439,
+      "gx": 12.5,
+      "gy": 20,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796484595979",
+      "gemeinde": "09374168",
+      "name": "Ringweg",
+      "lat": 49.7940976,
+      "lng": 12.157858,
+      "gx": 10.5,
+      "gy": 20.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796484969130",
+      "gemeinde": "09374168",
+      "name": "Riegelsteinweg",
+      "lat": 49.7957373,
+      "lng": 12.1567637,
+      "gx": 8.5,
+      "gy": 16.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796484989311",
+      "gemeinde": "09374168",
+      "name": "Riegelsteinweg",
+      "lat": 49.795855,
+      "lng": 12.1562004,
+      "gx": 7.5,
+      "gy": 16.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485021365",
+      "gemeinde": "09374168",
+      "name": "Riegelsteinstrasse",
+      "lat": 49.7956386,
+      "lng": 12.1577923,
+      "gx": 10.5,
+      "gy": 16,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485044459",
+      "gemeinde": "09374168",
+      "name": "Eichendorffstrasse",
+      "lat": 49.7963866,
+      "lng": 12.15601,
+      "gx": 8,
+      "gy": 15.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485485787",
+      "gemeinde": "09374168",
+      "name": "Ringstrasse",
+      "lat": 49.7944889,
+      "lng": 12.1563989,
+      "gx": 7.5,
+      "gy": 20,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485498039",
+      "gemeinde": "09374168",
+      "name": "Ringstrasse",
+      "lat": 49.793876,
+      "lng": 12.1563908,
+      "gx": 7.5,
+      "gy": 22,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485518070",
+      "gemeinde": "09374168",
+      "name": "Lindenwiesen",
+      "lat": 49.7933739,
+      "lng": 12.1563452,
+      "gx": 7.5,
+      "gy": 23.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485538523",
+      "gemeinde": "09374168",
+      "name": "Lindenwiesenweg",
+      "lat": 49.7932457,
+      "lng": 12.1536013,
+      "gx": 0.5,
+      "gy": 25,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796485552152",
+      "gemeinde": "09374168",
+      "name": "Lindenwiesenweg",
+      "lat": 49.793315,
+      "lng": 12.1531454,
+      "gx": -0.5,
+      "gy": 25,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796486012010",
+      "gemeinde": "09374168",
+      "name": "Freibad",
+      "lat": 49.7912657,
+      "lng": 12.1515495,
+      "gx": -4.5,
+      "gy": 32,
+      "hidden": false,
+      "kind": "sehenswuerdigkeit"
+    },
+    {
+      "id": "09374168-n1796486172211",
+      "gemeinde": "09374168",
+      "name": "Wiesenstrasse",
+      "lat": 49.793857,
+      "lng": 12.1534833,
+      "gx": 0.5,
+      "gy": 22,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796486597253",
+      "gemeinde": "09374168",
+      "name": "Nussbergweg",
+      "lat": 49.7921653,
+      "lng": 12.1588477,
+      "gx": 12.5,
+      "gy": 26.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796486625970",
+      "gemeinde": "09374168",
+      "name": "Nussbergweg",
+      "lat": 49.7891073,
+      "lng": 12.154398,
+      "gx": 2,
+      "gy": 37.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796566534452jv2",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "lat": 49.802137,
+      "lng": 12.1490858,
+      "gx": -9,
+      "gy": 2.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796566534453meh",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "lat": 49.80191,
+      "lng": 12.14926,
+      "gx": -8.5,
+      "gy": 3,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n17965665344530fx",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "lat": 49.8013571,
+      "lng": 12.147789,
+      "gx": -11.5,
+      "gy": 5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796566534454x78",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "lat": 49.8000068,
+      "lng": 12.1477541,
+      "gx": -12,
+      "gy": 9,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796566792111",
+      "gemeinde": "09374168",
+      "name": "Ludwig-Graf-Strasse",
+      "lat": 49.8006127,
+      "lng": 12.1485186,
+      "gx": -10,
+      "gy": 6.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796566846991",
+      "gemeinde": "09374168",
+      "name": "Landrat-Christian-Kreuzer-Strasse",
+      "lat": 49.8010576,
+      "lng": 12.1492428,
+      "gx": -8,
+      "gy": 5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796588323014d25",
+      "gemeinde": "09374168",
+      "name": "Flaschweg",
+      "lat": 49.804648,
+      "lng": 12.1518552,
+      "gx": -2,
+      "gy": -7.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796588341436b4t",
+      "gemeinde": "09374168",
+      "name": "Flaschweg",
+      "lat": 49.8048194,
+      "lng": 12.1521851,
+      "gx": -1.5,
+      "gy": -8.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n17965883906010y8",
+      "gemeinde": "09374168",
+      "name": "Mühlackerstrasse",
+      "lat": 49.8029394,
+      "lng": 12.1525687,
+      "gx": -2,
+      "gy": -0.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n17965888965241v5",
+      "gemeinde": "09374168",
+      "name": "Forellenstrasse",
+      "lat": 49.8052937,
+      "lng": 12.1516594,
+      "gx": -2.5,
+      "gy": -9.5,
+      "hidden": false,
+      "kind": "regular"
+    },
+    {
+      "id": "09374168-n1796589166688qhf",
+      "gemeinde": "09374168",
+      "name": "Stadtquartier",
+      "lat": 49.8024079,
+      "lng": 12.1552657,
+      "gx": 6,
+      "gy": -1.5,
+      "hidden": false,
+      "kind": "uebernachtung"
+    },
+    {
+      "id": "09374168-n17965892827394hi",
+      "gemeinde": "09374168",
+      "name": "Studio Nummer 2",
+      "lat": 49.8026564,
+      "lng": 12.1537261,
+      "gx": 0.5,
+      "gy": 0.5,
+      "hidden": false,
+      "kind": "uebernachtung"
+    },
+    {
+      "id": "09374168-n1796589527669g46",
+      "gemeinde": "09374168",
+      "name": "Café Baumgärtl",
+      "lat": 49.801139,
+      "lng": 12.1564499,
+      "gx": 9,
+      "gy": 1.5,
+      "hidden": false,
+      "kind": "wirtshaus"
     }
   ],
   "edges": [
     {
-      "id": "e1788099651000",
+      "id": "09374168-e1788099651000",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788099415829",
-      "to": "n1788099451950",
+      "from": "09374168-n1788099415829",
+      "to": "09374168-n1788099451950",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -1675,11 +2109,12 @@
       ]
     },
     {
-      "id": "e1788099768166",
+      "id": "09374168-e1788099768166",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Hanslsteig",
-      "from": "n1788099451950",
-      "to": "n1788099680665",
+      "from": "09374168-n1788099451950",
+      "to": "09374168-n1788099680665",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -1739,11 +2174,12 @@
       ]
     },
     {
-      "id": "e1788099872398",
+      "id": "09374168-e1788099872398",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788243341197",
-      "to": "n1788099475245",
+      "from": "09374168-n1788243341197",
+      "to": "09374168-n1788099475245",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
@@ -1752,12 +2188,13 @@
       "points": []
     },
     {
-      "id": "e1788100101903",
+      "id": "09374168-e1788100101903",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Eigenheimstufen",
-      "from": "n1788099475245",
-      "to": "n1788099942265",
-      "timeMin": 4,
+      "from": "09374168-n1788099475245",
+      "to": "09374168-n1788099942265",
+      "timeMin": 3,
       "accessible": false,
       "steep": true,
       "surface": "Treppe",
@@ -1771,27 +2208,81 @@
           "gx": 11.5,
           "gy": 0.5
         }
+      ],
+      "geometry": [
+        [
+          49.8006364,
+          12.1567463
+        ],
+        [
+          49.8006724,
+          12.1568254
+        ],
+        [
+          49.8007806,
+          12.1568951
+        ],
+        [
+          49.8008542,
+          12.156938
+        ],
+        [
+          49.8009226,
+          12.1569903
+        ],
+        [
+          49.8009979,
+          12.1570064
+        ],
+        [
+          49.8010602,
+          12.1573685
+        ]
       ]
     },
     {
-      "id": "e1788100168270",
+      "id": "09374168-e1788100168270",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788099680665",
-      "to": "n1788099942265",
+      "from": "09374168-n1788099680665",
+      "to": "09374168-n1788099942265",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.7998025,
+          12.1583489
+        ],
+        [
+          49.7998163,
+          12.1581289
+        ],
+        [
+          49.7999314,
+          12.1579412
+        ],
+        [
+          49.8002041,
+          12.1577346
+        ],
+        [
+          49.8010602,
+          12.1573685
+        ]
+      ]
     },
     {
-      "id": "e1788117834575",
+      "id": "09374168-e1788117834575",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788099475245",
-      "to": "n1788242245365",
+      "from": "09374168-n1788099475245",
+      "to": "09374168-n1788242245365",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -1810,11 +2301,12 @@
       ]
     },
     {
-      "id": "e1788117949391",
+      "id": "09374168-e1788117949391",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788119726045",
-      "to": "n1788153011969",
+      "from": "09374168-n1788119726045",
+      "to": "09374168-n1788153011969",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -1823,11 +2315,12 @@
       "points": []
     },
     {
-      "id": "e1788118237620",
+      "id": "09374168-e1788118237620",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788099527589",
-      "to": "n1788118180067",
+      "from": "09374168-n1788099527589",
+      "to": "09374168-n1788118180067",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -1836,11 +2329,12 @@
       "points": []
     },
     {
-      "id": "e1788118408932",
+      "id": "09374168-e1788118408932",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "alte Schultreppe",
-      "from": "n1788118068650",
-      "to": "n1788118180067",
+      "from": "09374168-n1788118068650",
+      "to": "09374168-n1788118180067",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -1880,24 +2374,44 @@
       ]
     },
     {
-      "id": "e1788119016621",
+      "id": "09374168-e1788119016621",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Frühling-Geschw-Scholl-Str",
-      "from": "n1788099942265",
-      "to": "n1788118068650",
+      "from": "09374168-n1788099942265",
+      "to": "09374168-n1788118068650",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8010602,
+          12.1573685
+        ],
+        [
+          49.8017726,
+          12.1571606
+        ],
+        [
+          49.8021872,
+          12.1567811
+        ],
+        [
+          49.8022666,
+          12.1565222
+        ]
+      ]
     },
     {
-      "id": "e1788119635143",
+      "id": "09374168-e1788119635143",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Geschwister-Scholl-Str.",
-      "from": "n1788118068650",
-      "to": "n1788119563821",
+      "from": "09374168-n1788118068650",
+      "to": "09374168-n1788119563821",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -1916,11 +2430,12 @@
       ]
     },
     {
-      "id": "e1788119778942",
+      "id": "09374168-e1788119778942",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Lehnerberg",
-      "from": "n1788119726045",
-      "to": "n1795855142395",
+      "from": "09374168-n1788119726045",
+      "to": "09374168-n1795855142395",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -1939,11 +2454,12 @@
       ]
     },
     {
-      "id": "e1788120011470",
+      "id": "09374168-e1788120011470",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Geschwister-Scholl-Str.",
-      "from": "n1788119935548",
-      "to": "n1788120275500",
+      "from": "09374168-n1788119935548",
+      "to": "09374168-n1788120275500",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -1962,11 +2478,12 @@
       ]
     },
     {
-      "id": "e1788120127893",
+      "id": "09374168-e1788120127893",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadtplatz",
-      "from": "n1788119935548",
-      "to": "n1795815126458",
+      "from": "09374168-n1788119935548",
+      "to": "09374168-n1795815126458",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -1985,11 +2502,12 @@
       ]
     },
     {
-      "id": "e1788120489389",
+      "id": "09374168-e1788120489389",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Schwanerweg",
-      "from": "n1788120275500",
-      "to": "n1795368909711",
+      "from": "09374168-n1788120275500",
+      "to": "09374168-n1795368909711",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2016,11 +2534,12 @@
       ]
     },
     {
-      "id": "e1788120618334",
+      "id": "09374168-e1788120618334",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "An der alten Post",
-      "from": "n1795368909711",
-      "to": "n1788120421096",
+      "from": "09374168-n1795368909711",
+      "to": "09374168-n1788120421096",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -2029,11 +2548,12 @@
       "points": []
     },
     {
-      "id": "e1788120710314",
+      "id": "09374168-e1788120710314",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kleau",
-      "from": "n1788120569710",
-      "to": "n1788119935548",
+      "from": "09374168-n1788120569710",
+      "to": "09374168-n1788119935548",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2052,11 +2572,12 @@
       ]
     },
     {
-      "id": "e1788122507174",
+      "id": "09374168-e1788122507174",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Geschwister-Scholl-Str.",
-      "from": "n1788119563821",
-      "to": "n1788120275500",
+      "from": "09374168-n1788119563821",
+      "to": "09374168-n1788120275500",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2075,11 +2596,12 @@
       ]
     },
     {
-      "id": "e1788124139016",
+      "id": "09374168-e1788124139016",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bahnhofstrasse",
-      "from": "n1796106677779",
-      "to": "n1795370956733",
+      "from": "09374168-n1796106677779",
+      "to": "09374168-n1795370956733",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -2088,11 +2610,12 @@
       "points": []
     },
     {
-      "id": "e1788152208994",
+      "id": "09374168-e1788152208994",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788119726045",
-      "to": "n1788099527589",
+      "from": "09374168-n1788119726045",
+      "to": "09374168-n1788099527589",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2101,11 +2624,12 @@
       "points": []
     },
     {
-      "id": "e1788152396758",
+      "id": "09374168-e1788152396758",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788153988450",
-      "to": "n1795815056095",
+      "from": "09374168-n1788153988450",
+      "to": "09374168-n1795815056095",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2124,11 +2648,12 @@
       ]
     },
     {
-      "id": "e1788152590621",
+      "id": "09374168-e1788152590621",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bgm-Gierisch-Strasse",
-      "from": "n1788153164420",
-      "to": "n1788152681057",
+      "from": "09374168-n1788153164420",
+      "to": "09374168-n1788152681057",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2137,11 +2662,12 @@
       "points": []
     },
     {
-      "id": "e1788152622988",
+      "id": "09374168-e1788152622988",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1788152339000",
-      "to": "n1788152516381",
+      "from": "09374168-n1788152339000",
+      "to": "09374168-n1788152516381",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2150,11 +2676,12 @@
       "points": []
     },
     {
-      "id": "e1788152966220",
+      "id": "09374168-e1788152966220",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1788152516381",
-      "to": "n1788152681057",
+      "from": "09374168-n1788152516381",
+      "to": "09374168-n1788152681057",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2163,11 +2690,12 @@
       "points": []
     },
     {
-      "id": "e1788153077805",
+      "id": "09374168-e1788153077805",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788153011969",
-      "to": "n1788099563573",
+      "from": "09374168-n1788153011969",
+      "to": "09374168-n1788099563573",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2176,11 +2704,12 @@
       "points": []
     },
     {
-      "id": "e1788153106377",
+      "id": "09374168-e1788153106377",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Zwischen den Stodln",
-      "from": "n1788153011969",
-      "to": "n1788153650600",
+      "from": "09374168-n1788153011969",
+      "to": "09374168-n1788153650600",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2189,11 +2718,12 @@
       "points": []
     },
     {
-      "id": "e1788153228816",
+      "id": "09374168-e1788153228816",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bgm-Gierisch-Strasse",
-      "from": "n1788153164420",
-      "to": "n1788119726045",
+      "from": "09374168-n1788153164420",
+      "to": "09374168-n1788119726045",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2212,11 +2742,12 @@
       ]
     },
     {
-      "id": "e1788153453195",
+      "id": "09374168-e1788153453195",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Braugasse",
-      "from": "n1788153164420",
-      "to": "n1795855287600",
+      "from": "09374168-n1788153164420",
+      "to": "09374168-n1795855287600",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2235,11 +2766,12 @@
       ]
     },
     {
-      "id": "e1788153525498",
+      "id": "09374168-e1788153525498",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Braugasse",
-      "from": "n1788153495011",
-      "to": "n1788153396935",
+      "from": "09374168-n1788153495011",
+      "to": "09374168-n1788153396935",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -2262,11 +2794,12 @@
       ]
     },
     {
-      "id": "e1788153697264",
+      "id": "09374168-e1788153697264",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Zwischen den Stodln",
-      "from": "n1788153650600",
-      "to": "n1788153164420",
+      "from": "09374168-n1788153650600",
+      "to": "09374168-n1788153164420",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2275,11 +2808,12 @@
       "points": []
     },
     {
-      "id": "e1788154127752",
+      "id": "09374168-e1788154127752",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Naznsteig",
-      "from": "n1788153988450",
-      "to": "n1788154061081",
+      "from": "09374168-n1788153988450",
+      "to": "09374168-n1788154061081",
       "timeMin": 2,
       "accessible": false,
       "steep": false,
@@ -2288,11 +2822,12 @@
       "points": []
     },
     {
-      "id": "e1788154301518",
+      "id": "09374168-e1788154301518",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadtplatz",
-      "from": "n1788153988450",
-      "to": "n1788152339000",
+      "from": "09374168-n1788153988450",
+      "to": "09374168-n1788152339000",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2301,11 +2836,12 @@
       "points": []
     },
     {
-      "id": "e1788154509854",
+      "id": "09374168-e1788154509854",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bergstrasse",
-      "from": "n1788154061081",
-      "to": "n1788154448013",
+      "from": "09374168-n1788154061081",
+      "to": "09374168-n1788154448013",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -2332,11 +2868,12 @@
       ]
     },
     {
-      "id": "e1788154576801",
+      "id": "09374168-e1788154576801",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bernsteiner Strasse",
-      "from": "n1788120569710",
-      "to": "n1788154448013",
+      "from": "09374168-n1788120569710",
+      "to": "09374168-n1788154448013",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2345,11 +2882,12 @@
       "points": []
     },
     {
-      "id": "e1788154795369",
+      "id": "09374168-e1788154795369",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gleissenthaler Strasse",
-      "from": "n1788152339000",
-      "to": "n1788154725495",
+      "from": "09374168-n1788152339000",
+      "to": "09374168-n1788154725495",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2358,11 +2896,12 @@
       "points": []
     },
     {
-      "id": "e1788155034993",
+      "id": "09374168-e1788155034993",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dammstrasse",
-      "from": "n1788152516381",
-      "to": "n1788154975568",
+      "from": "09374168-n1788152516381",
+      "to": "09374168-n1788154975568",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2371,11 +2910,12 @@
       "points": []
     },
     {
-      "id": "e1788155096095",
+      "id": "09374168-e1788155096095",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Dammweg",
-      "from": "n1788152681057",
-      "to": "n1788154975568",
+      "from": "09374168-n1788152681057",
+      "to": "09374168-n1788154975568",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2403,11 +2943,12 @@
       ]
     },
     {
-      "id": "e1788155204478",
+      "id": "09374168-e1788155204478",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Dammweg",
-      "from": "n1788154725495",
-      "to": "n1788154975568",
+      "from": "09374168-n1788154725495",
+      "to": "09374168-n1788154975568",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2447,11 +2988,12 @@
       ]
     },
     {
-      "id": "e1788155304702",
+      "id": "09374168-e1788155304702",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dammstrasse",
-      "from": "n1788154861983",
-      "to": "n1788154975568",
+      "from": "09374168-n1788154861983",
+      "to": "09374168-n1788154975568",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2460,11 +3002,12 @@
       "points": []
     },
     {
-      "id": "e1788155503550",
+      "id": "09374168-e1788155503550",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Wasserschloss",
-      "from": "n1788154861983",
-      "to": "n1788155353769",
+      "from": "09374168-n1788154861983",
+      "to": "09374168-n1788155353769",
       "timeMin": 2,
       "accessible": false,
       "steep": false,
@@ -2503,11 +3046,12 @@
       ]
     },
     {
-      "id": "e1788155571392",
+      "id": "09374168-e1788155571392",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Zentinariumsweg",
-      "from": "n1788155456589",
-      "to": "n1796426698652",
+      "from": "09374168-n1788155456589",
+      "to": "09374168-n1796426698652",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2530,11 +3074,12 @@
       ]
     },
     {
-      "id": "e1788155813807",
+      "id": "09374168-e1788155813807",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Zentinariumsweg",
-      "from": "n1788155708338",
-      "to": "n1788155353769",
+      "from": "09374168-n1788155708338",
+      "to": "09374168-n1788155353769",
       "timeMin": 2,
       "accessible": false,
       "steep": true,
@@ -2578,11 +3123,12 @@
       ]
     },
     {
-      "id": "e1788155961321",
+      "id": "09374168-e1788155961321",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Zentinariumsweg",
-      "from": "n1788155708338",
-      "to": "n1788155909388",
+      "from": "09374168-n1788155708338",
+      "to": "09374168-n1788155909388",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -2601,12 +3147,13 @@
       ]
     },
     {
-      "id": "e1788156008355",
+      "id": "09374168-e1788156008355",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gleissenthaler Strasse",
-      "from": "n1788156081126",
-      "to": "n1788154725495",
-      "timeMin": 3,
+      "from": "09374168-n1788156081126",
+      "to": "09374168-n17965883906010y8",
+      "timeMin": 2,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
@@ -2618,29 +3165,30 @@
           12.1510699
         ],
         [
-          49.8030043,
-          12.1510264
+          49.8030121,
+          12.1510881
         ],
         [
-          49.8029082,
-          12.1515521
+          49.8029256,
+          12.1515173
         ],
         [
-          49.802916,
-          12.152039
+          49.8029221,
+          12.1520376
         ],
         [
-          49.8029628,
-          12.1534766
+          49.8029394,
+          12.1525687
         ]
       ]
     },
     {
-      "id": "e1788156150221",
+      "id": "09374168-e1788156150221",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gleissenthaler Strasse",
-      "from": "n1788156081126",
-      "to": "n1788155456589",
+      "from": "09374168-n1788156081126",
+      "to": "09374168-n1788155456589",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2663,11 +3211,12 @@
       ]
     },
     {
-      "id": "e1788156285486",
+      "id": "09374168-e1788156285486",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Schnurrenackerweg",
-      "from": "n1788156081126",
-      "to": "n1788156206183",
+      "from": "09374168-n1788156081126",
+      "to": "09374168-n1788156206183",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -2715,11 +3264,12 @@
       ]
     },
     {
-      "id": "e1788198073236",
+      "id": "09374168-e1788198073236",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788099527589",
-      "to": "n1788153495011",
+      "from": "09374168-n1788099527589",
+      "to": "09374168-n1788153495011",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2728,11 +3278,12 @@
       "points": []
     },
     {
-      "id": "e1788198136423",
+      "id": "09374168-e1788198136423",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Zwischen den Stodln",
-      "from": "n1788153650600",
-      "to": "n1788152516381",
+      "from": "09374168-n1788153650600",
+      "to": "09374168-n1788152516381",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2741,11 +3292,12 @@
       "points": []
     },
     {
-      "id": "e1788242380129",
+      "id": "09374168-e1788242380129",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788153495011",
-      "to": "n1788242245365",
+      "from": "09374168-n1788153495011",
+      "to": "09374168-n1788242245365",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2754,11 +3306,12 @@
       "points": []
     },
     {
-      "id": "e1788242681683",
+      "id": "09374168-e1788242681683",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadlmanngasse",
-      "from": "n1788242591592",
-      "to": "n1788242245365",
+      "from": "09374168-n1788242591592",
+      "to": "09374168-n1788242245365",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -2785,11 +3338,12 @@
       ]
     },
     {
-      "id": "e1788242742119",
+      "id": "09374168-e1788242742119",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadlmanngasse",
-      "from": "n1788242591592",
-      "to": "n1788243067042",
+      "from": "09374168-n1788242591592",
+      "to": "09374168-n1788243067042",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -2816,11 +3370,12 @@
       ]
     },
     {
-      "id": "e1788242937381",
+      "id": "09374168-e1788242937381",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1795340874743",
-      "to": "n1788242441932",
+      "from": "09374168-n1795340874743",
+      "to": "09374168-n1788242441932",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -2829,11 +3384,12 @@
       "points": []
     },
     {
-      "id": "e1788243137429",
+      "id": "09374168-e1788243137429",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadlmanngasse",
-      "from": "n1788242441932",
-      "to": "n1788243067042",
+      "from": "09374168-n1788242441932",
+      "to": "09374168-n1788243067042",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2842,11 +3398,12 @@
       "points": []
     },
     {
-      "id": "e1788243263161",
+      "id": "09374168-e1788243263161",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Schopperweg",
-      "from": "n1788243199567",
-      "to": "n1788243067042",
+      "from": "09374168-n1788243199567",
+      "to": "09374168-n1788243067042",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -2898,11 +3455,12 @@
       ]
     },
     {
-      "id": "e1788243407495",
+      "id": "09374168-e1788243407495",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788288144975",
-      "to": "n1788099451950",
+      "from": "09374168-n1788288144975",
+      "to": "09374168-n1788099451950",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2921,11 +3479,12 @@
       ]
     },
     {
-      "id": "e1788243438352",
+      "id": "09374168-e1788243438352",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1796386285567",
-      "to": "n1788243199567",
+      "from": "09374168-n1796386285567",
+      "to": "09374168-n1788243199567",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2934,11 +3493,12 @@
       "points": []
     },
     {
-      "id": "e1788287777330",
+      "id": "09374168-e1788287777330",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Angerpointstrasse",
-      "from": "n1788099415829",
-      "to": "n1788287702719",
+      "from": "09374168-n1788099415829",
+      "to": "09374168-n1788287702719",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2961,11 +3521,12 @@
       ]
     },
     {
-      "id": "e1788287825259",
+      "id": "09374168-e1788287825259",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1788243199567",
-      "to": "n1788288563974",
+      "from": "09374168-n1788243199567",
+      "to": "09374168-n1788288563974",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -2993,11 +3554,12 @@
       ]
     },
     {
-      "id": "e1788287861597",
+      "id": "09374168-e1788287861597",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1796386285567",
-      "to": "n1788287598317",
+      "from": "09374168-n1796386285567",
+      "to": "09374168-n1788287598317",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3033,11 +3595,12 @@
       ]
     },
     {
-      "id": "e1788287894011",
+      "id": "09374168-e1788287894011",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Anger",
-      "from": "n1788288275516",
-      "to": "n1788287598317",
+      "from": "09374168-n1788288275516",
+      "to": "09374168-n1788287598317",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3077,11 +3640,12 @@
       ]
     },
     {
-      "id": "e1788288224738",
+      "id": "09374168-e1788288224738",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hauptstrasse",
-      "from": "n1788288144975",
-      "to": "n1788243341197",
+      "from": "09374168-n1788288144975",
+      "to": "09374168-n1788243341197",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -3100,11 +3664,12 @@
       ]
     },
     {
-      "id": "e1788288335502",
+      "id": "09374168-e1788288335502",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Angerbrücke",
-      "from": "n1788288144975",
-      "to": "n1788288275516",
+      "from": "09374168-n1788288144975",
+      "to": "09374168-n1788288275516",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3135,11 +3700,12 @@
       ]
     },
     {
-      "id": "e1788288675435",
+      "id": "09374168-e1788288675435",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Schulweg",
-      "from": "n1788288563974",
-      "to": "n1788288603880",
+      "from": "09374168-n1788288563974",
+      "to": "09374168-n1788288603880",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -3179,11 +3745,12 @@
       ]
     },
     {
-      "id": "e1788288940108",
+      "id": "09374168-e1788288940108",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Goethestrasse",
-      "from": "n1788288867993",
-      "to": "n1788288603880",
+      "from": "09374168-n1788288867993",
+      "to": "09374168-n1788288603880",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -3192,11 +3759,12 @@
       "points": []
     },
     {
-      "id": "e1788289065825",
+      "id": "09374168-e1788289065825",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1795342036142",
-      "to": "n1788288867993",
+      "from": "09374168-n1795342036142",
+      "to": "09374168-n1788288867993",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -3205,11 +3773,12 @@
       "points": []
     },
     {
-      "id": "e1788289324314",
+      "id": "09374168-e1788289324314",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bergstrasse",
-      "from": "n1788154061081",
-      "to": "n1788289241655",
+      "from": "09374168-n1788154061081",
+      "to": "09374168-n1788289241655",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -3245,11 +3814,12 @@
       ]
     },
     {
-      "id": "e1788289618102",
+      "id": "09374168-e1788289618102",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Vogelweg",
-      "from": "n1788289525034",
-      "to": "n1788289486401",
+      "from": "09374168-n1788289525034",
+      "to": "09374168-n1788289486401",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -3288,11 +3858,12 @@
       ]
     },
     {
-      "id": "e1788289644838",
+      "id": "09374168-e1788289644838",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Vogelweg",
-      "from": "n1788289557779",
-      "to": "n1788289486401",
+      "from": "09374168-n1788289557779",
+      "to": "09374168-n1788289486401",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3319,11 +3890,12 @@
       ]
     },
     {
-      "id": "e1788289669048",
+      "id": "09374168-e1788289669048",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Bergweg",
-      "from": "n1788289241655",
-      "to": "n1788289486401",
+      "from": "09374168-n1788289241655",
+      "to": "09374168-n1788289486401",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -3332,11 +3904,12 @@
       "points": []
     },
     {
-      "id": "e1788289770539",
+      "id": "09374168-e1788289770539",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bussardweg",
-      "from": "n1788289557779",
-      "to": "n1788289728473",
+      "from": "09374168-n1788289557779",
+      "to": "09374168-n1788289728473",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3359,11 +3932,12 @@
       ]
     },
     {
-      "id": "e1788289791260",
+      "id": "09374168-e1788289791260",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788289525034",
-      "to": "n1788289728473",
+      "from": "09374168-n1788289525034",
+      "to": "09374168-n1788289728473",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3386,11 +3960,12 @@
       ]
     },
     {
-      "id": "e1788290007012",
+      "id": "09374168-e1788290007012",
+      "gemeinde": "09374168",
       "type": "strasse",
-      "name": "Forellenstrasse/Kiebitzweg",
-      "from": "n1788289525034",
-      "to": "n1788289944786",
+      "name": "Kiebitzweg",
+      "from": "09374168-n1788289525034",
+      "to": "09374168-n17965888965241v5",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3399,11 +3974,12 @@
       "points": []
     },
     {
-      "id": "e1788290030773",
+      "id": "09374168-e1788290030773",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Forellenstrasse",
-      "from": "n1788289836758",
-      "to": "n1788289944786",
+      "from": "09374168-n1788289836758",
+      "to": "09374168-n1788289944786",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3422,11 +3998,12 @@
       ]
     },
     {
-      "id": "e1788290081591",
+      "id": "09374168-e1788290081591",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Schnurrenacker",
-      "from": "n1788156206183",
-      "to": "n1788289836758",
+      "from": "09374168-n1788156206183",
+      "to": "09374168-n1788289836758",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -3478,11 +4055,12 @@
       ]
     },
     {
-      "id": "e1788291638575",
+      "id": "09374168-e1788291638575",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1788288563974",
-      "to": "n1788287598317",
+      "from": "09374168-n1788288563974",
+      "to": "09374168-n1788287598317",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3510,11 +4088,12 @@
       ]
     },
     {
-      "id": "e1795341064766",
+      "id": "09374168-e1795341064766",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Schlosshof",
-      "from": "n1795855413861",
-      "to": "n1795855449086",
+      "from": "09374168-n1795855413861",
+      "to": "09374168-n1795855449086",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3523,11 +4102,12 @@
       "points": []
     },
     {
-      "id": "e1795341461284",
+      "id": "09374168-e1795341461284",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hans-Böckler-Strasse",
-      "from": "n1795341293206",
-      "to": "n1795341001371",
+      "from": "09374168-n1795341293206",
+      "to": "09374168-n1795341001371",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -3541,11 +4121,12 @@
       ]
     },
     {
-      "id": "e1795341552687",
+      "id": "09374168-e1795341552687",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Adolf-Kolping-Strasse",
-      "from": "n1795341293206",
-      "to": "n1795341352079",
+      "from": "09374168-n1795341293206",
+      "to": "09374168-n1795341352079",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -3554,11 +4135,12 @@
       "points": []
     },
     {
-      "id": "e1795341602057",
+      "id": "09374168-e1795341602057",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Pfarrer-Roeseneder-Strasse",
-      "from": "n1788155909388",
-      "to": "n1795341352079",
+      "from": "09374168-n1788155909388",
+      "to": "09374168-n1795341352079",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -3594,11 +4176,12 @@
       ]
     },
     {
-      "id": "e1795342183148",
+      "id": "09374168-e1795342183148",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1795342036142",
-      "to": "n1788242441932",
+      "from": "09374168-n1795342036142",
+      "to": "09374168-n1788242441932",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -3629,11 +4212,12 @@
       ]
     },
     {
-      "id": "e1795342307864",
+      "id": "09374168-e1795342307864",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kerschensteiner Strasse",
-      "from": "n1795342036142",
-      "to": "n1795342239094",
+      "from": "09374168-n1795342036142",
+      "to": "09374168-n1795342239094",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -3642,11 +4226,12 @@
       "points": []
     },
     {
-      "id": "e1795342343419",
+      "id": "09374168-e1795342343419",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Adolf-Kolping-Strasse",
-      "from": "n1795341293206",
-      "to": "n1795342239094",
+      "from": "09374168-n1795341293206",
+      "to": "09374168-n1795342239094",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -3673,11 +4258,12 @@
       ]
     },
     {
-      "id": "e1795368849237",
+      "id": "09374168-e1795368849237",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Rundschleifstrasse",
-      "from": "n1788120569710",
-      "to": "n1795815175788",
+      "from": "09374168-n1788120569710",
+      "to": "09374168-n1795815175788",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3686,11 +4272,12 @@
       "points": []
     },
     {
-      "id": "e1795369008314",
+      "id": "09374168-e1795369008314",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Gottesackerweg",
-      "from": "n1795368909711",
-      "to": "n1795368972344",
+      "from": "09374168-n1795368909711",
+      "to": "09374168-n1795368972344",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -3713,11 +4300,12 @@
       ]
     },
     {
-      "id": "e1795369163575",
+      "id": "09374168-e1795369163575",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Friedhof",
-      "from": "n1795369078181",
-      "to": "n1795368972344",
+      "from": "09374168-n1795369078181",
+      "to": "09374168-n1795368972344",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
@@ -3765,11 +4353,12 @@
       ]
     },
     {
-      "id": "e1795369602567",
+      "id": "09374168-e1795369602567",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Freiherr-vom-Stein-Strasse",
-      "from": "n1795369078181",
-      "to": "n1796426087435",
+      "from": "09374168-n1795369078181",
+      "to": "09374168-n1796426087435",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -3788,11 +4377,12 @@
       ]
     },
     {
-      "id": "e1795370701644",
+      "id": "09374168-e1795370701644",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1788099415829",
-      "to": "n1795370635442",
+      "from": "09374168-n1788099415829",
+      "to": "09374168-n1795370635442",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -3828,11 +4418,12 @@
       ]
     },
     {
-      "id": "e1795370923715",
+      "id": "09374168-e1795370923715",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Winterling-Porzellan-Strasse",
-      "from": "n1795370635442",
-      "to": "n1795370866649",
+      "from": "09374168-n1795370635442",
+      "to": "09374168-n1795370866649",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -3855,11 +4446,12 @@
       ]
     },
     {
-      "id": "e1795371030664",
+      "id": "09374168-e1795371030664",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Akaziensteig",
-      "from": "n1795370956733",
-      "to": "n1795370866649",
+      "from": "09374168-n1795370956733",
+      "to": "09374168-n1795370866649",
       "timeMin": 6,
       "accessible": false,
       "steep": true,
@@ -3903,11 +4495,12 @@
       ]
     },
     {
-      "id": "e1795371359146",
+      "id": "09374168-e1795371359146",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bahnhofstrasse",
-      "from": "n1788099415829",
-      "to": "n1795372070483",
+      "from": "09374168-n1788099415829",
+      "to": "09374168-n1795372070483",
       "timeMin": 5,
       "accessible": true,
       "steep": true,
@@ -3934,11 +4527,12 @@
       ]
     },
     {
-      "id": "e1795371432422",
+      "id": "09374168-e1795371432422",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kleiau",
-      "from": "n1795368909711",
-      "to": "n1788120569710",
+      "from": "09374168-n1795368909711",
+      "to": "09374168-n1788120569710",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -3947,11 +4541,12 @@
       "points": []
     },
     {
-      "id": "e1795371536200",
+      "id": "09374168-e1795371536200",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Anger",
-      "from": "n1788288275516",
-      "to": "n1788287702719",
+      "from": "09374168-n1788288275516",
+      "to": "09374168-n1788287702719",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -3978,11 +4573,12 @@
       ]
     },
     {
-      "id": "e1795371748465",
+      "id": "09374168-e1795371748465",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Angerpointstrasse",
-      "from": "n1788287702719",
-      "to": "n1795371875797",
+      "from": "09374168-n1788287702719",
+      "to": "09374168-n1795371875797",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -4021,11 +4617,12 @@
       ]
     },
     {
-      "id": "e1795371798513",
+      "id": "09374168-e1795371798513",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1788288867993",
-      "to": "n1795371655269",
+      "from": "09374168-n1788288867993",
+      "to": "09374168-n1795371655269",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -4034,11 +4631,12 @@
       "points": []
     },
     {
-      "id": "e1795371939151",
+      "id": "09374168-e1795371939151",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Angerpointstrasse",
-      "from": "n1795371655269",
-      "to": "n1795371875797",
+      "from": "09374168-n1795371655269",
+      "to": "09374168-n1795371875797",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -4066,11 +4664,12 @@
       ]
     },
     {
-      "id": "e1795372135861",
+      "id": "09374168-e1795372135861",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bahnhofstrasse",
-      "from": "n1795370956733",
-      "to": "n1795372070483",
+      "from": "09374168-n1795370956733",
+      "to": "09374168-n1795372070483",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -4079,11 +4678,12 @@
       "points": []
     },
     {
-      "id": "e1795372332261",
+      "id": "09374168-e1795372332261",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1795371655269",
-      "to": "n1795372262882",
+      "from": "09374168-n1795371655269",
+      "to": "09374168-n1795372262882",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -4092,11 +4692,12 @@
       "points": []
     },
     {
-      "id": "e1795372355724",
+      "id": "09374168-e1795372355724",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Stützelstrasse",
-      "from": "n1796106528879",
-      "to": "n1796106427460",
+      "from": "09374168-n1796106528879",
+      "to": "09374168-n1796106427460",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -4115,11 +4716,12 @@
       ]
     },
     {
-      "id": "e1795372435744",
+      "id": "09374168-e1795372435744",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Grundstück",
-      "from": "n1795371875797",
-      "to": "n1795371992144",
+      "from": "09374168-n1795371875797",
+      "to": "09374168-n1795371992144",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -4138,11 +4740,12 @@
       ]
     },
     {
-      "id": "e1795372489969",
+      "id": "09374168-e1795372489969",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Schweitzerpfad",
-      "from": "n1795372028434",
-      "to": "n1795371992144",
+      "from": "09374168-n1795372028434",
+      "to": "09374168-n1795371992144",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -4165,11 +4768,12 @@
       ]
     },
     {
-      "id": "e1795372536284",
+      "id": "09374168-e1795372536284",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Albert-Schweitzer-Strasse",
-      "from": "n1795372028434",
-      "to": "n1795372172855",
+      "from": "09374168-n1795372028434",
+      "to": "09374168-n1795372172855",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -4178,11 +4782,12 @@
       "points": []
     },
     {
-      "id": "e1795372584782",
+      "id": "09374168-e1795372584782",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Albert-Schweitzer-Strasse",
-      "from": "n1795372198487",
-      "to": "n1795372172855",
+      "from": "09374168-n1795372198487",
+      "to": "09374168-n1795372172855",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -4191,11 +4796,12 @@
       "points": []
     },
     {
-      "id": "e1795372617647",
+      "id": "09374168-e1795372617647",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Albert-Schweitzer-Strasse",
-      "from": "n1795372172855",
-      "to": "n1795372070483",
+      "from": "09374168-n1795372172855",
+      "to": "09374168-n1795372070483",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
@@ -4243,11 +4849,12 @@
       ]
     },
     {
-      "id": "e1795372800052",
+      "id": "09374168-e1795372800052",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stützelstrasse",
-      "from": "n1795372198487",
-      "to": "n1796107415157",
+      "from": "09374168-n1795372198487",
+      "to": "09374168-n1796107415157",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -4282,24 +4889,40 @@
       ]
     },
     {
-      "id": "e1795501437421",
+      "id": "09374168-e1795501437421",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neustädter Strasse",
-      "from": "n1795340874743",
-      "to": "n1788152681057",
+      "from": "09374168-n1795340874743",
+      "to": "09374168-n1788152681057",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8017002,
+          12.1543709
+        ],
+        [
+          49.8021716,
+          12.1544476
+        ],
+        [
+          49.8022166,
+          12.1544051
+        ]
+      ]
     },
     {
-      "id": "e1795501719711",
+      "id": "09374168-e1795501719711",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795370635442",
-      "to": "n1795501658708",
+      "from": "09374168-n1795370635442",
+      "to": "09374168-n1795501658708",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -4326,11 +4949,12 @@
       ]
     },
     {
-      "id": "e1795501825778",
+      "id": "09374168-e1795501825778",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795949042883",
-      "to": "n1795948075450",
+      "from": "09374168-n1795949042883",
+      "to": "09374168-n1795948075450",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -4373,11 +4997,12 @@
       ]
     },
     {
-      "id": "e1795502124212",
+      "id": "09374168-e1795502124212",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Waldnaabkanal",
-      "from": "n1795501795720",
-      "to": "n1795502046745",
+      "from": "09374168-n1795501795720",
+      "to": "09374168-n1795502046745",
       "timeMin": 6,
       "accessible": false,
       "steep": true,
@@ -4453,11 +5078,12 @@
       ]
     },
     {
-      "id": "e1795502399157",
+      "id": "09374168-e1795502399157",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Waldnaabsteig",
-      "from": "n1796425296427",
-      "to": "n1796425445677",
+      "from": "09374168-n1796425296427",
+      "to": "09374168-n1796425445677",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -4528,11 +5154,12 @@
       ]
     },
     {
-      "id": "e1795502446048",
+      "id": "09374168-e1795502446048",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Rundschleifstrasse",
-      "from": "n1795368773330",
-      "to": "n1795502288089",
+      "from": "09374168-n1795368773330",
+      "to": "09374168-n1795502288089",
       "timeMin": 4,
       "accessible": false,
       "steep": true,
@@ -4587,11 +5214,12 @@
       ]
     },
     {
-      "id": "e1795502540458",
+      "id": "09374168-e1795502540458",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Spielplatzsteig",
-      "from": "n1795368773330",
-      "to": "n1795502288089",
+      "from": "09374168-n1795368773330",
+      "to": "09374168-n1795502288089",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -4635,11 +5263,12 @@
       ]
     },
     {
-      "id": "e1795502943007",
+      "id": "09374168-e1795502943007",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Galgenkatherlweg",
-      "from": "n1795502046745",
-      "to": "n1795502881117",
+      "from": "09374168-n1795502046745",
+      "to": "09374168-n1795502881117",
       "timeMin": 5,
       "accessible": false,
       "steep": true,
@@ -4710,11 +5339,12 @@
       ]
     },
     {
-      "id": "e1795503338077",
+      "id": "09374168-e1795503338077",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bernsteiner Strasse",
-      "from": "n1788154448013",
-      "to": "n1795503247650",
+      "from": "09374168-n1788154448013",
+      "to": "09374168-n1795503247650",
       "timeMin": 5,
       "accessible": true,
       "steep": true,
@@ -4753,11 +5383,12 @@
       ]
     },
     {
-      "id": "e1795503471642",
+      "id": "09374168-e1795503471642",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Bussardweg",
-      "from": "n1795503386056",
-      "to": "n1795503247650",
+      "from": "09374168-n1795503386056",
+      "to": "09374168-n1795503247650",
       "timeMin": 6,
       "accessible": false,
       "steep": true,
@@ -4804,11 +5435,12 @@
       ]
     },
     {
-      "id": "e1795503578358",
+      "id": "09374168-e1795503578358",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Barchweg",
-      "from": "n1795503386056",
-      "to": "n1795503521715",
+      "from": "09374168-n1795503386056",
+      "to": "09374168-n1795503521715",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -4844,11 +5476,12 @@
       ]
     },
     {
-      "id": "e1795503757357",
+      "id": "09374168-e1795503757357",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Loipenweg",
-      "from": "n1788289836758",
-      "to": "n1795503699962",
+      "from": "09374168-n1788289836758",
+      "to": "09374168-n1795503699962",
       "timeMin": 3,
       "accessible": true,
       "steep": false,
@@ -4892,11 +5525,12 @@
       ]
     },
     {
-      "id": "e1795503803269",
+      "id": "09374168-e1795503803269",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Erbendorfer Strasse",
-      "from": "n1795503521715",
-      "to": "n1795503699962",
+      "from": "09374168-n1795503521715",
+      "to": "09374168-n1795503699962",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -4915,11 +5549,12 @@
       ]
     },
     {
-      "id": "e1795815260869",
+      "id": "09374168-e1795815260869",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Rundschleifstrasse",
-      "from": "n1796426087435",
-      "to": "n1795815175788",
+      "from": "09374168-n1796426087435",
+      "to": "09374168-n1795815175788",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
@@ -4946,11 +5581,12 @@
       ]
     },
     {
-      "id": "e1795815313888",
+      "id": "09374168-e1795815313888",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stadtplatz",
-      "from": "n1788099563573",
-      "to": "n1795815126458",
+      "from": "09374168-n1788099563573",
+      "to": "09374168-n1795815126458",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -4978,11 +5614,12 @@
       ]
     },
     {
-      "id": "e1795815392250",
+      "id": "09374168-e1795815392250",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1788099563573",
-      "to": "n1795815056095",
+      "from": "09374168-n1788099563573",
+      "to": "09374168-n1795815056095",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5001,11 +5638,12 @@
       ]
     },
     {
-      "id": "e1795855036287",
+      "id": "09374168-e1795855036287",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Pfarrplatz",
-      "from": "n1788120421096",
-      "to": "n1795854931524",
+      "from": "09374168-n1788120421096",
+      "to": "09374168-n1795854931524",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5024,11 +5662,12 @@
       ]
     },
     {
-      "id": "e1795855224615",
+      "id": "09374168-e1795855224615",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Lehnerberg",
-      "from": "n1788119563821",
-      "to": "n1795855142395",
+      "from": "09374168-n1788119563821",
+      "to": "09374168-n1795855142395",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5047,11 +5686,12 @@
       ]
     },
     {
-      "id": "e1795855359082",
+      "id": "09374168-e1795855359082",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Braugasse",
-      "from": "n1788153396935",
-      "to": "n1795855287600",
+      "from": "09374168-n1788153396935",
+      "to": "09374168-n1795855287600",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5070,11 +5710,12 @@
       ]
     },
     {
-      "id": "e1795855613778",
+      "id": "09374168-e1795855613778",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1795855413861",
-      "to": "n1795340874743",
+      "from": "09374168-n1795855413861",
+      "to": "09374168-n1795340874743",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5097,11 +5738,12 @@
       ]
     },
     {
-      "id": "e1795855660157",
+      "id": "09374168-e1795855660157",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1795855413861",
-      "to": "n1795341001371",
+      "from": "09374168-n1795855413861",
+      "to": "09374168-n1795341001371",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -5133,11 +5775,12 @@
       ]
     },
     {
-      "id": "e1795946451842",
+      "id": "09374168-e1795946451842",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Adolf-Kolping-Strasse",
-      "from": "n1795341352079",
-      "to": "n1795946253524",
+      "from": "09374168-n1795341352079",
+      "to": "09374168-n1795946253524",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5160,11 +5803,12 @@
       ]
     },
     {
-      "id": "e1795946495547",
+      "id": "09374168-e1795946495547",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Schlosszelchweg",
-      "from": "n1795946356247",
-      "to": "n1795946253524",
+      "from": "09374168-n1795946356247",
+      "to": "09374168-n1795946253524",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5183,11 +5827,12 @@
       ]
     },
     {
-      "id": "e1795946612447",
+      "id": "09374168-e1795946612447",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1795946356247",
-      "to": "n1795946532869",
+      "from": "09374168-n1795946356247",
+      "to": "09374168-n1795946532869",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -5210,11 +5855,12 @@
       ]
     },
     {
-      "id": "e1795947047103",
+      "id": "09374168-e1795947047103",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Adolf-Kolping-Strasse",
-      "from": "n1795946253524",
-      "to": "n1795946961691",
+      "from": "09374168-n1795946253524",
+      "to": "09374168-n1795946961691",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5237,11 +5883,12 @@
       ]
     },
     {
-      "id": "e1795947117232",
+      "id": "09374168-e1795947117232",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bischof-Ketteler-Strasse",
-      "from": "n1795946961691",
-      "to": "n1788155909388",
+      "from": "09374168-n1795946961691",
+      "to": "09374168-n1788155909388",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -5281,11 +5928,12 @@
       ]
     },
     {
-      "id": "e1795947183963",
+      "id": "09374168-e1795947183963",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Carl-Orff-Strasse",
-      "from": "n1795946961691",
-      "to": "n1795946532869",
+      "from": "09374168-n1795946961691",
+      "to": "09374168-n1796566846991",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5303,29 +5951,22 @@
           12.1498466
         ],
         [
-          49.8012429,
-          12.1497282
+          49.8012082,
+          12.149511
         ],
         [
-          49.8012126,
-          12.1495418
-        ],
-        [
-          49.8011251,
-          12.1493769
-        ],
-        [
-          49.8009147,
-          12.1490745
+          49.8010576,
+          12.1492428
         ]
       ]
     },
     {
-      "id": "e1795947487677",
+      "id": "09374168-e1795947487677",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Naabstrasse",
-      "from": "n1795501658708",
-      "to": "n1795947442717",
+      "from": "09374168-n1795501658708",
+      "to": "09374168-n1795947442717",
       "timeMin": 5,
       "accessible": true,
       "steep": false,
@@ -5368,11 +6009,12 @@
       ]
     },
     {
-      "id": "e1795947604025",
+      "id": "09374168-e1795947604025",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Krähenhügel",
-      "from": "n1795947569921",
-      "to": "n1795947442717",
+      "from": "09374168-n1795947569921",
+      "to": "09374168-n1795947442717",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5381,11 +6023,12 @@
       "points": []
     },
     {
-      "id": "e1795947695684",
+      "id": "09374168-e1795947695684",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Hamnmerweg",
-      "from": "n1795947569921",
-      "to": "n1795947831330",
+      "from": "09374168-n1795947569921",
+      "to": "09374168-n1795947831330",
       "timeMin": 4,
       "accessible": true,
       "steep": true,
@@ -5457,11 +6100,12 @@
       ]
     },
     {
-      "id": "e1795947951421",
+      "id": "09374168-e1795947951421",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Burgstrasse",
-      "from": "n1795947775864",
-      "to": "n1795947831330",
+      "from": "09374168-n1795947775864",
+      "to": "09374168-n1795947831330",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5484,11 +6128,12 @@
       ]
     },
     {
-      "id": "e1795947982536",
+      "id": "09374168-e1795947982536",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Burgstrasse",
-      "from": "n1795948411463",
-      "to": "n1795947831330",
+      "from": "09374168-n1795948411463",
+      "to": "09374168-n1795947831330",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5512,11 +6157,12 @@
       ]
     },
     {
-      "id": "e1795948132579",
+      "id": "09374168-e1795948132579",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795501658708",
-      "to": "n1795948075450",
+      "from": "09374168-n1795501658708",
+      "to": "09374168-n1795948075450",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5543,11 +6189,12 @@
       ]
     },
     {
-      "id": "e1795948263897",
+      "id": "09374168-e1795948263897",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Kirchsteig",
-      "from": "n1795948216392",
-      "to": "n1795948075450",
+      "from": "09374168-n1795948216392",
+      "to": "09374168-n1795948075450",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -5556,11 +6203,12 @@
       "points": []
     },
     {
-      "id": "e1795948295282",
+      "id": "09374168-e1795948295282",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Burgsteig",
-      "from": "n1795948216392",
-      "to": "n1795947775864",
+      "from": "09374168-n1795948216392",
+      "to": "09374168-n1795947775864",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -5596,11 +6244,12 @@
       ]
     },
     {
-      "id": "e1795948456239",
+      "id": "09374168-e1795948456239",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Schafferhof",
-      "from": "n1795948411463",
-      "to": "n1795947663501",
+      "from": "09374168-n1795948411463",
+      "to": "09374168-n1795947663501",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5619,11 +6268,12 @@
       ]
     },
     {
-      "id": "e1795948536922",
+      "id": "09374168-e1795948536922",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Burgstrasse",
-      "from": "n1795948411463",
-      "to": "n1795948490096",
+      "from": "09374168-n1795948411463",
+      "to": "09374168-n1795948490096",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -5654,11 +6304,12 @@
       ]
     },
     {
-      "id": "e1795948574179",
+      "id": "09374168-e1795948574179",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Burgstrasse",
-      "from": "n1795948357363",
-      "to": "n1795948490096",
+      "from": "09374168-n1795948357363",
+      "to": "09374168-n1795948490096",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -5689,11 +6340,12 @@
       ]
     },
     {
-      "id": "e1795948803291",
+      "id": "09374168-e1795948803291",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Zum Waldnaabtal",
-      "from": "n1795948729905",
-      "to": "n1795948769761",
+      "from": "09374168-n1795948729905",
+      "to": "09374168-n1795948769761",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5702,11 +6354,12 @@
       "points": []
     },
     {
-      "id": "e1795949117406",
+      "id": "09374168-e1795949117406",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Fuhrweg",
-      "from": "n1795949042883",
-      "to": "n1795948986251",
+      "from": "09374168-n1795949042883",
+      "to": "09374168-n1795948986251",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -5753,11 +6406,12 @@
       ]
     },
     {
-      "id": "e1795949146879",
+      "id": "09374168-e1795949146879",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795501795720",
-      "to": "n1795948896135",
+      "from": "09374168-n1795501795720",
+      "to": "09374168-n1795948896135",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5792,11 +6446,12 @@
       ]
     },
     {
-      "id": "e1795949287341",
+      "id": "09374168-e1795949287341",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Pointweg",
-      "from": "n1795949193465",
-      "to": "n1795948896135",
+      "from": "09374168-n1795949193465",
+      "to": "09374168-n1795948896135",
       "timeMin": 2,
       "accessible": false,
       "steep": true,
@@ -5810,11 +6465,12 @@
       ]
     },
     {
-      "id": "e1795949367583",
+      "id": "09374168-e1795949367583",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Heimatweg",
-      "from": "n1795949193465",
-      "to": "n1795948932583",
+      "from": "09374168-n1795949193465",
+      "to": "09374168-n1795948932583",
       "timeMin": 2,
       "accessible": false,
       "steep": false,
@@ -5828,11 +6484,12 @@
       ]
     },
     {
-      "id": "e1795949428616",
+      "id": "09374168-e1795949428616",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Heimatweg",
-      "from": "n1795949193465",
-      "to": "n1795949242410",
+      "from": "09374168-n1795949193465",
+      "to": "09374168-n1795949242410",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -5841,11 +6498,12 @@
       "points": []
     },
     {
-      "id": "e1795949496476",
+      "id": "09374168-e1795949496476",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795948896135",
-      "to": "n1795948986251",
+      "from": "09374168-n1795948896135",
+      "to": "09374168-n1795948986251",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5872,11 +6530,12 @@
       ]
     },
     {
-      "id": "e1795949575679",
+      "id": "09374168-e1795949575679",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Bühl",
-      "from": "n1795949526830",
-      "to": "n1795948986251",
+      "from": "09374168-n1795949526830",
+      "to": "09374168-n1795948986251",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5890,11 +6549,12 @@
       ]
     },
     {
-      "id": "e1795949611135",
+      "id": "09374168-e1795949611135",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Bühl",
-      "from": "n1796193947406",
-      "to": "n1795948932583",
+      "from": "09374168-n1796193947406",
+      "to": "09374168-n1795948932583",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5903,11 +6563,12 @@
       "points": []
     },
     {
-      "id": "e1795949651784",
+      "id": "09374168-e1795949651784",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Kirchsteig",
-      "from": "n1795949526830",
-      "to": "n1795948216392",
+      "from": "09374168-n1795949526830",
+      "to": "09374168-n1795948216392",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
@@ -5916,11 +6577,12 @@
       "points": []
     },
     {
-      "id": "e1795949690490",
+      "id": "09374168-e1795949690490",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795948986251",
-      "to": "n1795948932583",
+      "from": "09374168-n1795948986251",
+      "to": "09374168-n1795948932583",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -5929,11 +6591,12 @@
       "points": []
     },
     {
-      "id": "e1795949716844",
+      "id": "09374168-e1795949716844",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795948729905",
-      "to": "n1795948932583",
+      "from": "09374168-n1795948729905",
+      "to": "09374168-n1795948932583",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5942,11 +6605,12 @@
       "points": []
     },
     {
-      "id": "e1795949737068",
+      "id": "09374168-e1795949737068",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795948729905",
-      "to": "n1795948608260",
+      "from": "09374168-n1795948729905",
+      "to": "09374168-n1795948608260",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -5955,11 +6619,12 @@
       "points": []
     },
     {
-      "id": "e1795949761493",
+      "id": "09374168-e1795949761493",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Burgstrasse",
-      "from": "n1795948357363",
-      "to": "n1795948608260",
+      "from": "09374168-n1795948357363",
+      "to": "09374168-n1795948608260",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -5982,11 +6647,12 @@
       ]
     },
     {
-      "id": "e1795949792485",
+      "id": "09374168-e1795949792485",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Marktplatz",
-      "from": "n1795948629846",
-      "to": "n1795948608260",
+      "from": "09374168-n1795948629846",
+      "to": "09374168-n1795948608260",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6005,11 +6671,12 @@
       ]
     },
     {
-      "id": "e1795949809967",
+      "id": "09374168-e1795949809967",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Marktplatz",
-      "from": "n1795948629846",
-      "to": "n1795948660045",
+      "from": "09374168-n1795948629846",
+      "to": "09374168-n1795948660045",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6028,11 +6695,12 @@
       ]
     },
     {
-      "id": "e1795949826008",
+      "id": "09374168-e1795949826008",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Marktplatz",
-      "from": "n1795948686871",
-      "to": "n1795948660045",
+      "from": "09374168-n1795948686871",
+      "to": "09374168-n1795948660045",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6055,11 +6723,12 @@
       ]
     },
     {
-      "id": "e1795949854959",
+      "id": "09374168-e1795949854959",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Marktplatz",
-      "from": "n1795948686871",
-      "to": "n1795949242410",
+      "from": "09374168-n1795948686871",
+      "to": "09374168-n1795949242410",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6068,11 +6737,12 @@
       "points": []
     },
     {
-      "id": "e1795949905665",
+      "id": "09374168-e1795949905665",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Schafferhof",
-      "from": "n1795948490096",
-      "to": "n1795947663501",
+      "from": "09374168-n1795948490096",
+      "to": "09374168-n1795947663501",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -6091,11 +6761,12 @@
       ]
     },
     {
-      "id": "e1795950011341",
+      "id": "09374168-e1795950011341",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Krähenhügel",
-      "from": "n1795947569921",
-      "to": "n1795950140817",
+      "from": "09374168-n1795947569921",
+      "to": "09374168-n1795950140817",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6130,11 +6801,12 @@
       ]
     },
     {
-      "id": "e1795950218005",
+      "id": "09374168-e1795950218005",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Krähenhügel",
-      "from": "n1795949966124",
-      "to": "n1795950140817",
+      "from": "09374168-n1795949966124",
+      "to": "09374168-n1795950140817",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6186,11 +6858,12 @@
       ]
     },
     {
-      "id": "e1795950278415",
+      "id": "09374168-e1795950278415",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Jägersteig",
-      "from": "n1795950588137",
-      "to": "n1795950140817",
+      "from": "09374168-n1795950588137",
+      "to": "09374168-n1795950140817",
       "timeMin": 6,
       "accessible": false,
       "steep": true,
@@ -6262,11 +6935,12 @@
       ]
     },
     {
-      "id": "e1795950379657",
+      "id": "09374168-e1795950379657",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Tulpenstrasse",
-      "from": "n1795950503397",
-      "to": "n1795949966124",
+      "from": "09374168-n1795950503397",
+      "to": "09374168-n1795949966124",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6302,11 +6976,12 @@
       ]
     },
     {
-      "id": "e1795950697157",
+      "id": "09374168-e1795950697157",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Jägersteig",
-      "from": "n1795950588137",
-      "to": "n1795950103128",
+      "from": "09374168-n1795950588137",
+      "to": "09374168-n1795950103128",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -6329,11 +7004,12 @@
       ]
     },
     {
-      "id": "e1795950728263",
+      "id": "09374168-e1795950728263",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Tulpenweg",
-      "from": "n1795950503397",
-      "to": "n1795950588137",
+      "from": "09374168-n1795950503397",
+      "to": "09374168-n1795950588137",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -6352,11 +7028,12 @@
       ]
     },
     {
-      "id": "e1795950915828",
+      "id": "09374168-e1795950915828",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Hackenbühlsteig",
-      "from": "n1795950800416",
-      "to": "n1795950876483",
+      "from": "09374168-n1795950800416",
+      "to": "09374168-n1795950876483",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -6387,11 +7064,12 @@
       ]
     },
     {
-      "id": "e1795950940333",
+      "id": "09374168-e1795950940333",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gaartenstrasse",
-      "from": "n1796398808287",
-      "to": "n1795950800416",
+      "from": "09374168-n1796398808287",
+      "to": "09374168-n1795950800416",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6400,11 +7078,12 @@
       "points": []
     },
     {
-      "id": "e1795950963262",
+      "id": "09374168-e1795950963262",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gartenstrasse",
-      "from": "n1795950103128",
-      "to": "n1795950800416",
+      "from": "09374168-n1795950103128",
+      "to": "09374168-n1795950800416",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6440,11 +7119,12 @@
       ]
     },
     {
-      "id": "e1795951081434",
+      "id": "09374168-e1795951081434",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Gartenstrasse",
-      "from": "n1795950103128",
-      "to": "n1795951041752",
+      "from": "09374168-n1795950103128",
+      "to": "09374168-n1795951041752",
       "timeMin": 10,
       "accessible": true,
       "steep": true,
@@ -6453,11 +7133,12 @@
       "points": []
     },
     {
-      "id": "e1795951107643",
+      "id": "09374168-e1795951107643",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hackenbühlstrasse",
-      "from": "n1795951041752",
-      "to": "n1795950876483",
+      "from": "09374168-n1795951041752",
+      "to": "09374168-n1795950876483",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6480,11 +7161,12 @@
       ]
     },
     {
-      "id": "e1795951235167",
+      "id": "09374168-e1795951235167",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Sonnenstrasse",
-      "from": "n1795949966124",
-      "to": "n1796398808287",
+      "from": "09374168-n1795949966124",
+      "to": "09374168-n1796398808287",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6511,11 +7193,12 @@
       ]
     },
     {
-      "id": "e1795951273377",
+      "id": "09374168-e1795951273377",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hackenbühlstrasse",
-      "from": "n1795951188942",
-      "to": "n1795950876483",
+      "from": "09374168-n1795951188942",
+      "to": "09374168-n1795950876483",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6551,11 +7234,12 @@
       ]
     },
     {
-      "id": "e1795951471623",
+      "id": "09374168-e1795951471623",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Fliederstrasse",
-      "from": "n1795950876483",
-      "to": "n1795951345996",
+      "from": "09374168-n1795950876483",
+      "to": "09374168-n1795951345996",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -6564,11 +7248,12 @@
       "points": []
     },
     {
-      "id": "e1795951508001",
+      "id": "09374168-e1795951508001",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Schulweg (Neuhaus)",
-      "from": "n1795951406573",
-      "to": "n1795951345996",
+      "from": "09374168-n1795951406573",
+      "to": "09374168-n1795951345996",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
@@ -6577,8 +7262,8 @@
       "points": [],
       "geometry": [
         [
-          49.7984071,
-          12.1708345
+          49.7986425,
+          12.170738
         ],
         [
           49.7983205,
@@ -6611,11 +7296,12 @@
       ]
     },
     {
-      "id": "e1795951630636",
+      "id": "09374168-e1795951630636",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Hackenbühlstrasse",
-      "from": "n1795951594084",
-      "to": "n1795951041752",
+      "from": "09374168-n1795951594084",
+      "to": "09374168-n1795951041752",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -6642,11 +7328,12 @@
       ]
     },
     {
-      "id": "e1795951666398",
+      "id": "09374168-e1795951666398",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Wurzer Strasse",
-      "from": "n1795951594084",
-      "to": "n1795951406573",
+      "from": "09374168-n1795951594084",
+      "to": "09374168-n1795951406573",
       "timeMin": 5,
       "accessible": true,
       "steep": false,
@@ -6671,17 +7358,18 @@
           12.1707273
         ],
         [
-          49.7984071,
-          12.1708345
+          49.7986425,
+          12.170738
         ]
       ]
     },
     {
-      "id": "e1795951716951",
+      "id": "09374168-e1795951716951",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Wurzer Strasse",
-      "from": "n1795951594084",
-      "to": "n1795953903692",
+      "from": "09374168-n1795951594084",
+      "to": "09374168-n1795953903692",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -6713,11 +7401,12 @@
       ]
     },
     {
-      "id": "e1795953344159",
+      "id": "09374168-e1795953344159",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Pfarrplatz",
-      "from": "n1788119563821",
-      "to": "n1795854931524",
+      "from": "09374168-n1788119563821",
+      "to": "09374168-n1795854931524",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6736,11 +7425,12 @@
       ]
     },
     {
-      "id": "e1795953392227",
+      "id": "09374168-e1795953392227",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Schwaner",
-      "from": "n1795953067015",
-      "to": "n1795854931524",
+      "from": "09374168-n1795953067015",
+      "to": "09374168-n1795854931524",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6749,11 +7439,12 @@
       "points": []
     },
     {
-      "id": "e1795953599089",
+      "id": "09374168-e1795953599089",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kirche St. Emmeram",
-      "from": "n1788119726045",
-      "to": "n1795953530304",
+      "from": "09374168-n1788119726045",
+      "to": "09374168-n1795953530304",
       "timeMin": 1,
       "accessible": false,
       "steep": false,
@@ -6785,11 +7476,12 @@
       ]
     },
     {
-      "id": "e1795953638011",
+      "id": "09374168-e1795953638011",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kirche St. Emmeram",
-      "from": "n1788119563821",
-      "to": "n1795953530304",
+      "from": "09374168-n1788119563821",
+      "to": "09374168-n1795953530304",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6829,11 +7521,12 @@
       ]
     },
     {
-      "id": "e1795953840097",
+      "id": "09374168-e1795953840097",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Zoiglskulptur Neuhaus",
-      "from": "n1795948729905",
-      "to": "n1796193740342",
+      "from": "09374168-n1795948729905",
+      "to": "09374168-n1796193740342",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6842,11 +7535,12 @@
       "points": []
     },
     {
-      "id": "e1795953856034",
+      "id": "09374168-e1795953856034",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n1795948608260",
-      "to": "n1795953773175",
+      "from": "09374168-n1795948608260",
+      "to": "09374168-n1795953773175",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6855,11 +7549,12 @@
       "points": []
     },
     {
-      "id": "e1795953949276",
+      "id": "09374168-e1795953949276",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Wurzer Strasse",
-      "from": "n1795949242410",
-      "to": "n1795953903692",
+      "from": "09374168-n1795949242410",
+      "to": "09374168-n1795953903692",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6894,24 +7589,40 @@
       ]
     },
     {
-      "id": "e1796106895474",
+      "id": "09374168-e1796106895474",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bahnhofstrasse",
-      "from": "n1796106480773",
-      "to": "n2",
+      "from": "09374168-n1796106480773",
+      "to": "09374168-n2",
       "timeMin": 3,
       "accessible": true,
       "steep": true,
       "surface": "Asphalt",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.795713,
+          12.1634099
+        ],
+        [
+          49.7947712,
+          12.1645045
+        ],
+        [
+          49.7947476,
+          12.1650293
+        ]
+      ]
     },
     {
-      "id": "e1796106922107",
+      "id": "09374168-e1796106922107",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dr-Martin-Luther-Strasse",
-      "from": "n1796106677779",
-      "to": "n1796428831171",
+      "from": "09374168-n1796106677779",
+      "to": "09374168-n1796428831171",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -6920,11 +7631,12 @@
       "points": []
     },
     {
-      "id": "e1796107082065",
+      "id": "09374168-e1796107082065",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "",
-      "from": "n2",
-      "to": "n1796106427460",
+      "from": "09374168-n2",
+      "to": "09374168-n1796106427460",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -6955,11 +7667,12 @@
       ]
     },
     {
-      "id": "e1796107171644",
+      "id": "09374168-e1796107171644",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Bahnhofstrasse",
-      "from": "n1796106480773",
-      "to": "n1796106677779",
+      "from": "09374168-n1796106480773",
+      "to": "09374168-n1796106677779",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -6968,11 +7681,12 @@
       "points": []
     },
     {
-      "id": "e1796107367818",
+      "id": "09374168-e1796107367818",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stützelstrasse",
-      "from": "n1795370956733",
-      "to": "n1796107415157",
+      "from": "09374168-n1795370956733",
+      "to": "09374168-n1796107415157",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -6981,11 +7695,12 @@
       "points": []
     },
     {
-      "id": "e1796107625260",
+      "id": "09374168-e1796107625260",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Winklerstrasse",
-      "from": "n1796107307185",
-      "to": "n1796107415157",
+      "from": "09374168-n1796107307185",
+      "to": "09374168-n1796107415157",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -6994,11 +7709,12 @@
       "points": []
     },
     {
-      "id": "e1796107688294",
+      "id": "09374168-e1796107688294",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dr-Martin-Luther-Strasse",
-      "from": "n1796107307185",
-      "to": "n1796428831171",
+      "from": "09374168-n1796107307185",
+      "to": "09374168-n1796428831171",
       "timeMin": 4,
       "accessible": true,
       "steep": false,
@@ -7030,11 +7746,12 @@
       ]
     },
     {
-      "id": "e1796108277377",
+      "id": "09374168-e1796108277377",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Riegelsteinstrasse",
-      "from": "n1795372198487",
-      "to": "n1796108203648",
+      "from": "09374168-n1796485021365",
+      "to": "09374168-n1796108203648",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7043,11 +7760,12 @@
       "points": []
     },
     {
-      "id": "e1796108303051",
+      "id": "09374168-e1796108303051",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dr-Martin-Luther-Strasse",
-      "from": "n1796107307185",
-      "to": "n1796108203648",
+      "from": "09374168-n1796107307185",
+      "to": "09374168-n1796108203648",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7056,11 +7774,12 @@
       "points": []
     },
     {
-      "id": "e1796108549739",
+      "id": "09374168-e1796108549739",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Riegelsteinstrasse",
-      "from": "n1796108203648",
-      "to": "n1796108346476",
+      "from": "09374168-n1796108203648",
+      "to": "09374168-n1796108346476",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7069,59 +7788,44 @@
       "points": []
     },
     {
-      "id": "e1796108580036",
+      "id": "09374168-e1796108580036",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Riegelsteinstrasse",
-      "from": "n1796108427335",
-      "to": "n1796108346476",
-      "timeMin": 4,
+      "from": "09374168-n1796108427335",
+      "to": "09374168-n1796484580415",
+      "timeMin": 3,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
       "info": "",
-      "points": [
-        {
-          "gx": 12.5,
-          "gy": 18.5
-        }
-      ],
+      "points": [],
       "geometry": [
         [
           49.7927297,
           12.1588823
         ],
         [
-          49.7932025,
-          12.1590275
+          49.7934587,
+          12.1590543
         ],
         [
-          49.7934379,
-          12.1590704
+          49.7937219,
+          12.159006
         ],
         [
-          49.7936838,
-          12.1590114
-        ],
-        [
-          49.794224,
-          12.1587217
-        ],
-        [
-          49.794508,
-          12.1585178
-        ],
-        [
-          49.7947504,
-          12.1583945
+          49.794231,
+          12.1586439
         ]
       ]
     },
     {
-      "id": "e1796108640078",
+      "id": "09374168-e1796108640078",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Riegelsteinstrasse",
-      "from": "n1796108427335",
-      "to": "n1796108513258",
+      "from": "09374168-n1796108427335",
+      "to": "09374168-n1796108513258",
       "timeMin": 12,
       "accessible": true,
       "steep": false,
@@ -7229,11 +7933,12 @@
       ]
     },
     {
-      "id": "e1796108811837",
+      "id": "09374168-e1796108811837",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Herrmann-Hofbauer-Strasse",
-      "from": "n2",
-      "to": "n1796108847839",
+      "from": "09374168-n2",
+      "to": "09374168-n1796108847839",
       "timeMin": 7,
       "accessible": true,
       "steep": false,
@@ -7284,11 +7989,12 @@
       ]
     },
     {
-      "id": "e1796108924808",
+      "id": "09374168-e1796108924808",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Elisabethheim",
-      "from": "n1796108513258",
-      "to": "n1796108847839",
+      "from": "09374168-n1796108513258",
+      "to": "09374168-n1796108847839",
       "timeMin": 2,
       "accessible": true,
       "steep": true,
@@ -7340,12 +8046,13 @@
       ]
     },
     {
-      "id": "e1796109042508",
+      "id": "09374168-e1796109042508",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Stützelstrasse",
-      "from": "n1795372198487",
-      "to": "n1795372262882",
-      "timeMin": 3,
+      "from": "09374168-n1795372198487",
+      "to": "09374168-n1796485044459",
+      "timeMin": 2,
       "accessible": true,
       "steep": false,
       "surface": "Asphalt",
@@ -7357,29 +8064,26 @@
           12.1574366
         ],
         [
-          49.7962948,
-          12.1565545
+          49.7962403,
+          12.1567382
         ],
         [
-          49.7964229,
-          12.1558142
+          49.7963312,
+          12.1563748
         ],
         [
-          49.7965199,
-          12.1555567
-        ],
-        [
-          49.7966746,
-          12.1552388
+          49.7963866,
+          12.15601
         ]
       ]
     },
     {
-      "id": "e1796109114840",
+      "id": "09374168-e1796109114840",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Xaver-Lindner-Strasse",
-      "from": "n1796106528879",
-      "to": "n1796108346476",
+      "from": "09374168-n1796106528879",
+      "to": "09374168-n1796108346476",
       "timeMin": 6,
       "accessible": true,
       "steep": false,
@@ -7402,11 +8106,12 @@
       ]
     },
     {
-      "id": "e1796193817361",
+      "id": "09374168-e1796193817361",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Zoiglskupltur",
-      "from": "n1795953773175",
-      "to": "n1796193740342",
+      "from": "09374168-n1795953773175",
+      "to": "09374168-n1796193740342",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7415,11 +8120,12 @@
       "points": []
     },
     {
-      "id": "e1796193900667",
+      "id": "09374168-e1796193900667",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Kirchsteig",
-      "from": "n1796193740342",
-      "to": "n1795949526830",
+      "from": "09374168-n1796193740342",
+      "to": "09374168-n1795949526830",
       "timeMin": 1,
       "accessible": false,
       "steep": true,
@@ -7428,11 +8134,12 @@
       "points": []
     },
     {
-      "id": "e1796194005694",
+      "id": "09374168-e1796194005694",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Bühl",
-      "from": "n1796193947406",
-      "to": "n1795949526830",
+      "from": "09374168-n1796193947406",
+      "to": "09374168-n1795949526830",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7441,11 +8148,12 @@
       "points": []
     },
     {
-      "id": "e1796194074250",
+      "id": "09374168-e1796194074250",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Am Bühl",
-      "from": "n1796193947406",
-      "to": "n1796194041625",
+      "from": "09374168-n1796193947406",
+      "to": "09374168-n1796194041625",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7454,11 +8162,12 @@
       "points": []
     },
     {
-      "id": "e1796386365471",
+      "id": "09374168-e1796386365471",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Oberer Anger",
-      "from": "n1796386285567",
-      "to": "n1788243341197",
+      "from": "09374168-n1796386285567",
+      "to": "09374168-n1788243341197",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7477,11 +8186,12 @@
       ]
     },
     {
-      "id": "e1796398860989",
+      "id": "09374168-e1796398860989",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Sonnenstrasse",
-      "from": "n1796398808287",
-      "to": "n1795951188942",
+      "from": "09374168-n1796398808287",
+      "to": "09374168-n1795951188942",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7504,11 +8214,12 @@
       ]
     },
     {
-      "id": "e1796423974570",
+      "id": "09374168-e1796423974570",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Neuhauser Strasse",
-      "from": "n1795949042883",
-      "to": "n1795501795720",
+      "from": "09374168-n1795949042883",
+      "to": "09374168-n1795501795720",
       "timeMin": 1,
       "accessible": true,
       "steep": true,
@@ -7517,24 +8228,96 @@
       "points": []
     },
     {
-      "id": "e1796425517582",
+      "id": "09374168-e1796425517582",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Waldnaabsteig",
-      "from": "n1795502046745",
-      "to": "n1796425445677",
+      "from": "09374168-n1795502046745",
+      "to": "09374168-n1796425445677",
       "timeMin": 3,
       "accessible": false,
       "steep": true,
       "surface": "Wurzeln/Fels",
       "info": "",
-      "points": []
+      "points": [],
+      "geometry": [
+        [
+          49.8048194,
+          12.1641183
+        ],
+        [
+          49.8048358,
+          12.1639855
+        ],
+        [
+          49.8049094,
+          12.1637589
+        ],
+        [
+          49.804912,
+          12.1636596
+        ],
+        [
+          49.8049657,
+          12.1634236
+        ],
+        [
+          49.805009,
+          12.1631876
+        ],
+        [
+          49.8050894,
+          12.1627128
+        ],
+        [
+          49.8051492,
+          12.1623802
+        ],
+        [
+          49.8051898,
+          12.1620436
+        ],
+        [
+          49.8052046,
+          12.1617231
+        ],
+        [
+          49.8052357,
+          12.1614093
+        ],
+        [
+          49.8052461,
+          12.1611947
+        ],
+        [
+          49.8052686,
+          12.161074
+        ],
+        [
+          49.8053162,
+          12.1609774
+        ],
+        [
+          49.8053725,
+          12.1608862
+        ],
+        [
+          49.8054443,
+          12.1608473
+        ],
+        [
+          49.8055785,
+          12.1608514
+        ]
+      ]
     },
     {
-      "id": "e1796425542047",
+      "id": "09374168-e1796425542047",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Waldnaabsteig",
-      "from": "n1795502288089",
-      "to": "n1796425445677",
+      "from": "09374168-n1795502288089",
+      "to": "09374168-n1796425445677",
       "timeMin": 2,
       "accessible": false,
       "steep": true,
@@ -7577,11 +8360,12 @@
       ]
     },
     {
-      "id": "e1796425588068",
+      "id": "09374168-e1796425588068",
+      "gemeinde": "09374168",
       "type": "steig",
       "name": "Waldnaabsteig",
-      "from": "n1796425296427",
-      "to": "n1795502881117",
+      "from": "09374168-n1796425296427",
+      "to": "09374168-n1795502881117",
       "timeMin": 2,
       "accessible": false,
       "steep": true,
@@ -7608,11 +8392,12 @@
       ]
     },
     {
-      "id": "e1796426151830",
+      "id": "09374168-e1796426151830",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Rundschleifstrasse",
-      "from": "n1796426087435",
-      "to": "n1795368773330",
+      "from": "09374168-n1796426087435",
+      "to": "09374168-n1795368773330",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7639,11 +8424,12 @@
       ]
     },
     {
-      "id": "e1796426749372",
+      "id": "09374168-e1796426749372",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Zentimariumsweg",
-      "from": "n1788155353769",
-      "to": "n1796426698652",
+      "from": "09374168-n1788155353769",
+      "to": "09374168-n1796426698652",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7674,11 +8460,12 @@
       ]
     },
     {
-      "id": "e1796428880577",
+      "id": "09374168-e1796428880577",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Dr-Martin-Luther-Strasse",
-      "from": "n1796428831171",
-      "to": "n1796106528879",
+      "from": "09374168-n1796428831171",
+      "to": "09374168-n1796106528879",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7687,11 +8474,12 @@
       "points": []
     },
     {
-      "id": "e1796429021140",
+      "id": "09374168-e1796429021140",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Marktplatz",
-      "from": "n1795949242410",
-      "to": "n1796428983483",
+      "from": "09374168-n1795949242410",
+      "to": "09374168-n1796428983483",
       "timeMin": 1,
       "accessible": true,
       "steep": false,
@@ -7700,11 +8488,12 @@
       "points": []
     },
     {
-      "id": "e1796429058634",
+      "id": "09374168-e1796429058634",
+      "gemeinde": "09374168",
       "type": "strasse",
       "name": "Demeshofweg",
-      "from": "n1796428983483",
-      "to": "n1796429039017",
+      "from": "09374168-n1796428983483",
+      "to": "09374168-n1796429039017",
       "timeMin": 2,
       "accessible": true,
       "steep": false,
@@ -7731,11 +8520,12 @@
       ]
     },
     {
-      "id": "e1796429104603",
+      "id": "09374168-e1796429104603",
+      "gemeinde": "09374168",
       "type": "weg",
       "name": "Demeshofweg",
-      "from": "n1796429039017",
-      "to": "n1795502046745",
+      "from": "09374168-n1796429039017",
+      "to": "09374168-n1795502046745",
       "timeMin": 10,
       "accessible": false,
       "steep": false,
@@ -7818,6 +8608,1471 @@
         [
           49.8048194,
           12.1641183
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796484671771",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Riegelsteinstrasse",
+      "from": "09374168-n1796484580415",
+      "to": "09374168-n1796108346476",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796484774390",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Ringweg",
+      "from": "09374168-n1796484580415",
+      "to": "09374168-n1796484595979",
+      "timeMin": 1,
+      "accessible": false,
+      "steep": true,
+      "surface": "Treppe",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.794231,
+          12.1586439
+        ],
+        [
+          49.7940924,
+          12.1584159
+        ],
+        [
+          49.7940976,
+          12.157858
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485118609",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Stützelstrasse",
+      "from": "09374168-n1795372262882",
+      "to": "09374168-n1796485044459",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7966746,
+          12.1552388
+        ],
+        [
+          49.7964861,
+          12.1556251
+        ],
+        [
+          49.7963866,
+          12.15601
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485197475",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Eichendorffstrasse",
+      "from": "09374168-n1796484989311",
+      "to": "09374168-n1796485044459",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.795855,
+          12.1562004
+        ],
+        [
+          49.7963866,
+          12.15601
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485251846",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Riegelsteinweg",
+      "from": "09374168-n1796484989311",
+      "to": "09374168-n1796484969130",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.795855,
+          12.1562004
+        ],
+        [
+          49.7957373,
+          12.1567637
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485296066",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Riegelsteinstrasse",
+      "from": "09374168-n1796485021365",
+      "to": "09374168-n1796484969130",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7956386,
+          12.1577923
+        ],
+        [
+          49.7955841,
+          12.1574074
+        ],
+        [
+          49.7955997,
+          12.1572532
+        ],
+        [
+          49.7957373,
+          12.1567637
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485389947",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Riegelsteinstrasse",
+      "from": "09374168-n1796485021365",
+      "to": "09374168-n1795372198487",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7956386,
+          12.1577923
+        ],
+        [
+          49.7960107,
+          12.1574366
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485579755",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Lindenwiesenweg",
+      "from": "09374168-n1796485552152",
+      "to": "09374168-n1796485538523",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": true,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.793315,
+          12.1531454
+        ],
+        [
+          49.793276,
+          12.1532996
+        ],
+        [
+          49.7932657,
+          12.1534002
+        ],
+        [
+          49.7932457,
+          12.1536013
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485640806",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Lindenwiesen",
+      "from": "09374168-n1796485538523",
+      "to": "09374168-n1796485518070",
+      "timeMin": 4,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [
+        {
+          "gx": 4,
+          "gy": 25.5
+        },
+        {
+          "gx": 5,
+          "gy": 24.5
+        },
+        {
+          "gx": 7,
+          "gy": 24.5
+        }
+      ],
+      "geometry": [
+        [
+          49.7932457,
+          12.1536013
+        ],
+        [
+          49.7932388,
+          12.1539822
+        ],
+        [
+          49.7932561,
+          12.1543577
+        ],
+        [
+          49.7932276,
+          12.1544838
+        ],
+        [
+          49.7931635,
+          12.1545388
+        ],
+        [
+          49.7931055,
+          12.1546608
+        ],
+        [
+          49.7931142,
+          12.1553944
+        ],
+        [
+          49.7931774,
+          12.1555232
+        ],
+        [
+          49.7932916,
+          12.1555808
+        ],
+        [
+          49.7933289,
+          12.1557096
+        ],
+        [
+          49.7933245,
+          12.1561977
+        ],
+        [
+          49.7933739,
+          12.1563452
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485733946",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Eichendorffstrasse",
+      "from": "09374168-n1796485518070",
+      "to": "09374168-n1796485498039",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796485783217",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Eichendorffstrasse",
+      "from": "09374168-n1796485485787",
+      "to": "09374168-n1796485498039",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796485830866",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Eichendorffstrasse",
+      "from": "09374168-n1796485485787",
+      "to": "09374168-n1796484989311",
+      "timeMin": 2,
+      "accessible": true,
+      "steep": true,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796485856826",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Ringstrasse",
+      "from": "09374168-n1796485485787",
+      "to": "09374168-n1796484595979",
+      "timeMin": 2,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [
+        {
+          "gx": 10,
+          "gy": 20
+        }
+      ],
+      "geometry": [
+        [
+          49.7944889,
+          12.1563989
+        ],
+        [
+          49.7944318,
+          12.1575683
+        ],
+        [
+          49.7943625,
+          12.1577239
+        ],
+        [
+          49.7940976,
+          12.157858
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796485906803",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Ringstrasse",
+      "from": "09374168-n1796484595979",
+      "to": "09374168-n1796485498039",
+      "timeMin": 10,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [
+        {
+          "gx": 10.5,
+          "gy": 22
+        }
+      ],
+      "geometry": [
+        [
+          49.7940976,
+          12.157858
+        ],
+        [
+          49.7938189,
+          12.1579546
+        ],
+        [
+          49.7937427,
+          12.1578526
+        ],
+        [
+          49.793876,
+          12.1563908
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486060327",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Freibadweg",
+      "from": "09374168-n1796485552152",
+      "to": "09374168-n1796486012010",
+      "timeMin": 5,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.793315,
+          12.1531454
+        ],
+        [
+          49.7925107,
+          12.1522026
+        ],
+        [
+          49.791954,
+          12.1516702
+        ],
+        [
+          49.7917965,
+          12.1515092
+        ],
+        [
+          49.7916302,
+          12.15141
+        ],
+        [
+          49.7914536,
+          12.1514167
+        ],
+        [
+          49.7914051,
+          12.151465
+        ],
+        [
+          49.791316,
+          12.1514422
+        ],
+        [
+          49.7912657,
+          12.1515495
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486208424",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Freibadweg",
+      "from": "09374168-n1796486172211",
+      "to": "09374168-n1796485552152",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.793857,
+          12.1534833
+        ],
+        [
+          49.793315,
+          12.1531454
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486280878",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Neustädter Strasse",
+      "from": "09374168-n1795372262882",
+      "to": "09374168-n1796486172211",
+      "timeMin": 7,
+      "accessible": true,
+      "steep": true,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7966746,
+          12.1552388
+        ],
+        [
+          49.7965493,
+          12.1551718
+        ],
+        [
+          49.7963338,
+          12.1549183
+        ],
+        [
+          49.7960325,
+          12.1545106
+        ],
+        [
+          49.7958715,
+          12.1543309
+        ],
+        [
+          49.7955382,
+          12.1539956
+        ],
+        [
+          49.7952975,
+          12.1538293
+        ],
+        [
+          49.7948396,
+          12.1537234
+        ],
+        [
+          49.7943807,
+          12.1536563
+        ],
+        [
+          49.7939202,
+          12.1534686
+        ],
+        [
+          49.793857,
+          12.1534833
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486434873",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Wiesenstrasse",
+      "from": "09374168-n1796486172211",
+      "to": "09374168-n1796485498039",
+      "timeMin": 4,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.793857,
+          12.1534833
+        ],
+        [
+          49.7939608,
+          12.1541029
+        ],
+        [
+          49.7939894,
+          12.154626
+        ],
+        [
+          49.7939903,
+          12.1551812
+        ],
+        [
+          49.7939886,
+          12.1562916
+        ],
+        [
+          49.7939375,
+          12.156356
+        ],
+        [
+          49.793876,
+          12.1563908
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486668790",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Notruf",
+      "from": "09374168-n1796108427335",
+      "to": "09374168-n1796486597253",
+      "timeMin": 10,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.7927297,
+          12.1588823
+        ],
+        [
+          49.7921653,
+          12.1588477
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486788764",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Nussbergweg",
+      "from": "09374168-n1796486597253",
+      "to": "09374168-n1796486625970",
+      "timeMin": 8,
+      "accessible": false,
+      "steep": false,
+      "surface": "Schotter",
+      "info": "",
+      "points": [
+        {
+          "gx": 8,
+          "gy": 37.5
+        }
+      ],
+      "geometry": [
+        [
+          49.7921653,
+          12.1588477
+        ],
+        [
+          49.7919913,
+          12.1587659
+        ],
+        [
+          49.7915705,
+          12.1580149
+        ],
+        [
+          49.7914709,
+          12.1577024
+        ],
+        [
+          49.7913047,
+          12.1568441
+        ],
+        [
+          49.7912389,
+          12.1566805
+        ],
+        [
+          49.791135,
+          12.1565893
+        ],
+        [
+          49.7909411,
+          12.1565759
+        ],
+        [
+          49.7906658,
+          12.1567033
+        ],
+        [
+          49.7903939,
+          12.1568495
+        ],
+        [
+          49.7896129,
+          12.156989
+        ],
+        [
+          49.7894259,
+          12.1569809
+        ],
+        [
+          49.7893497,
+          12.1569487
+        ],
+        [
+          49.789277,
+          12.1568522
+        ],
+        [
+          49.7891904,
+          12.1563533
+        ],
+        [
+          49.7891541,
+          12.1557257
+        ],
+        [
+          49.7890934,
+          12.1550632
+        ],
+        [
+          49.7891073,
+          12.154398
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796486827726",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Nussbergweg",
+      "from": "09374168-n1796486625970",
+      "to": "09374168-n1796486012010",
+      "timeMin": 9,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [
+        {
+          "gx": -4.5,
+          "gy": 36.5
+        }
+      ],
+      "geometry": [
+        [
+          49.7891073,
+          12.154398
+        ],
+        [
+          49.789258,
+          12.1541727
+        ],
+        [
+          49.7895696,
+          12.1535879
+        ],
+        [
+          49.7896857,
+          12.1533358
+        ],
+        [
+          49.789729,
+          12.1531802
+        ],
+        [
+          49.7897653,
+          12.1527591
+        ],
+        [
+          49.7897601,
+          12.1521208
+        ],
+        [
+          49.7895645,
+          12.1509084
+        ],
+        [
+          49.7897393,
+          12.1509218
+        ],
+        [
+          49.7898294,
+          12.1510881
+        ],
+        [
+          49.7907575,
+          12.1512544
+        ],
+        [
+          49.7912657,
+          12.1515495
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566534452_0",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "from": "09374168-n1788155708338",
+      "to": "09374168-n1796566534452jv2",
+      "timeMin": 2,
+      "accessible": false,
+      "steep": false,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8019604,
+          12.1508199
+        ],
+        [
+          49.80216,
+          12.14961
+        ],
+        [
+          49.802137,
+          12.1490858
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566534453_1",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "",
+      "from": "09374168-n1796566534452jv2",
+      "to": "09374168-n1796566534453meh",
+      "timeMin": 1,
+      "accessible": false,
+      "steep": true,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.802137,
+          12.1490858
+        ],
+        [
+          49.80191,
+          12.14926
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566534453_2",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "from": "09374168-n1796566534452jv2",
+      "to": "09374168-n17965665344530fx",
+      "timeMin": 2,
+      "accessible": false,
+      "steep": false,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.802137,
+          12.1490858
+        ],
+        [
+          49.8017,
+          12.14812
+        ],
+        [
+          49.8013571,
+          12.147789
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566534454_3",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Landrat-Christian-Kreuzer-Weg",
+      "from": "09374168-n17965665344530fx",
+      "to": "09374168-n1796566534454x78",
+      "timeMin": 3,
+      "accessible": false,
+      "steep": true,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8013571,
+          12.147789
+        ],
+        [
+          49.80113,
+          12.14749
+        ],
+        [
+          49.8006,
+          12.14799
+        ],
+        [
+          49.80009,
+          12.14734
+        ],
+        [
+          49.8000068,
+          12.1477541
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566911306",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Carl-Orff-Strasse",
+      "from": "09374168-n1795946532869",
+      "to": "09374168-n1796566846991",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8009147,
+          12.1490745
+        ],
+        [
+          49.8010576,
+          12.1492428
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566936424",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Carl-Orff-Strasse",
+      "from": "09374168-n1795946532869",
+      "to": "09374168-n1796566792111",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8009147,
+          12.1490745
+        ],
+        [
+          49.8006127,
+          12.1485186
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796566976497",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Carl-Orff-Strasse",
+      "from": "09374168-n1796566534454x78",
+      "to": "09374168-n1796566792111",
+      "timeMin": 2,
+      "accessible": true,
+      "steep": true,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8000068,
+          12.1477541
+        ],
+        [
+          49.8000518,
+          12.1478587
+        ],
+        [
+          49.8006127,
+          12.1485186
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796567027591",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Ludwig-Graf-Strasse",
+      "from": "09374168-n17965665344530fx",
+      "to": "09374168-n1796566792111",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8013571,
+          12.147789
+        ],
+        [
+          49.8006127,
+          12.1485186
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796567075442",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Landrat-Christian-Kreuzer-Strasse",
+      "from": "09374168-n1796566846991",
+      "to": "09374168-n1796566534453meh",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8010576,
+          12.1492428
+        ],
+        [
+          49.8011303,
+          12.1491435
+        ],
+        [
+          49.801641,
+          12.1486849
+        ],
+        [
+          49.80191,
+          12.14926
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588413333xqx_0",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "",
+      "from": "09374168-n1788155708338",
+      "to": "09374168-n1796566534452jv2",
+      "timeMin": 2,
+      "accessible": false,
+      "steep": false,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8019604,
+          12.1508199
+        ],
+        [
+          49.80216,
+          12.14961
+        ],
+        [
+          49.802137,
+          12.1490858
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e17965884133335kl_1",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "",
+      "from": "09374168-n1796566534452jv2",
+      "to": "09374168-n1796566534453meh",
+      "timeMin": 1,
+      "accessible": false,
+      "steep": true,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.802137,
+          12.1490858
+        ],
+        [
+          49.80191,
+          12.14926
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588413334a10_2",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "",
+      "from": "09374168-n1796566534452jv2",
+      "to": "09374168-n17965665344530fx",
+      "timeMin": 2,
+      "accessible": false,
+      "steep": false,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.802137,
+          12.1490858
+        ],
+        [
+          49.8017,
+          12.14812
+        ],
+        [
+          49.8013571,
+          12.147789
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588413334ycm_3",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "",
+      "from": "09374168-n17965665344530fx",
+      "to": "09374168-n1796566534454x78",
+      "timeMin": 3,
+      "accessible": false,
+      "steep": true,
+      "surface": "Schotter",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8013571,
+          12.147789
+        ],
+        [
+          49.80113,
+          12.14749
+        ],
+        [
+          49.8006,
+          12.14799
+        ],
+        [
+          49.80009,
+          12.14734
+        ],
+        [
+          49.8000068,
+          12.1477541
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588642494mw9",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Gleißenthaler Strasse",
+      "from": "09374168-n1788154725495",
+      "to": "09374168-n17965883906010y8",
+      "timeMin": 10,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796588652966ktj",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "",
+      "from": "09374168-n1788154725495",
+      "to": "09374168-n17965883906010y8",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8029628,
+          12.1534766
+        ],
+        [
+          49.8029394,
+          12.1525687
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e179658869357331f",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Mühlackerstrasse",
+      "from": "09374168-n1796588323014d25",
+      "to": "09374168-n17965883906010y8",
+      "timeMin": 4,
+      "accessible": true,
+      "steep": true,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.804648,
+          12.1518552
+        ],
+        [
+          49.8040508,
+          12.1518177
+        ],
+        [
+          49.8037011,
+          12.1518928
+        ],
+        [
+          49.8034484,
+          12.1520014
+        ],
+        [
+          49.8032129,
+          12.1524185
+        ],
+        [
+          49.8029394,
+          12.1525687
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588772262az0",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Mühlackerstrasse",
+      "from": "09374168-n1796588323014d25",
+      "to": "09374168-n1788289944786",
+      "timeMin": 2,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.804648,
+          12.1518552
+        ],
+        [
+          49.8046532,
+          12.1512812
+        ],
+        [
+          49.8048947,
+          12.1512893
+        ],
+        [
+          49.805078,
+          12.1513391
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588833039j0r",
+      "gemeinde": "09374168",
+      "type": "weg",
+      "name": "Flaschweg",
+      "from": "09374168-n1796588323014d25",
+      "to": "09374168-n1796588341436b4t",
+      "timeMin": 1,
+      "accessible": false,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.804648,
+          12.1518552
+        ],
+        [
+          49.8048194,
+          12.1521851
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796588935990fue",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Forellenstrasse",
+      "from": "09374168-n1788289944786",
+      "to": "09374168-n17965888965241v5",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796588982298uxx",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Erbendorfer Strasse",
+      "from": "09374168-n1796588341436b4t",
+      "to": "09374168-n17965888965241v5",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e17965890227252je",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Erbendorfer Strasse",
+      "from": "09374168-n1796588341436b4t",
+      "to": "09374168-n1788152339000",
+      "timeMin": 5,
+      "accessible": true,
+      "steep": false,
+      "surface": "Asphalt",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8048194,
+          12.1521851
+        ],
+        [
+          49.804326,
+          12.1525285
+        ],
+        [
+          49.8038448,
+          12.1529227
+        ],
+        [
+          49.803393,
+          12.1535718
+        ],
+        [
+          49.8031956,
+          12.1538106
+        ],
+        [
+          49.8031091,
+          12.153887
+        ],
+        [
+          49.8030113,
+          12.1540882
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796589202802yud",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Stadtquartier",
+      "from": "09374168-n1788119726045",
+      "to": "09374168-n1796589166688qhf",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Pflaster",
+      "info": "",
+      "points": []
+    },
+    {
+      "id": "09374168-e1796589347705uk7",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Studio Nummer 2",
+      "from": "09374168-n1788154975568",
+      "to": "09374168-n17965892827394hi",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Pflaster",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8025672,
+          12.1538334
+        ],
+        [
+          49.8026512,
+          12.1537971
+        ],
+        [
+          49.8026564,
+          12.1537261
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e17965894071370cd",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Studio Nummer 2",
+      "from": "09374168-n1788154725495",
+      "to": "09374168-n17965892827394hi",
+      "timeMin": 1,
+      "accessible": false,
+      "steep": true,
+      "surface": "Pflaster",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.8029628,
+          12.1534766
+        ],
+        [
+          49.802781,
+          12.1535061
+        ],
+        [
+          49.8027568,
+          12.153722
+        ],
+        [
+          49.8026564,
+          12.1537261
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796589576851wox",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Café Baumgärtl",
+      "from": "09374168-n1796589527669g46",
+      "to": "09374168-n1788242245365",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Pflaster",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.801139,
+          12.1564499
+        ],
+        [
+          49.8011147,
+          12.1563748
+        ],
+        [
+          49.8015086,
+          12.1560676
+        ]
+      ]
+    },
+    {
+      "id": "09374168-e1796589634667zgf",
+      "gemeinde": "09374168",
+      "type": "strasse",
+      "name": "Café Baumgärtl",
+      "from": "09374168-n1796589527669g46",
+      "to": "09374168-n1788099475245",
+      "timeMin": 1,
+      "accessible": true,
+      "steep": false,
+      "surface": "Pflaster",
+      "info": "",
+      "points": [],
+      "geometry": [
+        [
+          49.801139,
+          12.1564499
+        ],
+        [
+          49.8006767,
+          12.1567503
+        ],
+        [
+          49.8006364,
+          12.1567463
         ]
       ]
     }
